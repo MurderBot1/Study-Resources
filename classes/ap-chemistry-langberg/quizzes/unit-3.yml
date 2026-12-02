@@ -1,0 +1,1185 @@
+# Unit 3: Properties of Substances and Mixtures
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 3: Properties of Substances and Mixtures'
+description: Intermolecular forces, properties of solids, liquids and gases, the ideal gas law and KMT, solutions, separations, solubility, spectroscopy, photons and the Beer-Lambert law.
+topics:
+  u3-1:
+    title: 3.1 Intermolecular Forces
+  u3-2:
+    title: 3.2 Properties of Solids
+  u3-3:
+    title: 3.3 Solids, Liquids, and Gases
+  u3-4:
+    title: 3.4 Ideal Gas Law
+  u3-5:
+    title: 3.5 Kinetic Molecular Theory
+  u3-6:
+    title: 3.6 Deviation from Ideal Gas Law
+  u3-7:
+    title: 3.7 Solutions and Mixtures
+  u3-8:
+    title: 3.8 Representations of Solutions
+  u3-9:
+    title: 3.9 Separation of Solutions and Mixtures
+  u3-10:
+    title: 3.10 Solubility
+  u3-11:
+    title: 3.11 Spectroscopy and the Electromagnetic Spectrum
+  u3-12:
+    title: 3.12 Properties of Photons
+  u3-13:
+    title: 3.13 Beer-Lambert Law
+questions:
+  1:
+    topic: u3-1
+    question: Which intermolecular force is present in all atoms and molecules?
+    A: Hydrogen bonding
+    B: London dispersion forces
+    C: Dipole-dipole interactions
+    D: Ion-dipole interactions
+    answer: B
+    hint: Even nonpolar atoms like helium can condense into a liquid.
+    explanation: Temporary, fluctuating dipoles occur in every atom and molecule, so London dispersion forces are universal.
+  2:
+    topic: u3-1
+    question: Which atom is the most polarizable?
+    A: Ne
+    B: He
+    C: Ar
+    D: Xe
+    answer: D
+    hint: Polarizability increases with the number of electrons and the size of the electron cloud.
+    explanation: Xe has the most electrons and the largest electron cloud, so its electron distribution is distorted most easily. Ne is among the least polarizable.
+  3:
+    topic: u3-1
+    question: Which molecule would induce the strongest dipole in a nearby noble gas atom?
+    A: HF
+    B: H₂
+    C: HCl
+    D: HBr
+    answer: A
+    hint: A dipole-induced dipole interaction depends on the size of the permanent dipole.
+    explanation: HF has the largest dipole (greatest ΔEN), so it produces the strongest induced dipole. H₂ has no permanent dipole.
+  4:
+    topic: u3-1
+    question: Which molecule would have the weakest dipole-dipole interactions with a nearby HF molecule?
+    A: NH₃
+    B: H₂O
+    C: H₂Se
+    D: H₂S
+    answer: C
+    hint: Dipole-dipole strength depends on molecular polarity.
+    explanation: Among the options, H₂Se is the least polar because Se is the least electronegative, so its dipole-dipole interactions are the weakest.
+  5:
+    topic: u3-1
+    question: Which force describes the attraction between Na⁺ and the oxygen end of a water molecule?
+    A: London dispersion force
+    B: Covalent bond
+    C: Hydrogen bonding
+    D: Ion-dipole force
+    answer: D
+    hint: One partner is an ion and the other is a polar molecule.
+    explanation: A cation attracts the partial negative end (O) of water, which is an ion-dipole interaction, typically stronger than dipole-dipole forces.
+  6:
+    topic: u3-1
+    question: When water surrounds a dissolved ammonium ion, NH₄⁺, which end of each water molecule points toward the ion?
+    A: Both ends equally
+    B: The oxygen atom (δ⁻)
+    C: The hydrogen atoms (δ⁺)
+    D: The lone pairs on hydrogen
+    answer: B
+    hint: Opposites attract.
+    explanation: The partial negative oxygen end is attracted to the positive ion.
+  7:
+    topic: u3-1
+    question: Which ion would have the strongest ion-dipole attraction to water?
+    A: Mg²⁺
+    B: K⁺
+    C: Na⁺
+    D: Cs⁺
+    answer: A
+    hint: Higher charge and smaller size both increase the interaction.
+    explanation: Mg²⁺ has a +2 charge and is small, so it has the greatest charge density and the strongest ion-dipole interaction.
+  8:
+    topic: u3-1
+    question: What must be true for hydrogen bonding to occur between two molecules?
+    A: Both molecules must be nonpolar
+    B: The molecules must contain H bonded to any atom
+    C: A hydrogen covalently bonded to N, O or F is attracted to a lone pair on N, O or F of another molecule
+    D: Both molecules must contain carbon
+    answer: C
+    hint: The hydrogen must be bonded to a very electronegative small atom.
+    explanation: H bonded to N, O or F carries a large δ⁺ and is attracted to the lone pair of a neighboring N, O or F.
+  9:
+    topic: u3-1
+    question: Which of the following can form hydrogen bonds with other molecules of the same kind?
+    A: CH₃OCH₃
+    B: CH₃OH
+    C: CH₃Cl
+    D: CH₄
+    answer: B
+    hint: Look for an H attached directly to N, O or F.
+    explanation: Methanol has an O–H bond. The others have H only bonded to C (or no H on an O).
+  10:
+    topic: u3-1
+    question: Why can water form two hydrogen bonds per molecule while ammonia can form only one?
+    A: Ammonia has no hydrogen
+    B: Water is heavier than ammonia
+    C: Water has two O–H bonds and two lone pairs; ammonia has three N–H bonds but only one lone pair
+    D: Water has more electrons
+    answer: C
+    hint: Count both the H-bond donors and the lone pairs available as acceptors.
+    explanation: The number of hydrogen bonds per molecule is limited by the lone pairs available (1 on N, 2 on O), so each water forms 2 H-bonds on average versus 1 for ammonia.
+  11:
+    topic: u3-1
+    question: Rank NH₃, CH₃OH and H₂O in order of increasing strength of intermolecular forces.
+    A: NH₃ < CH₃OH < H₂O
+    B: NH₃ < H₂O < CH₃OH
+    C: CH₃OH < NH₃ < H₂O
+    D: H₂O < CH₃OH < NH₃
+    answer: A
+    hint: Count the hydrogen bonds per molecule, then compare dispersion forces.
+    explanation: NH₃ (1 H-bond, 10 e⁻) < CH₃OH (1 H-bond, 18 e⁻) < H₂O (2 H-bonds).
+  12:
+    topic: u3-1
+    question: Which attractive force is the strongest one acting between molecules of a diatomic element such as Cl₂?
+    A: Hydrogen bonding
+    B: Ion-dipole interactions
+    C: Permanent dipole-dipole interactions
+    D: Fluctuating temporary dipoles (London dispersion)
+    answer: D
+    hint: Cl₂ is nonpolar and has no ions.
+    explanation: Identical atoms mean no polarity, so only London dispersion forces act between Cl₂ molecules.
+  13:
+    topic: u3-1
+    question: HCl (boiling point −85 °C) has a lower boiling point than Cl₂ (−34 °C). What is the best explanation?
+    A: HCl has hydrogen bonding but Cl₂ does not
+    B: HCl molecules have stronger dispersion forces than Cl₂
+    C: Cl₂ has dipole-dipole forces but HCl does not
+    D: Dispersion forces between Cl₂ molecules (34 e⁻) are greater than the dipole-dipole plus dispersion forces between HCl molecules (18 e⁻)
+    answer: D
+    hint: Compare the numbers of electrons and the size of the molecules.
+    explanation: Cl₂ has almost twice as many electrons, so its dispersion forces are much larger, outweighing HCl's dipole-dipole attraction.
+  14:
+    topic: u3-1
+    question: Pure HF boils at about 20 °C, while HCl boils at about −85 °C. Why?
+    A: HF has stronger dispersion forces than HCl
+    B: HF is nonpolar
+    C: HF has hydrogen bonding plus dispersion forces; HCl has only dipole-dipole plus dispersion forces
+    D: HCl has hydrogen bonding
+    answer: C
+    hint: Compare the hydrogen's partner atoms in each molecule.
+    explanation: F is small and very electronegative, so HF forms hydrogen bonds. Cl does not, despite its larger electron cloud.
+  15:
+    topic: u3-1
+    question: 'Three liquids are in sealed flasks at the same temperature: water, ethanol and diethyl ether. Which has the highest concentration of molecules in the gas phase?'
+    A: Diethyl ether
+    B: All three are equal
+    C: Ethanol
+    D: Water
+    answer: A
+    hint: Weaker intermolecular forces mean more molecules escape into the vapor.
+    explanation: Water (H-bonding) has the lowest vapor pressure, ethanol (H-bonding) is next, and diethyl ether (no H-bonding) has the highest, so it puts the most molecules in the gas phase.
+  16:
+    topic: u3-1
+    question: How does the strength of intermolecular forces affect vapor pressure?
+    A: Vapor pressure is unaffected by IMFs
+    B: Stronger forces give a lower vapor pressure
+    C: Stronger forces give a higher vapor pressure
+    D: Stronger forces make the liquid evaporate faster
+    answer: B
+    hint: Strong attraction keeps molecules in the liquid.
+    explanation: Molecules with stronger IMFs are held in the liquid more tightly, so fewer enter the gas phase at a given temperature.
+  17:
+    topic: u3-1
+    question: What happens to the vapor pressure of a liquid as temperature increases?
+    A: It decreases then increases
+    B: It increases
+    C: It decreases
+    D: It stays the same
+    answer: B
+    hint: More molecules have enough kinetic energy to escape.
+    explanation: Higher temperature increases the fraction of molecules with enough energy to overcome IMFs, raising vapor pressure.
+  18:
+    topic: u3-2
+    question: Which is a property of ionic solids?
+    A: High melting point and brittleness
+    B: Good conductivity as solids
+    C: Low melting point and softness
+    D: Low lattice energy
+    answer: A
+    hint: Recall Unit 2's lattice model.
+    explanation: Strong ion-ion attractions give a high melting point, and shifting layers brings like charges together, making them brittle.
+  19:
+    topic: u3-2
+    question: Rank KCl, CaCl₂ and CaO in order of increasing melting point.
+    A: CaCl₂ < KCl < CaO
+    B: CaO < CaCl₂ < KCl
+    C: KCl < CaCl₂ < CaO
+    D: KCl < CaO < CaCl₂
+    answer: C
+    hint: Melting point tracks lattice energy; use ion charges first, then sizes.
+    explanation: KCl has +1/−1 ions; CaCl₂ has +2/−1; CaO has +2/−2, so lattice energy and melting point increase in that order.
+  20:
+    topic: u3-2
+    question: Which type of solid is made of atoms held together in a continuous 3D network of covalent bonds?
+    A: Metallic solid
+    B: Molecular solid
+    C: Ionic solid
+    D: Covalent network solid
+    answer: D
+    hint: Diamond and silicon dioxide are examples.
+    explanation: In network solids each atom is covalently bonded to its neighbors throughout the crystal, giving very high melting points.
+  21:
+    topic: u3-2
+    question: Which is an example of a covalent network solid?
+    A: Cu
+    B: SiO₂
+    C: CO₂
+    D: NaCl
+    answer: B
+    hint: Network solids are formed from nonmetals only, with strong bonding throughout.
+    explanation: Quartz (SiO₂) is a network solid. Solid CO₂ is molecular, NaCl is ionic and Cu is metallic.
+  22:
+    topic: u3-2
+    question: Why does diamond have a very high melting point?
+    A: Delocalized electrons make it flow
+    B: Ions must be separated
+    C: Weak dispersion forces hold it together
+    D: Melting requires breaking strong covalent bonds throughout the network
+    answer: D
+    hint: Diamond is a network of C–C bonds.
+    explanation: To melt diamond you must break many strong covalent bonds, which takes a large amount of energy.
+  23:
+    topic: u3-2
+    question: Why is graphite soft even though it is a covalent network solid?
+    A: Layers are held by weak forces and can slide past each other
+    B: It contains ionic bonds
+    C: It has hydrogen bonds between layers
+    D: It contains only single atoms
+    answer: A
+    hint: Compare with diamond, where every atom bonds in 3D.
+    explanation: Graphite consists of 2D layers of strongly bonded carbon; the forces between layers are weak, so the layers slip.
+  24:
+    topic: u3-2
+    question: Which solid would most likely have the lowest melting point?
+    A: MgO
+    B: Table salt, NaCl
+    C: Glucose, C₆H₁₂O₆
+    D: Glass, SiO₂
+    answer: C
+    hint: Molecular solids are held by IMFs, not bonds or ionic attractions.
+    explanation: Glucose is a molecular solid held by IMFs, which are much weaker than ionic or covalent network forces.
+  25:
+    topic: u3-2
+    question: Which statement describes molecular solids?
+    A: They have high melting points and conduct as solids
+    B: They have low melting points and are poor conductors
+    C: They contain delocalized electrons
+    D: They are held together by ionic bonds
+    answer: B
+    hint: Molecules are attracted by weak IMFs.
+    explanation: Molecular solids are made of discrete molecules held by relatively weak IMFs, so they melt easily and do not conduct because their electrons are localized in bonds and lone pairs.
+  26:
+    topic: u3-2
+    question: Why does CCl₄ (boiling point 76.7 °C) boil at a higher temperature than CCl₃F (23.8 °C)?
+    A: CCl₄ has stronger dispersion forces than CCl₃F
+    B: CCl₄ has stronger dipole-dipole interactions
+    C: CCl₃F has hydrogen bonding
+    D: CCl₃F has stronger dispersion forces
+    answer: A
+    hint: CCl₃F is polar but CCl₄ is not. Compare the electrons.
+    explanation: CCl₄ has more electrons (Cl is larger than F) and a larger, more polarizable cloud, so its dispersion forces outweigh the dipole-dipole forces in CCl₃F.
+  27:
+    topic: u3-2
+    question: How do metals differ from molecular solids in electrical conductivity?
+    A: Molecular solids conduct because of mobile ions
+    B: Neither conducts
+    C: Both conduct well
+    D: Metals conduct because of delocalized valence electrons; molecular solids do not
+    answer: D
+    hint: What charged particles can move?
+    explanation: Metals have free electrons; molecular solids have electrons tightly held in covalent bonds and lone pairs.
+  28:
+    topic: u3-2
+    question: How does an interstitial alloy compare with a pure metal?
+    A: It no longer conducts electricity
+    B: It is an ionic compound
+    C: It is generally harder and less malleable or ductile
+    D: It is softer and more ductile
+    answer: C
+    hint: The extra atoms occupy the spaces between metal atoms.
+    explanation: Interstitial atoms make the lattice more rigid, reducing malleability and ductility, but the alloy still has delocalized electrons and conducts.
+  29:
+    topic: u3-3
+    question: What is the difference between crystalline and amorphous solids?
+    A: Crystalline solids have a regular repeating structure; amorphous solids do not
+    B: Crystalline solids are liquids at room temperature
+    C: Amorphous solids have a higher melting point
+    D: Crystalline solids are always ionic; amorphous solids are metallic
+    answer: A
+    hint: Think "pattern" versus "no pattern".
+    explanation: Crystalline solids are highly ordered, while amorphous solids (like glass) lack a long-range repeating pattern.
+  30:
+    topic: u3-3
+    question: How is cooling speed related to the type of solid formed?
+    A: Only gases can form amorphous solids
+    B: Slow cooling tends to form crystalline solids; rapid cooling tends to form amorphous solids
+    C: Cooling speed has no effect
+    D: Slow cooling tends to form amorphous solids; rapid cooling tends to form crystalline solids
+    answer: B
+    hint: Particles need time to arrange into a pattern.
+    explanation: Slow cooling gives particles time to settle into an orderly lattice. Rapid cooling traps them in a disordered arrangement.
+  31:
+    topic: u3-3
+    question: How do the particles in a solid compare to the particles in a liquid?
+    A: Solid particles do not move at all
+    B: Solid particles move faster
+    C: Similar spacing but solid particles only vibrate while liquid particles can slide past one another
+    D: Solid particles are much farther apart
+    answer: C
+    hint: Solids and liquids have similar densities.
+    explanation: In both phases particles are in close contact (similar molar volume). Solid particles vibrate in fixed positions; liquid particles can move and collide.
+  32:
+    topic: u3-3
+    question: Why do gases have much lower densities than liquids and solids?
+    A: Gas particles have a lower mass
+    B: Gas particles are attracted to one another
+    C: Gas particles have no kinetic energy
+    D: Gas particles are far apart
+    answer: D
+    hint: Compare spacing.
+    explanation: Gas particles are widely separated and in rapid motion, so a given volume contains far fewer particles.
+  33:
+    topic: u3-3
+    question: Why is the lattice energy of MgCl₂ (2326 kJ/mol) greater than that of CaCl₂ (2159 kJ/mol)?
+    A: Mg²⁺ is smaller than Ca²⁺, so the Coulombic attraction is stronger
+    B: Mg²⁺ and Cl⁻ have equal radii
+    C: Mg²⁺ has a larger charge than Ca²⁺
+    D: Mg²⁺ is larger than Ca²⁺, so the Coulombic attraction is stronger
+    answer: A
+    hint: Both ions have a charge of +2; compare the radii.
+    explanation: The smaller Mg²⁺ gets closer to Cl⁻, so the attraction (∝ 1/r²) is stronger.
+  34:
+    topic: u3-3
+    question: Which statement about gases is correct?
+    A: Gas particles stick together in a lattice
+    B: Gases have a definite shape
+    C: Gases have a definite volume
+    D: Gases have neither a definite shape nor a definite volume
+    answer: D
+    hint: Gas particles are in constant motion with minimal forces between them.
+    explanation: Gases expand to fill any container, so they have neither a definite shape nor a definite volume.
+  35:
+    topic: u3-4
+    question: What is the ideal gas law?
+    A: P/V = nRT
+    B: PV = nRT
+    C: P = nV/RT
+    D: PV = RT/n
+    answer: B
+    hint: Pressure × volume equals moles × gas constant × temperature.
+    explanation: PV = nRT, with T in kelvin and R matched to the pressure units.
+  36:
+    topic: u3-4
+    question: What must be true of the temperature used in gas law calculations?
+    A: It must be in °F
+    B: It must be in °C
+    C: It must be in kelvin
+    D: Any unit is acceptable
+    answer: C
+    hint: Gas volume extrapolates to zero at absolute zero.
+    explanation: Gas laws require the absolute temperature scale, K = °C + 273.15.
+  37:
+    topic: u3-4
+    question: Which is the correct conversion for pressure?
+    A: 1 atm = 1000 torr
+    B: 1 atm = 100 torr
+    C: 1 atm = 760 torr = 760 mm Hg
+    D: 1 atm = 76 mm Hg
+    answer: C
+    hint: Torr and mm Hg are identical units.
+    explanation: Standard atmospheric pressure is 760 mm Hg = 760 torr.
+  38:
+    topic: u3-4
+    question: At constant temperature, a gas at 1.0 atm in 3.0 L is compressed to 1.0 L. What is the new pressure?
+    A: 0.33 atm
+    B: 3.0 atm
+    C: 1.0 atm
+    D: 9.0 atm
+    answer: B
+    hint: Pressure and volume are inversely proportional at constant T and n.
+    explanation: P₁V₁ = P₂V₂ → (1.0)(3.0) = P₂(1.0) → P₂ = 3.0 atm.
+  39:
+    topic: u3-4
+    question: A sample of gas at 300 K occupies 2.0 L at constant pressure. What is its volume at 600 K?
+    A: 4.0 L
+    B: 2.0 L
+    C: 1.0 L
+    D: 8.0 L
+    answer: A
+    hint: Volume is directly proportional to absolute temperature at constant P and n.
+    explanation: V₂ = V₁ × (T₂ / T₁) = 2.0 × 2 = 4.0 L.
+  40:
+    topic: u3-4
+    question: A rigid container of gas at 300 K and 1.0 atm is heated to 600 K. What is the new pressure?
+    A: 0.5 atm
+    B: 4.0 atm
+    C: 1.0 atm
+    D: 2.0 atm
+    answer: D
+    hint: Volume and moles are constant; pressure is directly proportional to T.
+    explanation: P₂ = P₁ × (T₂ / T₁) = 1.0 × 2 = 2.0 atm.
+  41:
+    topic: u3-4
+    question: What volume does 1.00 mol of an ideal gas occupy at 2.00 atm and 300 K? (R = 0.08206 L·atm/(mol·K))
+    A: 24.6 L
+    B: 12.3 L
+    C: 6.16 L
+    D: 49.2 L
+    answer: B
+    hint: V = nRT/P.
+    explanation: V = (1.00)(0.08206)(300) ÷ 2.00 = 12.3 L.
+  42:
+    topic: u3-4
+    question: What is Dalton's law of partial pressures?
+    A: The total pressure of a gas mixture equals the sum of the partial pressures of each gas
+    B: Each gas in a mixture has the same partial pressure
+    C: The pressure of a gas is inversely proportional to its volume
+    D: The total pressure is the product of the partial pressures
+    answer: A
+    hint: Each gas contributes independently.
+    explanation: P_total = P_A + P_B + P_C + ..., and P_A = X_A × P_total.
+  43:
+    topic: u3-4
+    question: A mixture contains 6.0 g of H₂ (2.0 g/mol), 32.0 g of O₂ (32.0 g/mol) and 28.0 g of N₂ (28.0 g/mol). If the total pressure is 20.0 atm, what is the partial pressure of O₂?
+    A: 6.0 atm
+    B: 10.0 atm
+    C: 4.0 atm
+    D: 8.0 atm
+    answer: C
+    hint: Find the moles of each gas, then the mole fraction of oxygen.
+    explanation: n(H₂) = 3.0 mol, n(O₂) = 1.0 mol, n(N₂) = 1.0 mol; X_O2 = 1.0 ÷ 5.0 = 0.20, so P_O2 = 0.20 × 20.0 atm = 4.0 atm.
+  44:
+    topic: u3-4
+    question: A container of pure Xe gas has a pressure of 0.25 atm. Enough Ne gas is added so there are three times as many Ne atoms as Xe atoms (constant T and V). What is the new pressure?
+    A: 0.75 atm
+    B: 0.50 atm
+    C: 0.33 atm
+    D: 1.0 atm
+    answer: D
+    hint: Pressure is proportional to the total number of moles.
+    explanation: The total moles become 4× the original (1 + 3), so pressure becomes 4 × 0.25 atm = 1.0 atm.
+  45:
+    topic: u3-4
+    question: 4.0 L of H₂ at 1.8 atm and 2.0 L of N₂ at 2.4 atm are separated by a barrier. After the barrier is removed (constant T), what is the total pressure of the 6.0 L system?
+    A: 0.7 atm
+    B: 2.1 atm
+    C: 4.2 atm
+    D: 2.0 atm
+    answer: D
+    hint: Each gas expands into the total volume. Find the new partial pressure of each, then add.
+    explanation: P_H2 = (1.8)(4.0) ÷ 6.0 = 1.2 atm; P_N2 = (2.4)(2.0) ÷ 6.0 = 0.80 atm; total = 2.0 atm.
+  46:
+    topic: u3-4
+    question: If gas A makes up 25% of the moles in a mixture, what percent of the total pressure does it contribute?
+    A: 10%
+    B: 25%
+    C: 75%
+    D: 50%
+    answer: B
+    hint: Pressure is proportional to the number of moles.
+    explanation: Partial pressure = mole fraction × total pressure, so A contributes 25%.
+  47:
+    topic: u3-4
+    question: At the same temperature and pressure, which gas has the greatest density?
+    A: CO₂
+    B: CH₄
+    C: He
+    D: N₂
+    answer: A
+    hint: d = PM/RT.
+    explanation: Density is proportional to molar mass at the same T and P. CO₂ (44 g/mol) is the heaviest here.
+  48:
+    topic: u3-5
+    question: Which statement is part of the kinetic molecular theory for ideal gases?
+    A: Gas particles occupy most of the container's volume
+    B: Gas particles lose energy with each collision
+    C: Gas particles have negligible volume and no intermolecular forces, and collisions are elastic
+    D: Gas particles attract each other strongly
+    answer: C
+    hint: KMT describes an idealized gas.
+    explanation: KMT assumes particles are in constant random motion, have negligible volume, exert no IMFs on each other and collide elastically.
+  49:
+    topic: u3-5
+    question: What does the temperature of a gas measure?
+    A: The average kinetic energy of its particles
+    B: The speed of the fastest particle
+    C: The total number of particles
+    D: The average mass of its particles
+    answer: A
+    hint: KE = ½mv².
+    explanation: Temperature is proportional to the average kinetic energy of the particles.
+  50:
+    topic: u3-5
+    question: Two gases are at the same temperature. Compare the average kinetic energy of the gases.
+    A: It depends on the pressure
+    B: The lighter gas has more
+    C: The heavier gas has more
+    D: They are equal
+    answer: D
+    hint: Average KE depends only on T.
+    explanation: At the same temperature all gases have the same average KE, but lighter particles move faster to achieve it.
+  51:
+    topic: u3-5
+    question: In a mixture of SO₂, Kr and CH₄ at the same temperature, which statement is correct?
+    A: SO₂ has the highest average speed
+    B: CH₄ has the highest average speed, and all have the same average KE
+    C: All have the same average speed
+    D: SO₂ has the highest KE
+    answer: B
+    hint: KE = ½mv². Same KE means the lightest particle has the greatest speed.
+    explanation: CH₄ (16 g/mol) is the lightest, so it must move fastest to have the same average KE as SO₂ (64) and Kr (84).
+  52:
+    topic: u3-5
+    question: On a Maxwell-Boltzmann plot of speeds, which gas would have its peak at the highest speed at room temperature?
+    A: He
+    B: O₂
+    C: H₂
+    D: N₂
+    answer: C
+    hint: Lighter gases move faster at the same temperature. Check the molar masses (He is 4, H₂ is 2).
+    explanation: H₂ is the lightest of these gases, so its distribution peaks at the highest speed.
+  53:
+    topic: u3-5
+    question: How does the Maxwell-Boltzmann distribution of a gas change when temperature is increased?
+    A: Nothing changes
+    B: The curve becomes narrower
+    C: The peak shifts to a higher speed and the curve flattens and broadens
+    D: The peak shifts to a lower speed
+    answer: C
+    hint: More particles have higher kinetic energies at higher T.
+    explanation: At higher T the average speed increases, and the distribution spreads out toward higher speeds.
+  54:
+    topic: u3-5
+    question: 2 mol of Ar at 100 °C is mixed with 1 mol of Ar at 200 °C. What is the likely final temperature?
+    A: Greater than 200 °C
+    B: About 150 °C
+    C: Between 150 °C and 200 °C
+    D: Between 100 °C and 150 °C
+    answer: D
+    hint: Take a weighted average using absolute temperatures. There is more of the cooler gas.
+    explanation: T = (2 × 373 + 1 × 473) ÷ 3 ≈ 406 K ≈ 133 °C.
+  55:
+    topic: u3-5
+    question: Which gas would effuse through a tiny hole the fastest at room temperature?
+    A: H₂
+    B: O₂
+    C: N₂
+    D: CO₂
+    answer: A
+    hint: Lighter particles move faster.
+    explanation: Effusion rate increases with the average speed of the particles, so the lightest gas effuses the fastest.
+  56:
+    topic: u3-5
+    question: What is gas diffusion?
+    A: The condensation of gas into a liquid
+    B: The spreading of gas particles from an area of higher concentration to an area of lower concentration
+    C: The escape of gas through a very small hole
+    D: The compression of a gas
+    answer: B
+    hint: Think of a smell spreading through a room.
+    explanation: Diffusion is net movement from high to low concentration, while effusion is escape through a small hole.
+  57:
+    topic: u3-6
+    question: Under which conditions do real gases deviate most from ideal behavior?
+    A: High pressure and high temperature
+    B: High pressure and low temperature
+    C: Low pressure and low temperature
+    D: Low pressure and high temperature
+    answer: B
+    hint: Think about when the particles are closest and moving slowest.
+    explanation: At high pressure the particle volume matters; at low temperature IMFs can no longer be ignored.
+  58:
+    topic: u3-6
+    question: Why do real gas particles with strong IMFs show less-than-ideal pressures?
+    A: The particles move faster than predicted
+    B: The particles are lighter than expected
+    C: Attractions between particles reduce the force of their collisions with the container walls
+    D: The container expands
+    answer: C
+    hint: The particles slow as they pull on each other.
+    explanation: IMFs pull particles inward, lowering the force and frequency of wall collisions.
+  59:
+    topic: u3-6
+    question: Why does a gas at extremely high pressure show higher-than-ideal pressure?
+    A: The particles' own volume reduces the free space available
+    B: The particles stop colliding
+    C: The particles' IMFs become repulsive
+    D: The temperature drops
+    answer: A
+    hint: Ideal gases treat particles as points.
+    explanation: At very high pressures the particles take up a significant part of the container, leaving less free volume and raising the pressure.
+  60:
+    topic: u3-6
+    question: Ethanal (C₂H₄O) deviates more from ideal behavior than CO₂ at room temperature. What could explain this?
+    A: CO₂ has a larger molecular volume
+    B: CO₂ is polar
+    C: C₂H₄O has a lower molar mass
+    D: C₂H₄O is polar and has stronger intermolecular forces; CO₂ is nonpolar
+    answer: D
+    hint: Compare the molecular polarity.
+    explanation: Polar C₂H₄O has dipole-dipole forces in addition to dispersion, so IMFs cause larger deviations than for nonpolar CO₂.
+  61:
+    topic: u3-6
+    question: Why does CF₄ deviate more from ideal behavior than Kr at extremely high pressures?
+    A: CF₄ is polar
+    B: CF₄ has fewer electrons
+    C: The particle volume of CF₄ is greater than that of Kr
+    D: Kr has stronger IMFs than CF₄
+    answer: C
+    hint: Think about the volume occupied by the particles themselves.
+    explanation: At very high pressures, the larger molecular volume of CF₄ makes the free volume smaller, causing a greater deviation.
+  62:
+    topic: u3-6
+    question: Which gas would behave most like an ideal gas at room temperature?
+    A: CO₂ (compared with C₄H₁₀ and HF)
+    B: HF
+    C: C₄H₁₀
+    D: All behave equally ideally
+    answer: A
+    hint: Ideal gases have the weakest intermolecular forces and small volumes.
+    explanation: Among the three, CO₂ has the weakest IMFs; butane has strong dispersion forces and HF has hydrogen bonding.
+  63:
+    topic: u3-6
+    question: Which would be closest to ideal behavior?
+    A: C₈H₁₈ vapor at high pressure
+    B: He at high temperature and low pressure
+    C: NH₃ at low temperature and high pressure
+    D: H₂O vapor near its boiling point
+    answer: B
+    hint: Choose the smallest, least interacting particles and favorable conditions.
+    explanation: He is monatomic with very weak dispersion forces; high T and low P minimize IMF and volume effects.
+  64:
+    topic: u3-7
+    question: Which is a homogeneous mixture?
+    A: Muddy water
+    B: Granite
+    C: Salad
+    D: Air
+    answer: D
+    hint: Macroscopic properties do not depend on location.
+    explanation: Air is a gaseous solution. Granite, muddy water and salad have varying composition.
+  65:
+    topic: u3-7
+    question: In a solution, which is the solute?
+    A: The component with the larger molar mass
+    B: Always a solid
+    C: The major component
+    D: The minor component that is dissolved
+    answer: D
+    hint: Compare to the solvent.
+    explanation: The solute is dissolved in the solvent, which is the most plentiful component.
+  66:
+    topic: u3-7
+    question: What is the correct definition of molarity?
+    A: Grams of solute per liter of solution
+    B: Moles of solute per kilogram of solvent
+    C: Moles of solute per liter of solution
+    D: Moles of solute per liter of solvent
+    answer: C
+    hint: Note the volume refers to the whole solution.
+    explanation: M = n_solute ÷ L_solution. Molality (per kg of solvent) is a different unit.
+  67:
+    topic: u3-7
+    question: What mass of NaOH (40.00 g/mol) is required to make 275 mL of a 3.00 M solution?
+    A: 33.0 g
+    B: 120 g
+    C: 3.00 g
+    D: 0.825 g
+    answer: A
+    hint: Find the moles first (M × L), then convert to grams.
+    explanation: 3.00 mol/L × 0.275 L = 0.825 mol; 0.825 mol × 40.00 g/mol = 33.0 g.
+  68:
+    topic: u3-7
+    question: A student dissolves 3.75 g of CaCl₂ (110.98 g/mol) in water and makes the total volume 1.00 L. What is the concentration of chloride ions?
+    A: 3.75 M
+    B: 0.0676 M
+    C: 0.0338 M
+    D: 0.135 M
+    answer: B
+    hint: CaCl₂ provides two Cl⁻ ions per formula unit.
+    explanation: 3.75 g ÷ 110.98 = 0.0338 mol CaCl₂ → 0.0676 mol Cl⁻ in 1.00 L = 0.0676 M.
+  69:
+    topic: u3-7
+    question: What volume of 5.00 M NaCl stock solution is needed to make 275 mL of 0.200 M NaCl?
+    A: 11.0 mL
+    B: 55.0 mL
+    C: 275 mL
+    D: 6.88 mL
+    answer: A
+    hint: Use M₁V₁ = M₂V₂.
+    explanation: V₁ = (0.200 M × 275 mL) ÷ 5.00 M = 11.0 mL.
+  70:
+    topic: u3-7
+    question: What is the concentration of a solution made by dissolving 1.00 mg of a compound (molar mass 1872 g/mol) in enough solvent to make 100. μL?
+    A: About 5.3 × 10⁻⁶ M
+    B: About 5.3 × 10⁻³ M
+    C: About 5.3 M
+    D: About 1.9 × 10⁻³ M
+    answer: B
+    hint: Convert mg to g and μL to L before dividing.
+    explanation: 1.00 × 10⁻³ g ÷ 1872 g/mol = 5.34 × 10⁻⁷ mol; ÷ 1.00 × 10⁻⁴ L = 5.34 × 10⁻³ M.
+  71:
+    topic: u3-7
+    question: When a solution is diluted by adding solvent, which quantity stays the same?
+    A: The density
+    B: The molarity
+    C: The volume
+    D: The moles of solute
+    answer: D
+    hint: Only solvent is added.
+    explanation: Adding solvent does not change the amount of solute (n = MV), so M₁V₁ = M₂V₂.
+  72:
+    topic: u3-7
+    question: Which brackets notation means "molarity of NaCl"?
+    A: (NaCl)
+    B: <NaCl>
+    C: '[NaCl]'
+    D: '{NaCl}'
+    answer: C
+    hint: Brackets are chemistry shorthand.
+    explanation: Square brackets indicate concentration in mol/L.
+  73:
+    topic: u3-8
+    question: In a particulate diagram of an ionic solid dissolved in water, how are the water molecules oriented around the cations?
+    A: The oxygen ends point toward the cations
+    B: The hydrogen ends point toward the cations
+    C: The water molecules do not orient
+    D: The water molecules form a lattice with the cations
+    answer: A
+    hint: Cations are attracted to the partial negative end.
+    explanation: Water's δ⁻ oxygen faces cations, and its δ⁺ hydrogens face anions.
+  74:
+    topic: u3-8
+    question: A particulate diagram shows only identical diatomic molecules of the same kind. What does it represent?
+    A: A solution of an ionic compound
+    B: A homogeneous mixture
+    C: A pure substance
+    D: A heterogeneous mixture
+    answer: C
+    hint: One type of particle only.
+    explanation: A single type of particle means a pure substance.
+  75:
+    topic: u3-8
+    question: A particulate diagram of a mixture has 3 H₂O molecules for every 2 O₂ molecules. How does a diagram with 2 H₂O for every 3 O₂ differ?
+    A: It represents an ionic compound
+    B: It is a pure substance
+    C: It has a higher proportion of H₂O
+    D: It has a higher proportion of O₂
+    answer: D
+    hint: Count each type of particle.
+    explanation: Relative numbers of particles depict relative concentrations.
+  76:
+    topic: u3-8
+    question: In a diagram of a gas in a rigid container, more particles are drawn moving faster. What has happened?
+    A: The moles have decreased
+    B: The temperature has increased, so the pressure increases at constant volume
+    C: The volume has increased
+    D: The pressure has decreased
+    answer: B
+    hint: Faster particles hit the walls harder and more often.
+    explanation: Higher T means a greater average KE and more forceful collisions, so pressure rises at constant V.
+  77:
+    topic: u3-8
+    question: In a particulate diagram, if the container volume increases while the number of particles is unchanged, what happens to pressure at constant temperature?
+    A: It doubles
+    B: It increases
+    C: It decreases
+    D: It stays the same
+    answer: C
+    hint: Boyle's law.
+    explanation: With more room, particles collide with the walls less often, so the pressure drops.
+  78:
+    topic: u3-9
+    question: Which technique can separate the components of a liquid solution?
+    A: Filtration
+    B: Distillation
+    C: Decanting
+    D: Sieving
+    answer: B
+    hint: Filtration works only for undissolved solids.
+    explanation: Dissolved components pass through filters. Distillation uses different boiling points.
+  79:
+    topic: u3-9
+    question: What is the basis of separating a mixture by chromatography?
+    A: Differences in the number of protons
+    B: Differences in color only
+    C: Differences in density
+    D: Differences in the strength of intermolecular forces with the stationary and mobile phases
+    answer: D
+    hint: Different substances interact differently with the two phases.
+    explanation: Components with different IMF strengths spend different amounts of time in the stationary and mobile phases, so they travel at different rates.
+  80:
+    topic: u3-9
+    question: In paper chromatography with a polar stationary phase, which component travels the least distance?
+    A: The most polar component, which forms the strongest IMFs with the paper
+    B: The smallest component
+    C: The one with the lowest molar mass
+    D: The least polar component
+    answer: A
+    hint: Strong attraction to the stationary phase slows a component.
+    explanation: Components that bind strongly to the stationary phase move up less, giving a lower R_f.
+  81:
+    topic: u3-9
+    question: In a paper chromatography experiment, the solute traveled 3.0 cm and the solvent front traveled 6.0 cm. What is the R_f value?
+    A: '0.33'
+    B: '0.50'
+    C: '2.0'
+    D: '3.0'
+    answer: B
+    hint: R_f = distance traveled by solute ÷ distance traveled by solvent.
+    explanation: R_f = 3.0 ÷ 6.0 = 0.50. It is always between 0 and 1.
+  82:
+    topic: u3-9
+    question: In column chromatography, which component elutes first?
+    A: The heaviest component
+    B: The one that forms strong IMFs with the stationary phase
+    C: The one with the highest boiling point
+    D: The one that forms strong IMFs with the mobile phase and weak IMFs with the stationary phase
+    answer: D
+    hint: Which component is carried along by the eluent most readily?
+    explanation: A component that prefers the mobile phase is swept through the column quickly, while one that sticks to the stationary phase lags behind.
+  83:
+    topic: u3-9
+    question: How does distillation separate two liquids?
+    A: The mixture is heated and the liquid with the lower boiling point vaporizes first and is condensed and collected
+    B: The liquid with the higher density is poured off
+    C: The liquids are filtered through a membrane
+    D: The mixture is cooled until one solidifies
+    answer: A
+    hint: Think of the condenser.
+    explanation: Differences in IMFs lead to differences in vapor pressure and boiling point, so the more volatile liquid vaporizes first.
+  84:
+    topic: u3-9
+    question: Which would make a spot travel a greater distance on a TLC plate?
+    A: Using a more polar stationary phase
+    B: Applying much less time
+    C: Using a mobile phase that is more attractive to the spot's component
+    D: Using a larger spot
+    answer: C
+    hint: Increasing attraction to the mobile phase pulls the spot along.
+    explanation: Greater affinity for the mobile phase (and less for the stationary phase) results in a larger R_f.
+  85:
+    topic: u3-10
+    question: What does the rule "like dissolves like" mean?
+    A: All solids dissolve in all liquids
+    B: Substances of similar color dissolve in each other
+    C: Substances with similar density dissolve
+    D: Substances with similar intermolecular forces tend to dissolve in each other
+    answer: D
+    hint: Think polarity.
+    explanation: Polar solvents dissolve polar and ionic solutes, and nonpolar solvents dissolve nonpolar solutes.
+  86:
+    topic: u3-10
+    question: Which of the following is most soluble in water?
+    A: C₆H₁₄
+    B: NH₃
+    C: N₂
+    D: CCl₄
+    answer: B
+    hint: Water is polar and forms hydrogen bonds.
+    explanation: NH₃ is polar and can hydrogen bond with water; the others are nonpolar.
+  87:
+    topic: u3-10
+    question: Which solvent would dissolve solid iodine, I₂, the best?
+    A: Hexane, C₆H₁₄
+    B: Methanol, CH₃OH
+    C: Ammonia solution, NH₃(aq)
+    D: Water, H₂O
+    answer: A
+    hint: I₂ is nonpolar.
+    explanation: Nonpolar I₂ is soluble in a nonpolar solvent through dispersion forces. Polar solvents prefer to bond to themselves.
+  88:
+    topic: u3-10
+    question: Which pair of substances is most likely to be miscible?
+    A: H₂O and CCl₄
+    B: H₂O and C₆H₁₄
+    C: C₄H₁₀ and C₆H₁₄
+    D: NaCl and CCl₄
+    answer: C
+    hint: Choose two substances of similar polarity.
+    explanation: Butane and hexane are both nonpolar hydrocarbons.
+  89:
+    topic: u3-10
+    question: Why does oil not dissolve in water?
+    A: Oil has stronger hydrogen bonds than water
+    B: Oil is heavier than water
+    C: Oil molecules are ionic
+    D: Water molecules prefer to hydrogen bond with each other rather than interact with nonpolar molecules (hydrophobic effect)
+    answer: D
+    hint: Compare which interactions are lowest in energy.
+    explanation: The lowest-energy arrangement has water maximizing its H-bonds, which excludes nonpolar molecules.
+  90:
+    topic: u3-10
+    question: About 30% of the CO₂ in the atmosphere dissolves in the ocean. What interaction makes this possible?
+    A: Covalent bonding between CO₂ and water
+    B: Water's permanent dipole induces a temporary dipole in CO₂ (dipole-induced dipole)
+    C: Hydrogen bonding between CO₂ and water
+    D: Ion-dipole forces between CO₂ and water
+    answer: B
+    hint: CO₂ is nonpolar but polarizable, and it has no H atoms.
+    explanation: A polar water molecule distorts the electron cloud of CO₂, creating an attractive dipole-induced dipole force.
+  91:
+    topic: u3-10
+    question: Which pair would be most soluble in each other?
+    A: H₂O and O₂
+    B: H₂O and CO₂
+    C: C₄H₁₀ and CO₂
+    D: C₄H₁₀ and H₂O
+    answer: C
+    hint: Pick the pair with the most similar polarity.
+    explanation: Both butane and CO₂ are nonpolar, so dispersion forces allow mixing.
+  92:
+    topic: u3-10
+    question: Why is an ionic solid like NaCl soluble in water?
+    A: Ion-dipole interactions between water and the ions compensate for breaking the lattice
+    B: Water is nonpolar
+    C: NaCl contains hydrogen bonds
+    D: NaCl is molecular
+    answer: A
+    hint: Water surrounds each ion.
+    explanation: Water's dipoles strongly attract the Na⁺ and Cl⁻ ions, forming hydrated ions in solution.
+  93:
+    topic: u3-11
+    question: Which type of radiation is associated with changes in molecular rotation?
+    A: Ultraviolet
+    B: Infrared
+    C: X-ray
+    D: Microwave
+    answer: D
+    hint: Lowest energy of the three transitions.
+    explanation: Microwave absorption changes rotational energy levels, infrared changes vibrational levels and UV/visible changes electronic energy levels.
+  94:
+    topic: u3-11
+    question: Which type of radiation is associated with changes in molecular vibration?
+    A: Infrared
+    B: Gamma
+    C: Microwave
+    D: Ultraviolet
+    answer: A
+    hint: IR spectroscopy identifies bonds.
+    explanation: Infrared photons have energies matching the vibrational transitions in molecules.
+  95:
+    topic: u3-11
+    question: Which radiation is associated with the transition of electrons between energy levels?
+    A: Infrared
+    B: Ultraviolet and visible
+    C: Radio waves
+    D: Microwave
+    answer: B
+    hint: Electrons need larger energy jumps than vibrations.
+    explanation: UV/visible photons promote electrons to higher energy levels.
+  96:
+    topic: u3-11
+    question: 'Arrange these in order of increasing photon energy: infrared, ultraviolet, microwave, visible.'
+    A: Infrared < microwave < visible < ultraviolet
+    B: Ultraviolet < visible < infrared < microwave
+    C: Microwave < infrared < visible < ultraviolet
+    D: Visible < ultraviolet < microwave < infrared
+    answer: C
+    hint: Energy increases as frequency increases and wavelength decreases.
+    explanation: 'From lowest to highest energy: radio, microwave, infrared, visible, ultraviolet, X-ray, gamma.'
+  97:
+    topic: u3-11
+    question: As the wavelength of electromagnetic radiation increases, what happens to its frequency and photon energy?
+    A: Frequency decreases and energy increases
+    B: Both decrease
+    C: Frequency increases and energy decreases
+    D: Both increase
+    answer: B
+    hint: c = λν and E = hν.
+    explanation: ν = c/λ so a longer wavelength means a lower frequency, and E = hν means lower energy.
+  98:
+    topic: u3-11
+    question: The bond enthalpy of a C–C bond is about 347 kJ/mol. What is the minimum frequency of radiation needed to break one C–C bond? (h = 6.626 × 10⁻³⁴ J·s)
+    A: 5.76 × 10⁻¹⁹ Hz
+    B: 5.24 × 10¹⁴ Hz
+    C: 8.70 × 10¹⁴ Hz
+    D: 8.70 × 10¹¹ Hz
+    answer: C
+    hint: Divide by Avogadro's number to get energy per bond, then use E = hν.
+    explanation: 347 000 J/mol ÷ 6.022 × 10²³ = 5.76 × 10⁻¹⁹ J per bond; ν = E/h = 5.76 × 10⁻¹⁹ ÷ 6.626 × 10⁻³⁴ = 8.70 × 10¹⁴ Hz.
+  99:
+    topic: u3-11
+    question: What is the speed of light in a vacuum?
+    A: About 3.00 × 10⁶ m/s
+    B: About 3.00 × 10¹⁰ m/s
+    C: About 6.626 × 10⁻³⁴ m/s
+    D: About 2.998 × 10⁸ m/s
+    answer: D
+    hint: Memorize this constant for c = λν.
+    explanation: c ≈ 2.998 × 10⁸ m/s.
+  100:
+    topic: u3-12
+    question: Which equation relates the energy of a photon to its frequency?
+    A: E = hν
+    B: E = c/h
+    C: E = λν
+    D: E = ½mv²
+    answer: A
+    hint: Planck's equation.
+    explanation: E = hν where h = 6.626 × 10⁻³⁴ J·s.
+  101:
+    topic: u3-12
+    question: What is the energy of a photon with a frequency of 1.23 × 10¹⁵ s⁻¹?
+    A: 1.85 × 10¹⁸ J
+    B: 8.15 × 10⁻¹⁹ J
+    C: 5.38 × 10⁻⁴⁹ J
+    D: 1.23 × 10¹⁵ J
+    answer: B
+    hint: E = hν.
+    explanation: (6.626 × 10⁻³⁴ J·s)(1.23 × 10¹⁵ s⁻¹) = 8.15 × 10⁻¹⁹ J.
+  102:
+    topic: u3-12
+    question: What is the wavelength of a photon with energy 2.65 × 10⁻¹⁹ J?
+    A: 530 nm
+    B: 75.0 nm
+    C: 1.33 μm
+    D: 750 nm
+    answer: D
+    hint: λ = hc/E.
+    explanation: λ = (6.626 × 10⁻³⁴)(2.998 × 10⁸) ÷ 2.65 × 10⁻¹⁹ = 7.50 × 10⁻⁷ m = 750 nm.
+  103:
+    topic: u3-12
+    question: A photon has an energy of 3.60 × 10⁻¹⁹ J. In which part of the visible spectrum does it lie?
+    A: Violet
+    B: Orange
+    C: Green (about 550 nm)
+    D: Red
+    answer: C
+    hint: Calculate the wavelength using λ = hc/E.
+    explanation: λ = 1.986 × 10⁻²⁵ J·m ÷ 3.60 × 10⁻¹⁹ J = 5.5 × 10⁻⁷ m = 550 nm, which is green.
+  104:
+    topic: u3-12
+    question: In the photoelectric effect, what happens when light below the threshold frequency shines on a metal, regardless of its intensity?
+    A: No electrons are ejected
+    B: The metal melts
+    C: All electrons are ejected
+    D: A few electrons are ejected
+    answer: A
+    hint: A single photon must carry enough energy.
+    explanation: Each photon must have energy at least equal to the binding energy of the electron. Intensity only increases the number of photons, not their energy.
+  105:
+    topic: u3-12
+    question: Why does higher-intensity light of a frequency above the threshold eject more electrons?
+    A: The photons have larger wavelengths
+    B: The metal has more electrons
+    C: Each photon is more energetic
+    D: There are more photons, each ejecting one electron
+    answer: D
+    hint: Intensity relates to the number of photons.
+    explanation: Increasing the intensity increases the number of photons per second, producing more photoelectrons, while the photon energy depends on frequency.
+  106:
+    topic: u3-12
+    question: When an atom absorbs a photon, what happens to the energy of the atom?
+    A: It increases by an amount equal to the photon energy
+    B: It doubles
+    C: It stays the same
+    D: It decreases by the photon energy
+    answer: A
+    hint: Conservation of energy.
+    explanation: The energy of the photon is transferred to the atom or molecule, raising its energy level.
+  107:
+    topic: u3-12
+    question: 'Which has a higher frequency: blue light (450 nm) or red light (700 nm)?'
+    A: They are equal
+    B: Blue light
+    C: It depends on the intensity
+    D: Red light
+    answer: B
+    hint: ν = c/λ.
+    explanation: Shorter wavelength means higher frequency (and higher energy per photon).
+  108:
+    topic: u3-13
+    question: What does the Beer-Lambert law state?
+    A: A = c/λ
+    B: A = hν
+    C: 'A = εbc: absorbance is proportional to concentration, path length and molar absorptivity'
+    D: A = M₁V₁/M₂
+    answer: C
+    hint: A = absorbance, ε = molar absorptivity, b = path length, c = concentration.
+    explanation: Absorbance is directly proportional to the concentration of the absorbing species when ε and b are constant.
+  109:
+    topic: u3-13
+    question: In a Beer's law experiment, the concentration of the solution is doubled. What happens to the absorbance (same wavelength and path length)?
+    A: It halves
+    B: It quadruples
+    C: It stays the same
+    D: It doubles
+    answer: D
+    hint: A is directly proportional to c.
+    explanation: A = εbc; doubling c doubles A.
+  110:
+    topic: u3-13
+    question: The absorbance of a 0.20 M solution is 0.30. What is the concentration of a solution of the same substance with an absorbance of 0.45 (same cuvette and wavelength)?
+    A: 0.60 M
+    B: 0.30 M
+    C: 0.13 M
+    D: 0.45 M
+    answer: B
+    hint: Use a proportion since A ∝ c.
+    explanation: 0.45 ÷ 0.30 = 1.5, so c = 1.5 × 0.20 M = 0.30 M.
+  111:
+    topic: u3-13
+    question: What does a spectrophotometer's "blank" (calibration) correct for?
+    A: The absorbance of the solvent and cuvette
+    B: The concentration of the solute
+    C: The temperature
+    D: The wavelength of light
+    answer: A
+    hint: Even the solvent absorbs some light.
+    explanation: Setting the solvent-only sample to zero absorbance ensures that the reading reflects only the solute.
+  112:
+    topic: u3-13
+    question: Which graph is expected for a "standard curve" in a Beer's law experiment?
+    A: A downward curve with a negative slope
+    B: A parabola
+    C: A straight line of absorbance versus concentration through the origin
+    D: A horizontal line
+    answer: C
+    hint: Think of A = εbc as y = mx.
+    explanation: With constant ε and b, A is directly proportional to c, giving a straight line whose slope is εb.
+  113:
+    topic: u3-13
+    question: A student measuring absorbance sets the instrument to zero with the sample cuvette instead of a solvent blank. How are the data affected?
+    A: Absorbance readings will be too high by the solvent absorbance only
+    B: The readings will be perfectly accurate
+    C: The wavelength readings will be shifted
+    D: Absorbance readings will be offset (too low) by the absorbance of the solute
+    answer: D
+    hint: A zero reading must correspond to solvent only.
+    explanation: Zeroing on a sample means the real solute absorbance is subtracted from every later reading.
+  114:
+    topic: u3-13
+    question: A student uses a cuvette with a longer path length than the one used for the standard curve. How will this affect measured absorbance?
+    A: Absorbance will be higher for the same concentration
+    B: Absorbance will be the same
+    C: It will change the wavelength
+    D: Absorbance will be lower
+    answer: A
+    hint: A is directly proportional to b.
+    explanation: A longer path length passes through more absorbing particles, so A is greater.
+  115:
+    topic: u3-13
+    question: In most Beer's law experiments, which quantities are held constant?
+    A: The concentration and wavelength
+    B: The wavelength and path length
+    C: The path length and the absorbance
+    D: The absorbance and the concentration
+    answer: B
+    hint: The concentration is what is being measured.
+    explanation: The path length and wavelength are fixed so that absorbance depends only on concentration.

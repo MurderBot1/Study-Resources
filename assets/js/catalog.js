@@ -165,6 +165,12 @@ window.CATALOG = {
           description: "Types of bonds, potential energy and bond length, ionic solids, metals and alloys, Lewis diagrams, resonance and formal charge, and VSEPR and hybridization.",
           meta: "94 questions · hints",
           quiz: "unit-2"
+        },
+        {
+          title: "Unit 3: Properties of Substances and Mixtures",
+          description: "Intermolecular forces, properties of solids, liquids and gases, the ideal gas law and kinetic molecular theory, solutions, separations, solubility, spectroscopy, photons, and the Beer-Lambert law.",
+          meta: "115 questions · hints",
+          quiz: "unit-3"
         }
       ],
       flashcards: [
@@ -179,6 +185,12 @@ window.CATALOG = {
           description: "Key terms, rules and shapes from Unit 2 (Topics 2.1–2.7)",
           meta: "67 cards",
           href: "flashcards/unit-2/"
+        },
+        {
+          title: "Unit 3 flashcards: Properties of Substances and Mixtures",
+          description: "Key terms, equations and rules from Unit 3 (Topics 3.1–3.13)",
+          meta: "76 cards",
+          href: "flashcards/unit-3/"
         }
       ]
     }
