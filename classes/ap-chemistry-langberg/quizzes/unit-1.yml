@@ -1,0 +1,945 @@
+# Unit 1: Atomic Structure and Properties
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 1: Atomic Structure and Properties'
+description: Moles and molar mass, mass spectra, composition and naming of substances, mixtures, electron configuration, PES, periodic trends and ionic compounds.
+topics:
+  u1-1:
+    title: 1.1 Moles and Molar Mass
+  u1-2:
+    title: 1.2 Mass Spectra of Elements
+  u1-3:
+    title: 1.3 Elemental Composition of Pure Substances
+  u1-4:
+    title: 1.4 Composition of Mixtures
+  u1-5:
+    title: 1.5 Atomic Structure and Electron Configuration
+  u1-6:
+    title: 1.6 Photoelectron Spectroscopy
+  u1-7:
+    title: 1.7 Periodic Trends
+  u1-8:
+    title: 1.8 Valence Electrons and Ionic Compounds
+questions:
+  1:
+    topic: u1-1
+    question: How many oxygen atoms are in 10.0 g of oxygen gas, O₂ (molar mass 32.0 g/mol)?
+    A: 3.76 × 10²³ atoms
+    B: 3.76 × 10²⁴ atoms
+    C: 1.88 × 10²³ atoms
+    D: 6.02 × 10²³ atoms
+    answer: A
+    hint: Convert grams to moles of O₂ first, then to molecules, then ask how many atoms are in each molecule.
+    explanation: 10.0 g ÷ 32.0 g/mol = 0.3125 mol O₂ → 1.88 × 10²³ molecules → × 2 atoms per molecule = 3.76 × 10²³ atoms.
+  2:
+    topic: u1-1
+    question: A student somehow makes 2.00 × 10¹² atoms of gold (197 g/mol). Gold sells for $61.67 per gram. About how much is the gold worth?
+    A: $4.0 × 10⁻⁶
+    B: $4.0 × 10⁻⁸
+    C: $2.0 × 10⁻¹
+    D: $4.0 × 10²
+    answer: B
+    hint: Atoms → moles → grams → dollars. A trillion atoms is a tiny amount of matter.
+    explanation: 2.00 × 10¹² ÷ 6.022 × 10²³ = 3.3 × 10⁻¹² mol; × 197 g/mol = 6.5 × 10⁻¹⁰ g; × $61.67/g ≈ $4.0 × 10⁻⁸, far less than a penny.
+  3:
+    topic: u1-1
+    question: You have 15.0 g each of NO₂, CO₂ and SO₂. Which ranks them from the most moles to the fewest?
+    A: All three have the same number of moles
+    B: SO₂ > NO₂ > CO₂
+    C: NO₂ > CO₂ > SO₂
+    D: CO₂ > NO₂ > SO₂
+    answer: D
+    hint: Moles = mass ÷ molar mass, so for equal masses the lightest molecule gives the most moles.
+    explanation: Molar masses are CO₂ ≈ 44 g/mol, NO₂ ≈ 46 g/mol and SO₂ ≈ 64 g/mol. Equal mass ÷ smaller molar mass = more moles.
+  4:
+    topic: u1-1
+    question: A mixture contains 54 g of water (18 g/mol) and 92 g of ethanol (46 g/mol). What is the mole fraction of ethanol?
+    A: '0.25'
+    B: '0.63'
+    C: '0.40'
+    D: '0.60'
+    answer: C
+    hint: Find the moles of each substance first. Mole fraction = moles of one component ÷ total moles.
+    explanation: Water = 54 ÷ 18 = 3.0 mol; ethanol = 92 ÷ 46 = 2.0 mol. X_ethanol = 2.0 ÷ (2.0 + 3.0) = 0.40.
+  5:
+    topic: u1-1
+    question: Air is about 78% N₂ and 21% O₂ by number of molecules. What is the mole fraction of O₂?
+    A: '0.21'
+    B: '0.27'
+    C: '0.78'
+    D: '0.021'
+    answer: A
+    hint: For gases, the percent of molecules equals the percent of moles.
+    explanation: If 21% of the molecules are O₂, then 21% of the moles are O₂, so X_O2 = 0.21.
+  6:
+    topic: u1-1
+    question: Which sample contains the most atoms?
+    A: 1 mol of He
+    B: 1 mol of NH₃
+    C: 1 mol of CO₂
+    D: 1 mol of O₂
+    answer: B
+    hint: Every sample has the same number of particles (molecules or atoms). Count the atoms per particle.
+    explanation: '1 mol of each contains 6.022 × 10²³ particles. Atoms per particle: He = 1, O₂ = 2, CO₂ = 3, NH₃ = 4. NH₃ therefore has the most atoms.'
+  7:
+    topic: u1-1
+    question: The average mass of one atom of aluminum is 26.98 amu. What is the mass of one mole of aluminum atoms?
+    A: 6.022 × 10²³ g
+    B: 26.98 × 6.022 × 10²³ g
+    C: 26.98 g
+    D: 26.98 amu
+    answer: C
+    hint: The average mass in amu of one particle is numerically equal to the molar mass in grams.
+    explanation: Atomic mass in amu and molar mass in g/mol are numerically equal, so 1 mol of Al has a mass of 26.98 g.
+  8:
+    topic: u1-1
+    question: How many moles of methane gas, CH₄, are in 11.2 L at STP?
+    A: 0.250 mol
+    B: 5.60 mol
+    C: 2.00 mol
+    D: 0.500 mol
+    answer: D
+    hint: At STP one mole of any ideal gas occupies 22.4 L.
+    explanation: 11.2 L × (1 mol ÷ 22.4 L) = 0.500 mol.
+  9:
+    topic: u1-1
+    question: What is the molarity of a solution made by dissolving 0.50 mol of NaCl in enough water to make 250 mL of solution?
+    A: 5.0 M
+    B: 0.125 M
+    C: 2.0 M
+    D: 0.50 M
+    answer: C
+    hint: Molarity is moles of solute per liter of solution. Convert mL to L first.
+    explanation: 250 mL = 0.250 L. M = 0.50 mol ÷ 0.250 L = 2.0 mol/L.
+  10:
+    topic: u1-1
+    question: Why was carbon-12 chosen as the standard for the atomic mass scale?
+    A: Carbon is the most abundant element in the universe
+    B: One C-12 atom is defined as exactly 12 amu, so one mole of C-12 atoms weighs 12 grams
+    C: Carbon-12 has the same number of protons and electrons as hydrogen
+    D: Carbon-12 is the only isotope that is stable
+    answer: B
+    hint: Think about how the amu scale links to the gram scale through the mole.
+    explanation: Defining one C-12 atom as 12 amu means 1 mol of C-12 atoms has a mass of exactly 12 g, which ties atomic-scale masses (amu) to lab-scale masses (g).
+  11:
+    topic: u1-1
+    question: How many moles are in 36.0 g of water, H₂O (18.0 g/mol)?
+    A: 648 mol
+    B: 0.500 mol
+    C: 36.0 mol
+    D: 2.00 mol
+    answer: D
+    hint: Use n = m ÷ M.
+    explanation: n = 36.0 g ÷ 18.0 g/mol = 2.00 mol.
+  12:
+    topic: u1-1
+    question: Which of these is an alkaline earth metal?
+    A: Mg
+    B: Ar
+    C: Cl
+    D: Na
+    answer: A
+    hint: Alkaline earth metals are in the second column of the periodic table.
+    explanation: Group 1 = alkali metals (Na), Group 2 = alkaline earth metals (Mg), Group 17 = halogens (Cl), Group 18 = noble gases (Ar).
+  13:
+    topic: u1-2
+    question: What does the mass spectrum of a pure element tell you?
+    A: Its first ionization energy
+    B: Its electron configuration
+    C: The masses of its isotopes and their relative abundances
+    D: The number of valence electrons in each atom
+    answer: C
+    hint: Each peak is a different particle mass, and its height shows how much of it is present.
+    explanation: In a mass spectrum, peak position gives the mass of each isotope and peak height gives its relative abundance in the sample.
+  14:
+    topic: u1-2
+    question: Which statement defines isotopes?
+    A: Ions of the same element with different charges
+    B: Atoms of the same element with different numbers of neutrons
+    C: Atoms of different elements with the same mass number
+    D: Atoms of the same element with different numbers of protons
+    answer: B
+    hint: The element is determined by the number of protons.
+    explanation: Isotopes have the same number of protons (same element) but different numbers of neutrons, so their mass numbers differ.
+  15:
+    topic: u1-2
+    question: The most abundant isotope of zinc is Zn-64. How many protons and neutrons are in its nucleus?
+    A: 30 protons and 34 neutrons
+    B: 64 protons and 30 neutrons
+    C: 30 protons and 64 neutrons
+    D: 34 protons and 30 neutrons
+    answer: A
+    hint: Atomic number = protons. Mass number = protons + neutrons.
+    explanation: Zinc has atomic number 30, so 30 protons. Neutrons = 64 − 30 = 34.
+  16:
+    topic: u1-2
+    question: 'A mass spectrum shows an element with two isotopes: 10.0 amu (20% abundance) and 11.0 amu (80% abundance). What is the average atomic mass?'
+    A: 21.0 amu
+    B: 10.5 amu
+    C: 10.2 amu
+    D: 10.8 amu
+    answer: D
+    hint: 'Weighted average: add (mass × fractional abundance) for each isotope.'
+    explanation: (10.0 × 0.20) + (11.0 × 0.80) = 2.0 + 8.8 = 10.8 amu. It lies closer to the more abundant isotope.
+  17:
+    topic: u1-2
+    question: Chlorine's average atomic mass is 35.45 amu and its two isotopes are Cl-35 and Cl-37. What does this tell you about their abundances?
+    A: Chlorine has no stable isotopes
+    B: Cl-37 is much more abundant than Cl-35
+    C: The two isotopes are about equally abundant
+    D: Cl-35 is much more abundant than Cl-37
+    answer: D
+    hint: A weighted average is pulled toward the isotope that is more abundant.
+    explanation: 35.45 is much closer to 35 than to 37, so Cl-35 (about 75%) is more abundant than Cl-37 (about 25%).
+  18:
+    topic: u1-2
+    question: A silicon sample shows peaks at masses 28, 29 and 30 amu. How many neutrons are in the heaviest isotope?
+    A: '14'
+    B: '16'
+    C: '30'
+    D: '28'
+    answer: B
+    hint: Silicon's atomic number is 14. Subtract the protons from the mass number.
+    explanation: The heaviest isotope is Si-30. Neutrons = 30 − 14 = 16.
+  19:
+    topic: u1-2
+    question: Which is the correct name for the most abundant isotope in a silicon mass spectrum with a tall peak at 28 amu and shorter peaks at 29 and 30?
+    A: Silicon-29
+    B: Silicon-14
+    C: Silicon-28
+    D: Silicon-30
+    answer: C
+    hint: The tallest peak is the most abundant isotope. Isotopes are named with the mass number.
+    explanation: The tallest peak is at 28 amu, so the most abundant isotope is silicon-28 (Si-28).
+  20:
+    topic: u1-2
+    question: An atom has 17 protons and 20 neutrons. Which isotope is it?
+    A: Chlorine-37
+    B: Argon-37
+    C: Chlorine-20
+    D: Chlorine-17
+    answer: A
+    hint: Protons set the element; protons + neutrons give the mass number.
+    explanation: 17 protons is chlorine. Mass number = 17 + 20 = 37, so this is Cl-37.
+  21:
+    topic: u1-2
+    question: Why do isotopes of the same element have very similar chemical properties?
+    A: They have the same number of neutrons
+    B: They have the same mass
+    C: They have the same abundance
+    D: They have the same number of electrons (and protons)
+    answer: D
+    hint: Chemical behavior depends on the electrons.
+    explanation: Isotopes differ only in neutron count. Because they have the same electron arrangement, they behave almost identically in reactions.
+  22:
+    topic: u1-3
+    question: What is the name of P₄S₃?
+    A: Tetraphosphorus trisulfide
+    B: Tetraphosphorus trisulfur
+    C: Phosphorus sulfide
+    D: Phosphorus(III) sulfide
+    answer: A
+    hint: Binary molecular compounds use Greek prefixes, and the second element ends in -ide.
+    explanation: 'Both are nonmetals, so use prefixes: tetra- (4) phosphorus and tri- (3) sulfide.'
+  23:
+    topic: u1-3
+    question: What is the name of N₂O₄?
+    A: Nitrogen(IV) oxide
+    B: Dinitrogen tetraoxide
+    C: Dinitrogen tetroxide
+    D: Nitrogen oxide
+    answer: C
+    hint: Two nonmetals means prefixes. When a prefix ends in a vowel and the element starts with a vowel, the vowel is often dropped.
+    explanation: di- (2) nitrogen and tetr- (4) oxide, written "tetroxide" (tetra + oxide).
+  24:
+    topic: u1-3
+    question: What is the name of CO?
+    A: Carbon oxide
+    B: Carbon monoxide
+    C: Carbon(II) oxide
+    D: Monocarbon monoxide
+    answer: B
+    hint: The first element does not get "mono-".
+    explanation: 'Never begin a name with "mono", but the second element does take it: carbon monoxide.'
+  25:
+    topic: u1-3
+    question: What is the name of Fe₂O₃?
+    A: Iron(II) oxide
+    B: Diiron trioxide
+    C: Iron oxide
+    D: Iron(III) oxide
+    answer: D
+    hint: Oxide is O²⁻. Work out the iron charge that balances it. Ionic compounds with transition metals use Roman numerals.
+    explanation: 'Three O²⁻ give −6, so two Fe must give +6, which is +3 each: iron(III) oxide.'
+  26:
+    topic: u1-3
+    question: What is the name of Fe(NO₃)₃?
+    A: Iron(III) nitrate
+    B: Iron(III) nitrite
+    C: Iron(II) nitrate
+    D: Iron trinitrate
+    answer: A
+    hint: Nitrate is NO₃⁻. How many are needed per iron?
+    explanation: Three NO₃⁻ give −3, so iron is Fe³⁺. The name is iron(III) nitrate.
+  27:
+    topic: u1-3
+    question: What is the formula for the sulfite ion?
+    A: SO₄²⁻
+    B: SO₃²⁻
+    C: SO₃⁻
+    D: S₂O₃²⁻
+    answer: B
+    hint: Sulfate has one more oxygen than sulfite.
+    explanation: Sulfate is SO₄²⁻; the -ite ion has one fewer oxygen, SO₃²⁻.
+  28:
+    topic: u1-3
+    question: What is the name of ClO₃⁻?
+    A: Chlorite
+    B: Perchlorate
+    C: Chlorate
+    D: Hypochlorite
+    answer: C
+    hint: 'Order the four chlorine oxyanions by number of oxygens: ClO⁻, ClO₂⁻, ClO₃⁻, ClO₄⁻.'
+    explanation: ClO⁻ hypochlorite, ClO₂⁻ chlorite, ClO₃⁻ chlorate, ClO₄⁻ perchlorate.
+  29:
+    topic: u1-3
+    question: What is the formula for the dichromate ion?
+    A: CrO₄²⁻
+    B: Cr₂O₄²⁻
+    C: Cr₂O₇²⁻
+    D: CrO₇²⁻
+    answer: C
+    hint: Chromate is the single-chromium ion; dichromate has two chromiums.
+    explanation: Chromate is CrO₄²⁻, dichromate is Cr₂O₇²⁻.
+  30:
+    topic: u1-3
+    question: Which pair correctly matches a polyatomic ion with its charge?
+    A: 'Phosphate: PO₄⁻ and ammonium: NH₄²⁺'
+    B: 'Phosphate: PO₄³⁻ and ammonium: NH₄⁺'
+    C: 'Phosphate: PO₄²⁻ and ammonium: NH₄⁻'
+    D: 'Phosphate: PO₃³⁻ and ammonium: NH₃⁺'
+    answer: B
+    hint: Ammonium is the common polyatomic cation.
+    explanation: Phosphate is PO₄³⁻ and ammonium is NH₄⁺, the only common polyatomic cation here.
+  31:
+    topic: u1-3
+    question: Which of the following is an elemental substance?
+    A: NaCl(s)
+    B: H₂O(l)
+    C: CO₂(g)
+    D: O₃(g)
+    answer: D
+    hint: An elemental substance contains only one kind of element.
+    explanation: O₃ (ozone) is made of oxygen only. H₂O, CO₂ and NaCl are compounds.
+  32:
+    topic: u1-3
+    question: Diamond and graphite are both pure carbon with different structures. What are such forms called?
+    A: Allotropes
+    B: Isotopes
+    C: Isomers
+    D: Hydrates
+    answer: A
+    hint: The same element exists in more than one structural form.
+    explanation: Allotropes are different structural forms of the same element, such as diamond and graphite (or O₂ and O₃).
+  33:
+    topic: u1-3
+    question: Which is correctly described by a formula unit rather than a molecule?
+    A: CO₂
+    B: NaCl
+    C: H₂O
+    D: NH₃
+    answer: B
+    hint: Formula units are used for ionic compounds made of a metal and a nonmetal.
+    explanation: NaCl is an ionic compound, so it is represented by the lowest whole-number ratio of ions (a formula unit). The others are molecular compounds.
+  34:
+    topic: u1-3
+    question: A compound is 69.9% iron and 30.1% oxygen by mass. What is its empirical formula?
+    A: FeO₂
+    B: FeO
+    C: Fe₂O₃
+    D: Fe₃O₄
+    answer: C
+    hint: Assume 100 g, convert each mass to moles, then divide by the smaller number of moles.
+    explanation: 69.9 g Fe ÷ 55.85 = 1.25 mol; 30.1 g O ÷ 16.00 = 1.88 mol. Ratio O:Fe = 1.5:1 = 3:2, so Fe₂O₃.
+  35:
+    topic: u1-3
+    question: A 144.0 g sample of a hydrocarbon contains 117.7 g of carbon. What is its empirical formula?
+    A: CH₄
+    B: C₂H₅
+    C: CH₂
+    D: C₃H₈
+    answer: D
+    hint: The rest of the mass is hydrogen. Convert both to moles.
+    explanation: H = 144.0 − 117.7 = 26.3 g. Moles C = 117.7 ÷ 12.01 = 9.80; moles H = 26.3 ÷ 1.008 = 26.1. Ratio H:C = 2.66:1 = 8:3, so C₃H₈.
+  36:
+    topic: u1-3
+    question: The empirical formula of a compound is CH and its molar mass is about 78 g/mol. What is its molecular formula?
+    A: C₆H₆
+    B: C₇₈H₇₈
+    C: C₂H₂
+    D: C₃H₃
+    answer: A
+    hint: Divide the molar mass by the molar mass of the empirical formula.
+    explanation: 'CH has a molar mass of 13.02 g/mol. 78 ÷ 13.02 ≈ 6, so multiply subscripts by 6: C₆H₆.'
+  37:
+    topic: u1-3
+    question: Glucose has the molecular formula C₆H₁₂O₆. What is its empirical formula?
+    A: CH₂O
+    B: C₆H₁₂O₆
+    C: C₂H₄O₂
+    D: CHO
+    answer: A
+    hint: Divide all the subscripts by their greatest common factor.
+    explanation: The subscripts 6:12:6 reduce to 1:2:1, giving CH₂O.
+  38:
+    topic: u1-3
+    question: What is the mass percent of magnesium in Mg₃(PO₄)₂ (molar mass about 262.9 g/mol)?
+    A: 38.0%
+    B: 27.7%
+    C: 72.9%
+    D: 9.2%
+    answer: B
+    hint: Three moles of Mg are in each mole of the compound. Divide by the whole molar mass.
+    explanation: 3 × 24.30 = 72.9 g Mg per 262.9 g compound. 72.9 ÷ 262.9 × 100 = 27.7%.
+  39:
+    topic: u1-3
+    question: A 5.64 g sample of CoCl₂·xH₂O loses 2.56 g of water when heated. If the anhydrous CoCl₂ (129.84 g/mol) left over weighs 3.08 g, what is x?
+    A: '5'
+    B: '2'
+    C: '6'
+    D: '10'
+    answer: C
+    hint: Compare moles of water driven off to moles of anhydrous CoCl₂ left behind.
+    explanation: Water = 2.56 ÷ 18.015 = 0.142 mol; CoCl₂ = 3.08 ÷ 129.84 = 0.0237 mol. The ratio is about 6:1, so CoCl₂·6H₂O.
+  40:
+    topic: u1-3
+    question: What is the correct name for CuSO₄·5H₂O?
+    A: Copper(II) sulfite pentahydrate
+    B: Copper(I) sulfate pentahydrate
+    C: Copper sulfate pentoxide
+    D: Copper(II) sulfate pentahydrate
+    answer: D
+    hint: Sulfate balances a copper ion with a 2+ charge. The water of hydration gets a Greek prefix.
+    explanation: SO₄²⁻ balances Cu²⁺, so it is copper(II) sulfate; five waters give "pentahydrate".
+  41:
+    topic: u1-3
+    question: Two compounds both contain only carbon and oxygen. The mass percent of each element in each compound is measured. What can you most likely determine from this data?
+    A: The reactivity of each compound
+    B: The empirical formula of each compound
+    C: The molar mass of each compound
+    D: The state of matter at 100 °C
+    answer: B
+    hint: Mass percent can be converted to a mole ratio.
+    explanation: Mass percent → moles → simplest whole-number ratio gives the empirical formula. It does not give actual molar mass or physical properties.
+  42:
+    topic: u1-3
+    question: A bottle of CaBr₂ is contaminated with MgBr₂. Compared with pure CaBr₂, how would the contaminated sample's mass percent of Br and average molar mass change?
+    A: Percent Br decreases and the average molar mass decreases
+    B: Percent Br decreases and the average molar mass increases
+    C: Percent Br increases and the average molar mass decreases
+    D: Percent Br increases and the average molar mass increases
+    answer: C
+    hint: Mg is lighter than Ca. What does swapping in a lighter metal do to bromine's share of the mass?
+    explanation: MgBr₂ has a smaller molar mass (≈184 g/mol) than CaBr₂ (≈200 g/mol). Br is a larger fraction of a lighter compound (≈87% vs ≈80%), so percent Br rises and the average molar mass falls.
+  43:
+    topic: u1-3
+    question: When 75.64 g of the solid bicarbonate XHCO₃ is heated, it decomposes into 42.39 g of the solid hydroxide XOH plus carbon dioxide gas. Which element is X?
+    A: K
+    B: Rb
+    C: Li
+    D: Na
+    answer: A
+    hint: The mass lost is CO₂. Use it to find the moles of XOH, then the molar mass of XOH.
+    explanation: Mass of CO₂ lost = 33.25 g = 0.7555 mol, so 0.7555 mol XOH weighs 42.39 g → 56.1 g/mol. Subtract OH (17.0) to get X ≈ 39.1 g/mol, which is potassium.
+  44:
+    topic: u1-4
+    question: A solution is made from 144 g of pentane (C₅H₁₂, 72.1 g/mol) and 144 g of water (18.0 g/mol). What is the approximate mole fraction of pentane?
+    A: '0.5'
+    B: '0.1'
+    C: '0.8'
+    D: '0.2'
+    answer: D
+    hint: Mass of each is the same, but their molar masses are very different.
+    explanation: Pentane ≈ 2 mol; water ≈ 8 mol. X_pentane = 2 ÷ (2 + 8) = 0.2.
+  45:
+    topic: u1-4
+    question: A white powder labeled "pure NaCl" is analyzed and found to be about 55% chlorine by mass. Pure NaCl is about 60.7% Cl by mass. If the sample is contaminated with either KCl or LiCl, which is likely?
+    A: KCl, because it has a higher mass percent Cl than NaCl
+    B: KCl, because it has a lower mass percent Cl than NaCl
+    C: LiCl, because it has a lower mass percent Cl than NaCl
+    D: LiCl, because it has a higher mass percent Cl than NaCl
+    answer: B
+    hint: Compare molar masses. Which of K or Li makes the chloride heavier per Cl?
+    explanation: KCl (74.6 g/mol) is Cl ≈ 47.6% and LiCl (42.4 g/mol) is Cl ≈ 83.6%. A sample at 55% (below NaCl's 60.7%) must contain a compound with lower Cl%, which is KCl.
+  46:
+    topic: u1-4
+    question: Two 50.0 g samples are mixtures of LiNO₃ (69.0 g/mol) and NaNO₃ (85.0 g/mol) in different proportions. Which is true of the sample with more NaNO₃?
+    A: It produces more ions when dissolved in water
+    B: It contains fewer isotopes
+    C: It contains more total moles of atoms
+    D: It contains fewer moles of nitrate ions
+    answer: D
+    hint: Compare how many formula units fit in 50.0 g when each one is heavier.
+    explanation: NaNO₃ has the greater molar mass, so 50.0 g of a mix richer in NaNO₃ has fewer moles of formula units, and therefore fewer moles of NO₃⁻, fewer ions and fewer atoms.
+  47:
+    topic: u1-4
+    question: You suspect a bottle of KOH is contaminated with another alkali metal hydroxide. Which pair of information would most likely allow you to decide?
+    A: The isotope ratio of K in the sample and in pure KOH
+    B: The color of the sample and of pure KOH
+    C: The mass of the sample and the mass percent of K in it
+    D: The mass of the sample and the density of KOH
+    answer: C
+    hint: Other alkali metals would change the fraction of the sample's mass that is potassium.
+    explanation: Elemental analysis (mass percent of K) reveals purity because a different metal changes the percent composition. Color, density and K isotope ratios do not reliably indicate contamination by another metal.
+  48:
+    topic: u1-4
+    question: Which is a homogeneous mixture?
+    A: Salt dissolved in water
+    B: Chocolate chip cookie dough
+    C: Oil and vinegar salad dressing
+    D: Sand and iron filings
+    answer: A
+    hint: A homogeneous mixture is uniform throughout (a solution).
+    explanation: Dissolved salt is evenly distributed, so it is a solution. The others contain visibly distinct parts.
+  49:
+    topic: u1-4
+    question: How do pure substances differ from mixtures?
+    A: A pure substance has a fixed composition; a mixture's proportions can vary
+    B: A pure substance always has more than one element; a mixture does not
+    C: A pure substance is always a gas; a mixture is a liquid
+    D: A pure substance can be separated by filtering; a mixture cannot
+    answer: A
+    hint: Think of pure water versus saltwater.
+    explanation: Pure substances contain a single kind of molecule or formula unit in fixed proportions, while mixtures contain two or more substances in variable proportions.
+  50:
+    topic: u1-5
+    question: Which particle has a negligible mass (about 1/1823 amu) and is located outside the nucleus?
+    A: Neutron
+    B: Electron
+    C: Alpha particle
+    D: Proton
+    answer: B
+    hint: Neutrons and protons both weigh about 1 amu.
+    explanation: Electrons have charge −1 and a mass of about 0.00055 amu, and exist outside the nucleus.
+  51:
+    topic: u1-5
+    question: According to Coulomb's law, what happens to the attractive force between an electron and the nucleus if the distance between them doubles?
+    A: It decreases to one-half
+    B: It increases to four times
+    C: It decreases to one-fourth
+    D: It doubles
+    answer: C
+    hint: F ∝ q₁q₂ / r².
+    explanation: Force is inversely proportional to the square of the distance, so doubling r makes F one-fourth as large.
+  52:
+    topic: u1-5
+    question: What does the Aufbau principle state?
+    A: Electrons cannot be removed from filled subshells
+    B: No two electrons in an atom can have the same spin
+    C: Electrons occupy orbitals singly before pairing up
+    D: Electrons fill the lowest-energy available subshells first
+    answer: D
+    hint: '"Aufbau" means "building up".'
+    explanation: 'Aufbau: fill lower energy subshells first. Pauli: electrons in the same orbital have opposite spins. Hund: orbitals in a subshell are filled singly before pairing.'
+  53:
+    topic: u1-5
+    question: What does Hund's rule say?
+    A: Two electrons in an orbital must have opposite spins
+    B: Within a subshell, electrons occupy empty orbitals singly before pairing up
+    C: An orbital can hold up to six electrons
+    D: Electrons fill lower energy subshells first
+    answer: B
+    hint: Think of passengers on a bus choosing empty seats before sitting beside someone.
+    explanation: Hund's rule maximizes unpaired electrons within a subshell. For nitrogen (2p³), the three 2p electrons occupy three different orbitals.
+  54:
+    topic: u1-5
+    question: How many unpaired electrons are in a ground-state nitrogen atom?
+    A: '1'
+    B: '0'
+    C: '3'
+    D: '2'
+    answer: C
+    hint: Nitrogen is 1s² 2s² 2p³. Apply Hund's rule to the 2p subshell.
+    explanation: Three 2p electrons occupy three separate p orbitals with parallel spins, giving 3 unpaired electrons.
+  55:
+    topic: u1-5
+    question: What is the ground-state electron configuration of the neutral bromine atom?
+    A: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 4p⁵
+    B: 1s² 2s² 2p⁶ 3s² 3p⁵
+    C: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁵
+    D: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰ 4p⁵
+    answer: D
+    hint: Bromine has 35 electrons and is in period 4, group 17. The configuration must include a filled 3d subshell.
+    explanation: 'Fill in order 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p for 35 electrons: 2+2+6+2+6+2+10+5 = 35.'
+  56:
+    topic: u1-5
+    question: What is the ground-state electron configuration of the oxide ion, O²⁻?
+    A: 1s² 2s² 2p⁶
+    B: 1s² 2s² 2p⁴
+    C: 1s² 2s² 2p⁴ 3s²
+    D: 1s² 2s² 2p²
+    answer: A
+    hint: Oxide gains two electrons relative to a neutral O atom (8 electrons).
+    explanation: 'O²⁻ has 10 electrons, isoelectronic with neon: 1s² 2s² 2p⁶.'
+  57:
+    topic: u1-5
+    question: What is the electron configuration of the calcium ion, Ca²⁺?
+    A: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s¹
+    B: 1s² 2s² 2p⁶ 3s² 3p⁴
+    C: 1s² 2s² 2p⁶ 3s² 3p⁶
+    D: 1s² 2s² 2p⁶ 3s² 3p⁶ 4s²
+    answer: C
+    hint: Calcium has 20 electrons and loses its two outermost ones.
+    explanation: Neutral Ca is [Ar]4s²; losing both 4s electrons gives Ca²⁺ with 18 electrons, [Ar].
+  58:
+    topic: u1-5
+    question: When iron forms the ion Fe³⁺, which electrons are removed first, and what is the resulting configuration?
+    A: Three 3d electrons, giving [Ar]4s² 3d³
+    B: Three 4s electrons, giving [Ar]3d⁶
+    C: Two 3d electrons and one 4s electron, giving [Ar]4s¹ 3d⁴
+    D: The two 4s electrons and one 3d electron, giving [Ar]3d⁵
+    answer: D
+    hint: Transition metals lose their outermost shell (highest n) electrons first.
+    explanation: Fe is [Ar]4s² 3d⁶. The 4s electrons are lost first, then one 3d electron, giving [Ar]3d⁵.
+  59:
+    topic: u1-5
+    question: Which element's configuration most likely belongs to the atom with the lowest first ionization energy?
+    A: 1s² 2s² 2p³
+    B: 1s² 2s² 2p⁶ 3s¹
+    C: 1s² 2s²
+    D: 1s² 2s² 2p⁶ 3s² 3p¹
+    answer: B
+    hint: First ionization energy is lowest toward the lower left of the periodic table.
+    explanation: These are Na, Be, N and Al. Na has the lowest because its outer electron is in the third shell and is shielded by the core.
+  60:
+    topic: u1-5
+    question: How many core electrons and valence electrons does a sulfur atom have?
+    A: 10 core, 6 valence
+    B: 8 core, 8 valence
+    C: 12 core, 4 valence
+    D: 6 core, 10 valence
+    answer: A
+    hint: Sulfur is 1s² 2s² 2p⁶ 3s² 3p⁴. Valence electrons are in the outermost shell.
+    explanation: 1s² 2s² 2p⁶ gives 10 core electrons; 3s² 3p⁴ gives 6 valence electrons.
+  61:
+    topic: u1-5
+    question: What is the maximum number of electrons that a single orbital can hold?
+    A: '6'
+    B: '8'
+    C: '2'
+    D: '10'
+    answer: C
+    hint: Pauli exclusion principle.
+    explanation: An orbital holds at most 2 electrons with opposite spins. A p subshell (3 orbitals) holds 6; a d subshell (5 orbitals) holds 10.
+  62:
+    topic: u1-5
+    question: Why are electrons in higher-energy shells less stable?
+    A: They are farther from the nucleus, so the attractive force holding them is weaker
+    B: They have a lower mass
+    C: They are closer to the nucleus, so electron repulsion is greater
+    D: They have more protons attracting them
+    answer: A
+    hint: Use Coulomb's law.
+    explanation: Higher-energy shells are farther from the nucleus, so the attraction (∝ 1/r²) is smaller and the electrons are easier to remove.
+  63:
+    topic: u1-6
+    question: In a photoelectron spectrum, what does the position of a peak (on the energy axis) indicate?
+    A: The mass of the element
+    B: The number of electrons in that subshell
+    C: The charge on the nucleus only
+    D: The energy required to remove an electron from that subshell
+    answer: D
+    hint: Peaks are plotted against binding energy.
+    explanation: Peak position is the binding (ionization) energy of electrons in that subshell; the peak height is proportional to the number of electrons.
+  64:
+    topic: u1-6
+    question: 'A PES spectrum shows three peaks with relative heights 2 : 2 : 3. Which element is this?'
+    A: Oxygen
+    B: Nitrogen
+    C: Boron
+    D: Carbon
+    answer: B
+    hint: The peaks are 1s, 2s and 2p. Add up the electrons.
+    explanation: 1s² 2s² 2p³ has 7 electrons, which is nitrogen.
+  65:
+    topic: u1-6
+    question: 'A PES spectrum has five peaks with relative heights 2 : 2 : 6 : 2 : 3. Which element is this?'
+    A: Nitrogen
+    B: Phosphorus
+    C: Sulfur
+    D: Silicon
+    answer: B
+    hint: Write the configuration the five peaks represent and count electrons.
+    explanation: 1s² 2s² 2p⁶ 3s² 3p³ has 15 electrons, which is phosphorus.
+  66:
+    topic: u1-6
+    question: In a PES spectrum, which peak occurs at the highest binding energy?
+    A: All peaks are at the same energy
+    B: The outermost (valence) electrons
+    C: The 3p electrons of a period 3 element
+    D: The 1s electrons
+    answer: D
+    hint: Which electrons are held most tightly?
+    explanation: Core 1s electrons are closest to the nucleus and least shielded, so they have the highest binding energy.
+  67:
+    topic: u1-6
+    question: The 2s peak of silicon appears at a lower energy than the 2s peak of phosphorus. What best explains this?
+    A: Phosphorus has more protons, so its 2s electrons feel a greater nuclear charge at about the same distance
+    B: Phosphorus 2s electrons are farther from the nucleus
+    C: Silicon has more shielding electrons
+    D: Silicon has more protons
+    answer: A
+    hint: Compare nuclear charge and distance using Coulomb's law.
+    explanation: P has one more proton (15 vs 14), and the 2s electrons are in the same shell, so the attraction is stronger and more energy is needed to remove them.
+  68:
+    topic: u1-6
+    question: A photon of energy 20 MJ/mol ejects an electron whose binding energy is 18.7 MJ/mol. What happens to the leftover energy?
+    A: It is lost as mass
+    B: It is absorbed by the nucleus
+    C: It becomes the kinetic energy of the ejected electron
+    D: It is released as a neutron
+    answer: C
+    hint: Energy is conserved.
+    explanation: Photon energy = binding energy + kinetic energy of the ejected electron, so the electron leaves with about 1.3 MJ/mol.
+  69:
+    topic: u1-6
+    question: The 1s peak in sodium's PES is at a higher energy than the 1s peak in lithium. Why?
+    A: Sodium has fewer protons than lithium
+    B: Sodium's 1s electrons are farther from the nucleus
+    C: Sodium has fewer electrons
+    D: Sodium's nucleus has more protons, so its 1s electrons are more strongly attracted
+    answer: D
+    hint: Both have 1s² electrons in the first shell, so what differs?
+    explanation: Na has 11 protons and Li has 3. The 1s electrons are in the same shell but feel a larger nuclear charge in Na, so they are more tightly bound.
+  70:
+    topic: u1-6
+    question: 'Helium''s PES would show:'
+    A: A single peak representing two electrons
+    B: Two peaks of equal height
+    C: A single peak representing one electron
+    D: No peaks, because helium is a noble gas
+    answer: A
+    hint: Helium is 1s².
+    explanation: He has only 2 electrons, both in the 1s subshell, so there is just one peak with a height corresponding to 2 electrons.
+  71:
+    topic: u1-7
+    question: Which atom has the greatest first ionization energy?
+    A: Al
+    B: Si
+    C: Mg
+    D: Na
+    answer: B
+    hint: Ionization energy generally increases across a period, with small dips such as Al below Mg.
+    explanation: Moving across period 3, nuclear charge increases while shielding stays about the same, so Si has the highest first IE among these.
+  72:
+    topic: u1-7
+    question: Which atom is largest?
+    A: Mg
+    B: Li
+    C: Na
+    D: Be
+    answer: C
+    hint: Radius increases down a group and decreases across a period.
+    explanation: 'Na is in period 3, group 1: it has an extra shell compared to Li and Be and has less nuclear charge than Mg.'
+  73:
+    topic: u1-7
+    question: Which species has the largest radius?
+    A: Ar
+    B: Cl
+    C: Cl⁻
+    D: K⁺
+    answer: C
+    hint: Anions are larger than their parent atoms. Compare isoelectronic species by nuclear charge.
+    explanation: Cl⁻, Ar and K⁺ are isoelectronic (18 electrons), but Cl⁻ has the fewest protons (17), so the weakest pull and the largest radius. Neutral Cl is smaller than Cl⁻.
+  74:
+    topic: u1-7
+    question: Which is the correct order of radii for the isoelectronic ions O²⁻, F⁻, Na⁺ and Mg²⁺?
+    A: O²⁻ > F⁻ > Na⁺ > Mg²⁺
+    B: Mg²⁺ > Na⁺ > F⁻ > O²⁻
+    C: F⁻ > O²⁻ > Mg²⁺ > Na⁺
+    D: O²⁻ = F⁻ = Na⁺ = Mg²⁺
+    answer: A
+    hint: All have 10 electrons. More protons means a stronger pull.
+    explanation: 'With the same electron count, the ion with more protons has the smaller radius: Mg²⁺ (12 protons) is smallest and O²⁻ (8 protons) is largest.'
+  75:
+    topic: u1-7
+    question: Why is the radius of a cation smaller than that of its neutral atom?
+    A: The nucleus loses protons when it becomes an ion
+    B: Electrons are heavier in cations
+    C: The positive charge repels the nucleus
+    D: It has fewer electrons and often fewer shells, while the nuclear charge is unchanged, so the remaining electrons are pulled in more strongly
+    answer: D
+    hint: Think about electron-electron repulsion and the number of shells.
+    explanation: Removing electrons reduces repulsion (and often removes the outer shell), so the remaining electrons are drawn closer to the unchanged nucleus.
+  76:
+    topic: u1-7
+    question: Which atom has the greatest electronegativity?
+    A: N
+    B: F
+    C: O
+    D: Cl
+    answer: B
+    hint: Electronegativity increases toward the top-right of the periodic table (not counting noble gases).
+    explanation: Fluorine is small and has a high effective nuclear charge, so it attracts bonding electrons most strongly.
+  77:
+    topic: u1-7
+    question: Which explains why carbon is more electronegative than silicon?
+    A: Bonded electrons are closer to the nucleus and experience less shielding in C
+    B: C has more protons than Si
+    C: C has a larger atomic radius than Si
+    D: C atoms are heavier than Si atoms
+    answer: A
+    hint: Both are in group 14. What differs going down the group?
+    explanation: C is in period 2, so its valence electrons are closer to the nucleus and shielded only by 1s², while Si's are in the third shell with more shielding.
+  78:
+    topic: u1-7
+    question: Which explains why chlorine has a larger electron affinity than sulfur?
+    A: Cl has a lower ionization energy than S
+    B: An added electron is attracted to Cl with greater force than to S
+    C: An added electron enters a new subshell in S but not in Cl
+    D: Cl is lighter than S
+    answer: B
+    hint: Compare nuclear charge for atoms in the same period.
+    explanation: Cl has one more proton and about the same distance, so it attracts an added electron with greater force, releasing more energy.
+  79:
+    topic: u1-7
+    question: The first five ionization energies of an element are 578, 1817, 2745, 11 577 and 14 842 kJ/mol. Which ground-state configuration fits these data?
+    A: 1s² 2s² 2p⁶ 3s² 3p³
+    B: 1s² 2s² 2p⁶ 3s²
+    C: 1s² 2s² 2p⁶ 3s² 3p¹
+    D: 1s² 2s² 2p⁶ 3s¹
+    answer: C
+    hint: Look for the big jump, which occurs when a core electron is removed.
+    explanation: 'The large jump between IE₃ and IE₄ means the first three electrons are valence electrons and the fourth is a core electron. The element has 3 valence electrons: 3s² 3p¹ (aluminum).'
+  80:
+    topic: u1-7
+    question: Why is the second ionization energy of an element always greater than its first?
+    A: The second electron is always in a lower shell
+    B: The nucleus gains protons after the first ionization
+    C: Electrons are heavier after the first ionization
+    D: The electron is removed from a positive ion, where the nuclear charge is unchanged but there is less electron repulsion
+    answer: D
+    hint: 'Compare the species losing the electron: a neutral atom versus a +1 ion.'
+    explanation: After the first electron leaves, the same number of protons attracts fewer electrons, so each remaining electron is held more tightly.
+  81:
+    topic: u1-7
+    question: Why does ionization energy decrease down a group?
+    A: Valence electrons are farther from the nucleus and shielded by more core electrons
+    B: The valence electrons are in lower energy shells
+    C: The nuclear charge decreases
+    D: Atoms have fewer electrons
+    answer: A
+    hint: Think Coulomb's law and shielding.
+    explanation: Down a group, valence electrons occupy larger shells and are shielded by more core electrons, so they are held less tightly.
+  82:
+    topic: u1-7
+    question: Why is the first ionization energy of aluminum lower than that of magnesium?
+    A: Aluminum has a filled outer shell
+    B: Aluminum's outermost electron is in a 3p subshell, which is higher in energy and partly shielded by the 3s electrons
+    C: Aluminum has fewer protons than magnesium
+    D: Aluminum has a smaller atomic radius
+    answer: B
+    hint: Compare the subshell the removed electron comes from.
+    explanation: Mg removes a 3s electron; Al removes a 3p electron, which is slightly farther from the nucleus and shielded by 3s², so it is easier to remove despite Al's extra proton.
+  83:
+    topic: u1-7
+    question: How does effective nuclear charge change across a period from left to right?
+    A: It decreases
+    B: It stays the same
+    C: It increases
+    D: It increases then decreases
+    answer: C
+    hint: Core electrons shield valence electrons; what happens to the number of protons?
+    explanation: Protons increase while the number of core electrons stays the same, so each valence electron feels a greater net pull.
+  84:
+    topic: u1-8
+    question: Which element would react with calcium in a 1:1 ratio to form an ionic compound?
+    A: Magnesium
+    B: Potassium
+    C: Fluorine
+    D: Oxygen
+    answer: D
+    hint: Ca forms Ca²⁺. Which element forms a 2- ion?
+    explanation: Ca²⁺ pairs with O²⁻ to give CaO. F would give CaF₂, and K and Mg are metals that do not form ionic compounds with calcium.
+  85:
+    topic: u1-8
+    question: A metal X forms a cation with a charge of +2. What is the likely formula of its compound with nitrogen?
+    A: X₂N₃
+    B: X₂N
+    C: X₃N₂
+    D: XN
+    answer: C
+    hint: Nitride is N³⁻. Balance the charges using the least common multiple.
+    explanation: 3 × (+2) = +6 and 2 × (−3) = −6, so the formula is X₃N₂.
+  86:
+    topic: u1-8
+    question: Which compound would be predicted to have properties most similar to CaCl₂?
+    A: KCl, because K is in the same period as Ca
+    B: OCl₂, because it contains two chlorines
+    C: CaO, because it is also a calcium compound
+    D: MgCl₂, because Mg is in the same group as Ca
+    answer: D
+    hint: Elements in the same group tend to form analogous compounds.
+    explanation: Mg and Ca are both in group 2 and form 2+ ions, so MgCl₂ is analogous to CaCl₂.
+  87:
+    topic: u1-8
+    question: What is the formula of the compound formed between aluminum and oxygen?
+    A: Al₂O₃
+    B: AlO₃
+    C: AlO
+    D: Al₃O₂
+    answer: A
+    hint: Al forms Al³⁺; oxygen forms O²⁻.
+    explanation: 'Two Al³⁺ (+6) balance three O²⁻ (−6): Al₂O₃.'
+  88:
+    topic: u1-8
+    question: What is the formula of the compound formed between sodium and oxygen?
+    A: NaO₂
+    B: Na₂O
+    C: Na₂O₂
+    D: NaO
+    answer: B
+    hint: Na is in group 1 and O in group 16.
+    explanation: 'Two Na⁺ are needed to balance one O²⁻: Na₂O.'
+  89:
+    topic: u1-8
+    question: Which ion charges are typical for the main-group elements?
+    A: 'Group 1: +1, Group 2: +2, Group 16: −2, Group 17: −1'
+    B: 'Group 1: −1, Group 2: −2, Group 16: +2, Group 17: +1'
+    C: 'Group 1: +1, Group 2: +1, Group 16: −1, Group 17: −1'
+    D: 'Group 1: +2, Group 2: +1, Group 16: −1, Group 17: −2'
+    answer: A
+    hint: Atoms gain or lose electrons to reach a full outer shell.
+    explanation: The common charge reflects the number of electrons lost or gained to reach a noble-gas configuration.
+  90:
+    topic: u1-8
+    question: Which is the formula of lithium nitride?
+    A: Li₃N₂
+    B: LiN₃
+    C: Li₂N₃
+    D: Li₃N
+    answer: D
+    hint: Li⁺ and N³⁻.
+    explanation: 'Three Li⁺ balance one N³⁻: Li₃N.'
+  91:
+    topic: u1-8
+    question: Why do atoms form ions?
+    A: To increase their atomic mass
+    B: To gain more protons
+    C: To achieve a complete outer shell of electrons
+    D: To make the nucleus stable by emitting radiation
+    answer: C
+    hint: Think of noble-gas configurations.
+    explanation: Atoms gain or lose valence electrons to reach a full valence shell, as in the nearest noble gas.
+  92:
+    topic: u1-8
+    question: Which of the following transition metals has more than one common charge?
+    A: Zn
+    B: Fe
+    C: Ag
+    D: Cd
+    answer: B
+    hint: Zn²⁺, Cd²⁺ and Ag⁺ are essentially the only ions of their elements.
+    explanation: Fe forms Fe²⁺ and Fe³⁺, so iron compounds need Roman numerals (iron(II) or iron(III)).

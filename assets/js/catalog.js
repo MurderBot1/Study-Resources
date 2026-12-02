@@ -153,8 +153,22 @@ window.CATALOG = {
       id: "ap-chemistry-langberg",
       title: "AP Chemistry",
       subtitle: "AP Chemistry · Mr. Langberg · Units 0–9",
-      quizzes: [],
-      flashcards: []
+      quizzes: [
+        {
+          title: "Unit 1: Atomic Structure and Properties",
+          description: "Moles and molar mass, mass spectra, composition and naming of pure substances, mixtures, electron configuration, PES, periodic trends, and ionic compounds.",
+          meta: "92 questions · hints",
+          quiz: "unit-1"
+        }
+      ],
+      flashcards: [
+        {
+          title: "Unit 1 flashcards: Atomic Structure and Properties",
+          description: "Key terms, formulas and rules from Unit 1 (Topics 1.1–1.8)",
+          meta: "86 cards",
+          href: "flashcards/unit-1/"
+        }
+      ]
     }
   ]
 };
