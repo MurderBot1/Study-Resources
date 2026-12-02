@@ -148,6 +148,13 @@ window.CATALOG = {
         }
       ],
       flashcards: []
+    },
+    {
+      id: "ap-chemistry-langberg",
+      title: "AP Chemistry",
+      subtitle: "AP Chemistry · Mr. Langberg · Units 0–9",
+      quizzes: [],
+      flashcards: []
     }
   ]
 };
