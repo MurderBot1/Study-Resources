@@ -183,6 +183,12 @@ window.CATALOG = {
           description: "Reaction rates, rate laws and reaction order, integrated rate laws and half-life, elementary reactions, the collision model, energy profiles, mechanisms, and catalysis.",
           meta: "87 questions · hints",
           quiz: "unit-5"
+        },
+        {
+          title: "Unit 6: Thermodynamics",
+          description: "Endothermic and exothermic processes, energy diagrams, heat transfer and calorimetry, phase changes, enthalpy of reaction, bond enthalpies, enthalpy of formation, and Hess's law.",
+          meta: "67 questions · hints",
+          quiz: "unit-6"
         }
       ],
       flashcards: [
@@ -215,6 +221,12 @@ window.CATALOG = {
           description: "Key terms, equations and concepts from Unit 5 (Topics 5.1–5.11)",
           meta: "50 cards",
           href: "flashcards/unit-5/"
+        },
+        {
+          title: "Unit 6 flashcards: Thermodynamics",
+          description: "Key terms, equations and values from Unit 6 (Topics 6.1–6.9)",
+          meta: "43 cards",
+          href: "flashcards/unit-6/"
         }
       ]
     }

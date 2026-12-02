@@ -1,0 +1,697 @@
+# Unit 6: Thermodynamics
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 6: Thermodynamics'
+description: Endothermic and exothermic processes, energy diagrams, heat transfer, calorimetry, phase changes, enthalpy of reaction, bond enthalpies, enthalpy of formation and Hess's law.
+topics:
+  u6-1:
+    title: 6.1 Endothermic and Exothermic Processes
+  u6-2:
+    title: 6.2 Energy Diagrams
+  u6-3:
+    title: 6.3 Heat Transfer and Thermal Equilibrium
+  u6-4:
+    title: 6.4 Heat Capacity and Calorimetry
+  u6-5:
+    title: 6.5 Energy of Phase Changes
+  u6-6:
+    title: 6.6 Introduction to Enthalpy of Reaction
+  u6-7:
+    title: 6.7 Bond Enthalpies
+  u6-8:
+    title: 6.8 Enthalpy of Formation
+  u6-9:
+    title: 6.9 Hess's Law
+questions:
+  1:
+    topic: u6-1
+    question: What is the difference between heat and temperature?
+    A: Heat is energy transferred between objects at different temperatures; temperature measures the average kinetic energy of the particles
+    B: They are the same thing
+    C: Heat measures the average kinetic energy; temperature is energy transferred
+    D: Heat is measured in kelvin; temperature is measured in joules
+    answer: A
+    hint: One is a transfer; the other is a measure of average motion.
+    explanation: Temperature reflects average kinetic energy; heat (q) is the energy that flows from a hotter to a colder object.
+  2:
+    topic: u6-1
+    question: What is the sign convention for energy absorbed by the system from its surroundings?
+    A: Zero
+    B: It depends on the reaction
+    C: Negative (exothermic)
+    D: Positive (endothermic)
+    answer: D
+    hint: Energy gained by the system is positive.
+    explanation: ΔH > 0 means the system absorbs heat (endothermic).
+  3:
+    topic: u6-1
+    question: A process releases heat to the surroundings. How is it classified and what is the sign of ΔH?
+    A: Endothermic, ΔH < 0
+    B: Exothermic, ΔH < 0
+    C: Exothermic, ΔH > 0
+    D: Endothermic, ΔH > 0
+    answer: B
+    hint: Energy leaves the system.
+    explanation: 'Heat released to the surroundings makes the system''s enthalpy decrease: exothermic with a negative ΔH.'
+  4:
+    topic: u6-1
+    question: Which process is exothermic?
+    A: Ice melting
+    B: Breaking the H–H bond in H₂
+    C: Water vapor condensing into liquid water
+    D: Liquid water evaporating
+    answer: C
+    hint: Think about whether particles move to a more stable (lower energy) arrangement.
+    explanation: Condensation forms IMFs, releasing energy. Melting, evaporation and bond breaking all require energy.
+  5:
+    topic: u6-1
+    question: 'Which of these are endothermic: I. evaporation of methanol, II. combustion of methanol, III. condensation (reverse sublimation) of methanol vapor at −150 °C?'
+    A: I and II only
+    B: I only
+    C: II and III only
+    D: III only
+    answer: B
+    hint: Which processes absorb energy to move to higher-energy states?
+    explanation: Evaporation requires energy to overcome IMFs. Combustion and condensation both release energy.
+  6:
+    topic: u6-1
+    question: Why do you feel especially cold when you get out of water before drying off?
+    A: Evaporation of water is exothermic and releases heat to the air
+    B: The air temperature is colder than the water
+    C: The water is colder than the air
+    D: Evaporation of water is endothermic and absorbs heat from your body
+    answer: D
+    hint: Which phase change is occurring on your skin?
+    explanation: Water evaporating absorbs energy from your skin, cooling you.
+  7:
+    topic: u6-1
+    question: Snowflakes form as water droplets crystallize on a cold day. Which claim is best?
+    A: Crystallization is exothermic because energy is released as IMFs form and heat flows to the surroundings
+    B: Crystallization is endothermic because freezing absorbs heat
+    C: Crystallization is endothermic because the temperature decreases
+    D: Crystallization neither absorbs nor releases energy
+    answer: A
+    hint: Freezing is the reverse of melting.
+    explanation: Freezing releases energy to the surroundings as the particles move into a lower-energy, more ordered arrangement.
+  8:
+    topic: u6-1
+    question: 'Breaking chemical bonds is generally:'
+    A: Always spontaneous
+    B: Exothermic
+    C: Endothermic
+    D: Neither
+    answer: C
+    hint: Atoms are more stable when bonded.
+    explanation: Energy must be supplied to separate bonded atoms; forming bonds releases energy.
+  9:
+    topic: u6-1
+    question: 'Forming chemical bonds from free atoms is generally:'
+    A: Exothermic
+    B: Endothermic
+    C: Nonspontaneous
+    D: Neither
+    answer: A
+    hint: The bonded configuration is lower in energy.
+    explanation: Bond formation releases energy.
+  10:
+    topic: u6-1
+    question: One calorie is equal to how many joules?
+    A: 41.84 J
+    B: 0.239 J
+    C: 1000 J
+    D: 4.184 J
+    answer: D
+    hint: This is the specific heat capacity of water in J/g·°C.
+    explanation: 1 cal = 4.184 J.
+  11:
+    topic: u6-2
+    question: What is the formula for the enthalpy change of a reaction using an energy diagram?
+    A: ΔH = H_reactants − H_products
+    B: ΔH = H_products − H_reactants
+    C: ΔH = H_products + H_reactants
+    D: ΔH = H_transition state
+    answer: B
+    hint: Final minus initial.
+    explanation: ΔH is the difference between the products' and the reactants' energy.
+  12:
+    topic: u6-2
+    question: On an energy diagram, the products are higher in energy than the reactants. What is ΔH?
+    A: Negative (exothermic)
+    B: It cannot be determined
+    C: Positive (endothermic)
+    D: Zero
+    answer: C
+    hint: Energy is absorbed.
+    explanation: H_products > H_reactants means ΔH > 0.
+  13:
+    topic: u6-2
+    question: On an energy diagram, the products are lower in energy than the reactants. What is true?
+    A: The reaction has no activation energy
+    B: The reaction is exothermic and ΔH is positive
+    C: The reaction is exothermic and ΔH is negative
+    D: The reaction is endothermic and ΔH is negative
+    answer: C
+    hint: Energy is released.
+    explanation: Lower product energy means the system releases heat to the surroundings.
+  14:
+    topic: u6-2
+    question: Which sketch represents an endothermic reaction?
+    A: A curve in which the products end at a higher level than the reactants
+    B: A curve with no peak
+    C: A curve in which the products end at a lower level than the reactants
+    D: A flat line
+    answer: A
+    hint: Compare the starting and ending levels.
+    explanation: Endothermic reactions end higher in energy than they started.
+  15:
+    topic: u6-3
+    question: What happens when a hot object touches a cold object?
+    A: Energy flows from the cold object to the hot object
+    B: Energy flows from the hot object to the cold object through particle collisions until they reach thermal equilibrium
+    C: Both objects heat up
+    D: No energy flows
+    answer: B
+    hint: Think about collisions between fast and slow particles.
+    explanation: Collisions transfer kinetic energy from the faster, hotter particles to the slower particles until the average KE is equal.
+  16:
+    topic: u6-3
+    question: What is true at thermal equilibrium?
+    A: The two objects have the same heat content
+    B: One object has no energy
+    C: The two objects have the same mass
+    D: The two objects have the same temperature
+    answer: D
+    hint: Average kinetic energies are equal.
+    explanation: At thermal equilibrium the temperature is uniform and there is no net transfer of heat.
+  17:
+    topic: u6-3
+    question: A hot piece of nickel at 80 °C is placed in 100 mL of water at 20 °C. Which prediction is best?
+    A: The final temperature cannot be determined
+    B: The final temperature is exactly 50 °C
+    C: The final temperature lies between 20 °C and 50 °C because water has a high heat capacity
+    D: The final temperature is between 50 °C and 80 °C because nickel is dense
+    answer: C
+    hint: Water needs a lot of energy to change temperature.
+    explanation: Water's large mass and heat capacity mean the temperature of the nickel changes much more than the water's, so the equilibrium is closer to 20 °C.
+  18:
+    topic: u6-3
+    question: 1 mol of O₂ at 0 °C is mixed with 2 mol of O₂ at 40 °C in a rigid insulated container. What is the final temperature?
+    A: Exactly 20 °C
+    B: Between 20 °C and 40 °C (about 27 °C)
+    C: Exactly 10 °C
+    D: Between 0 °C and 20 °C
+    answer: B
+    hint: There is more of the warmer gas.
+    explanation: 'Weighted average: (1×0 + 2×40) ÷ 3 ≈ 27 °C.'
+  19:
+    topic: u6-3
+    question: Which statement best describes why heat flows from a warmer body to a cooler body?
+    A: Particles in the cooler body are heavier
+    B: Cooler bodies have more potential energy
+    C: Warm bodies contain more atoms
+    D: Particles in the warmer body have greater average kinetic energy and transfer energy through collisions
+    answer: D
+    hint: Collisions between particles.
+    explanation: The faster-moving particles lose KE to slower particles on collision.
+  20:
+    topic: u6-4
+    question: What is the equation relating heat to temperature change?
+    A: q = mcΔT
+    B: q = m + cΔT
+    C: q = mc/ΔT
+    D: q = cΔT/m
+    answer: A
+    hint: q = mass × specific heat × temperature change.
+    explanation: q = mcΔT, with c in J/g·°C (or J/g·K).
+  21:
+    topic: u6-4
+    question: How much energy would 3.78 L (3780 g) of water absorb to go from 20.9 °C to 100.0 °C? (c = 4.184 J/g·°C)
+    A: About 12 500 kJ
+    B: About 1250 kJ
+    C: About 330 kJ
+    D: About 1.25 kJ
+    answer: B
+    hint: ΔT = 79.1 °C. Convert J to kJ at the end.
+    explanation: q = (3780 g)(4.184 J/g·°C)(79.1 °C) = 1.25 × 10⁶ J = 1250 kJ.
+  22:
+    topic: u6-4
+    question: How much heat is needed to raise the temperature of 50.0 g of water by 10.0 °C?
+    A: 2092 J
+    B: 502 J
+    C: 209 J
+    D: 20 920 J
+    answer: A
+    hint: q = mcΔT with c = 4.184.
+    explanation: (50.0)(4.184)(10.0) = 2092 J.
+  23:
+    topic: u6-4
+    question: A 14.6 g metal sample at 100.0 °C is placed in a calorimeter with 75 g of water at 21.2 °C. The final temperature is 27.9 °C. What is the specific heat of the metal? (c of water = 4.184 J/g·°C)
+    A: About 0.20 J/g·°C
+    B: About 20 J/g·°C
+    C: About 4.2 J/g·°C
+    D: About 2.0 J/g·°C
+    answer: D
+    hint: The heat gained by the water equals the heat lost by the metal.
+    explanation: q_water = (75)(4.184)(6.7) = 2.1 × 10³ J. c_metal = 2.1 × 10³ ÷ [(14.6)(72.1)] ≈ 2.0 J/g·°C.
+  24:
+    topic: u6-4
+    question: In a calorimetry experiment, what is the relationship between the heat absorbed by the water and the heat of the process (assuming no losses)?
+    A: q_water = 0
+    B: q_water = q_process
+    C: q_water = −q_process
+    D: q_water = 2q_process
+    answer: C
+    hint: Energy is conserved.
+    explanation: Whatever the process releases, the water absorbs, and vice versa.
+  25:
+    topic: u6-4
+    question: A student dissolves 7.42 g of a compound in 100.0 mL of water and the temperature rises from 19.6 °C to 23.0 °C. What is the energy released per gram of compound? (Solution mass = 107.42 g, c = 4.184 J/g·°C)
+    A: About 3.4 J/g
+    B: About 14.2 J/g
+    C: About 206 J/g
+    D: About 1530 J/g
+    answer: C
+    hint: q = mcΔT for the solution, then divide by the mass of the compound.
+    explanation: q = (107.42)(4.184)(3.4) = 1528 J; 1528 ÷ 7.42 ≈ 206 J/g.
+  26:
+    topic: u6-4
+    question: If the compound in the previous question is BaCl₂ (208.2 g/mol), what is ΔH_soln?
+    A: About −206 kJ/mol
+    B: About −42.9 kJ/mol
+    C: About +1.53 kJ/mol
+    D: About +42.9 kJ/mol
+    answer: B
+    hint: The solution got warmer, so the dissolution released heat. Multiply J/g by g/mol.
+    explanation: 206 J/g × 208.2 g/mol = 42.9 kJ/mol released, so ΔH = −42.9 kJ/mol.
+  27:
+    topic: u6-4
+    question: 'Which metal heats up the most when the same amount of heat (1000 J) is added to equal masses? (Specific heats: Al 0.90, Cu 0.39, Fe 0.45, Pb 0.13 J/g·°C)'
+    A: Pb
+    B: Al
+    C: Fe
+    D: Cu
+    answer: A
+    hint: A smaller specific heat means a larger ΔT per joule.
+    explanation: ΔT = q/(mc), so the smallest c gives the largest temperature rise.
+  28:
+    topic: u6-4
+    question: 'The first law of thermodynamics states that:'
+    A: Heat flows from cold to hot
+    B: Entropy always increases
+    C: Energy can be created in reactions
+    D: Energy is conserved in chemical and physical processes
+    answer: D
+    hint: Energy is transferred, not created.
+    explanation: The energy lost by the system equals the energy gained by the surroundings.
+  29:
+    topic: u6-4
+    question: Why does water have a much higher heat capacity than most metals?
+    A: More energy is needed to change its temperature per gram, due to hydrogen bonding and its ability to store energy in molecular motion
+    B: Water has a higher density
+    C: Water has a lower molar mass than metals only
+    D: Water is a liquid
+    answer: A
+    hint: 'Compare c: 4.184 J/g·°C for water versus about 0.4 for copper.'
+    explanation: Water's c is large because added energy goes into many modes of motion and IMFs, so its temperature rises slowly.
+  30:
+    topic: u6-5
+    question: What happens to the temperature of a pure substance while it melts?
+    A: It oscillates
+    B: It decreases
+    C: It increases
+    D: It stays constant
+    answer: D
+    hint: The energy goes to overcoming IMFs.
+    explanation: During a phase change the added energy changes potential energy, not the average KE, so T is constant.
+  31:
+    topic: u6-5
+    question: In a heating curve, what determines the slope of the line segments for the solid, liquid and gas phases?
+    A: The enthalpy of vaporization
+    B: The mass only
+    C: The specific heat capacity of each phase
+    D: The enthalpy of fusion
+    answer: C
+    hint: Heating within a phase uses q = mcΔT.
+    explanation: A steeper slope means a smaller specific heat.
+  32:
+    topic: u6-5
+    question: Why is ΔH_vap larger than ΔH_fus for a substance?
+    A: Gases have lower energy
+    B: Vaporization completely separates particles by overcoming nearly all IMFs, whereas melting only allows them to flow
+    C: Liquids have fewer IMFs than solids
+    D: Melting requires more bonds to be broken
+    answer: B
+    hint: Compare the particle separations.
+    explanation: Moving particles from the liquid into the gas phase requires overcoming nearly all attractions.
+  33:
+    topic: u6-5
+    question: It takes 334 J to melt 1 g of ice. How much energy is released when 1 g of water freezes?
+    A: 0 J
+    B: 334 J
+    C: −334 J
+    D: 668 J
+    answer: B
+    hint: The reverse process has the opposite sign but the same magnitude.
+    explanation: ΔH_freezing = −ΔH_fusion, so 334 J is released.
+  34:
+    topic: u6-5
+    question: How much energy is required to completely boil 2.0 mol of water starting at room temperature? (ΔH_vap = 40.65 kJ/mol)
+    A: More than 81.3 kJ
+    B: Exactly 81.3 kJ
+    C: Less than 40.65 kJ
+    D: Exactly 40.65 kJ
+    answer: A
+    hint: The water must also be heated to 100 °C.
+    explanation: 81.3 kJ is needed for vaporization alone; additional energy is needed to heat the liquid from room temperature to 100 °C.
+  35:
+    topic: u6-5
+    question: How does the energy released by 1 g of a substance condensing compare with the energy released by 1 g of the substance freezing?
+    A: More energy is released on freezing
+    B: The same energy is released
+    C: More energy is released on condensation
+    D: No energy is released by either
+    answer: C
+    hint: ΔH_vap > ΔH_fus.
+    explanation: Because vaporization takes more energy than fusion, condensation releases more than freezing.
+  36:
+    topic: u6-5
+    question: What is the molar enthalpy of condensation for water if ΔH_vap = 40.65 kJ/mol?
+    A: 0 kJ/mol
+    B: +40.65 kJ/mol
+    C: −81.3 kJ/mol
+    D: −40.65 kJ/mol
+    answer: D
+    hint: Reverse the process, reverse the sign.
+    explanation: ΔH_cond = −ΔH_vap.
+  37:
+    topic: u6-5
+    question: Which would melt 1.0 mol of ice? (ΔH_fus = 6.01 kJ/mol)
+    A: Absorb 40.65 kJ
+    B: Absorb 6.01 kJ
+    C: Release 40.65 kJ
+    D: Release 6.01 kJ
+    answer: B
+    hint: Melting is endothermic.
+    explanation: Melting 1 mol of ice requires 6.01 kJ.
+  38:
+    topic: u6-6
+    question: For 3CO(g) + Fe₂O₃(s) → 2Fe(s) + 3CO₂(g) + 24.7 kJ, what is ΔH_rxn?
+    A: +49.4 kJ/mol_rxn
+    B: −49.4 kJ/mol_rxn
+    C: −24.7 kJ/mol_rxn
+    D: +24.7 kJ/mol_rxn
+    answer: C
+    hint: Heat is on the product side.
+    explanation: Heat is released, so the reaction is exothermic with ΔH = −24.7 kJ per mole of reaction as written.
+  39:
+    topic: u6-6
+    question: For 3CO + Fe₂O₃ → 2Fe + 3CO₂, ΔH = −24.7 kJ. How much heat is released when 4 mol of Fe is produced?
+    A: 98.8 kJ
+    B: 24.7 kJ
+    C: 12.35 kJ
+    D: 49.4 kJ
+    answer: D
+    hint: The equation makes 2 mol Fe per 24.7 kJ.
+    explanation: '4 mol Fe is two times the equation: 2 × 24.7 = 49.4 kJ.'
+  40:
+    topic: u6-6
+    question: For 3CO + Fe₂O₃ → 2Fe + 3CO₂, ΔH = −24.7 kJ. How much heat is released when 42.5 g of Fe (55.85 g/mol) is produced?
+    A: 9.40 kJ
+    B: 18.8 kJ
+    C: 24.7 kJ
+    D: 1.88 kJ
+    answer: A
+    hint: Convert g Fe to moles, then use 24.7 kJ per 2 mol Fe.
+    explanation: 42.5 ÷ 55.85 = 0.761 mol Fe × (24.7 kJ / 2 mol) = 9.40 kJ.
+  41:
+    topic: u6-6
+    question: For 3CO + Fe₂O₃ → 2Fe + 3CO₂, ΔH = −24.7 kJ. How much heat is released when 90.0 g of Fe₂O₃ (159.69 g/mol) reacts?
+    A: 13.9 kJ
+    B: 27.8 kJ
+    C: 4.64 kJ
+    D: 24.7 kJ
+    answer: A
+    hint: 1 mol Fe₂O₃ corresponds to 24.7 kJ.
+    explanation: 90.0 ÷ 159.69 = 0.564 mol; × 24.7 kJ/mol = 13.9 kJ.
+  42:
+    topic: u6-6
+    question: How does ΔH change if you double all the coefficients in an equation?
+    A: ΔH halves
+    B: ΔH stays the same
+    C: ΔH changes sign
+    D: ΔH doubles
+    answer: D
+    hint: ΔH is per mole of reaction as written.
+    explanation: Doubling the amounts of reactants and products doubles the energy exchanged.
+  43:
+    topic: u6-6
+    question: Which statement is true for an exothermic reaction at constant pressure?
+    A: ΔH is zero
+    B: ΔH is negative and heat is released to the surroundings
+    C: ΔH is positive and heat is absorbed
+    D: The surroundings get colder
+    answer: B
+    hint: Surroundings gain energy.
+    explanation: Heat is transferred to the surroundings, warming them.
+  44:
+    topic: u6-7
+    question: How can the enthalpy change of a reaction be estimated from bond enthalpies?
+    A: ΔH ≈ Σ(bonds broken) + Σ(bonds formed)
+    B: ΔH ≈ the bond energy of the weakest bond
+    C: ΔH ≈ Σ(bonds broken) − Σ(bonds formed)
+    D: ΔH ≈ Σ(bonds formed) − Σ(bonds broken)
+    answer: C
+    hint: Breaking costs energy; forming releases energy.
+    explanation: ΔH = energy in (breaking) − energy out (forming).
+  45:
+    topic: u6-7
+    question: Use bond enthalpies (N≡N 941, H–H 432, N–H 391 kJ/mol) to calculate ΔH for N₂ + 3H₂ → 2NH₃.
+    A: −109 kJ
+    B: +109 kJ
+    C: −2346 kJ
+    D: +2237 kJ
+    answer: A
+    hint: 'Broken: 1 N≡N + 3 H–H. Formed: 6 N–H.'
+    explanation: 'Broken: 941 + 3(432) = 2237. Formed: 6(391) = 2346. ΔH = 2237 − 2346 = −109 kJ.'
+  46:
+    topic: u6-7
+    question: Use bond enthalpies (H–H 432, Cl–Cl 239, H–Cl 427 kJ/mol) to calculate ΔH for H₂ + Cl₂ → 2HCl.
+    A: +671 kJ
+    B: −854 kJ
+    C: −183 kJ
+    D: +183 kJ
+    answer: C
+    hint: 'Broken: H–H and Cl–Cl. Formed: 2 H–Cl.'
+    explanation: 432 + 239 = 671 broken; 2(427) = 854 formed; 671 − 854 = −183 kJ.
+  47:
+    topic: u6-7
+    question: Use bond enthalpies (C–H 413, O=O 495, C=O in CO₂ 799, O–H 467 kJ/mol) to calculate ΔH for CH₄ + 2O₂ → CO₂ + 2H₂O(g).
+    A: −2642 kJ
+    B: −824 kJ
+    C: +824 kJ
+    D: −3466 kJ
+    answer: B
+    hint: 'Broken: 4 C–H and 2 O=O. Formed: 2 C=O and 4 O–H.'
+    explanation: 'Broken: 4(413) + 2(495) = 2642. Formed: 2(799) + 4(467) = 3466. ΔH = 2642 − 3466 = −824 kJ.'
+  48:
+    topic: u6-7
+    question: Use bond enthalpies (C–C 347, C–H 413, O=O 495, C=O in CO₂ 799, O–H 467 kJ/mol) to calculate ΔH for C₃H₈ + 5O₂ → 3CO₂ + 4H₂O(g).
+    A: −6473 kJ
+    B: −8530 kJ
+    C: +2057 kJ
+    D: −2057 kJ
+    answer: D
+    hint: 'Broken: 2 C–C, 8 C–H, 5 O=O. Formed: 6 C=O, 8 O–H.'
+    explanation: 'Broken: 2(347) + 8(413) + 5(495) = 6473. Formed: 6(799) + 8(467) = 8530. ΔH = 6473 − 8530 = −2057 kJ.'
+  49:
+    topic: u6-7
+    question: Use bond enthalpies (C–H 413, C–C 347, C–O 358, O–H 467, O=O 495, C=O in CO₂ 799 kJ/mol) to estimate ΔH for CH₃CH₂OH + 3O₂ → 2CO₂ + 3H₂O(g).
+    A: About +1276 kJ
+    B: About −1276 kJ
+    C: About −5998 kJ
+    D: About −4722 kJ
+    answer: B
+    hint: 'Broken: 5 C–H, 1 C–C, 1 C–O, 1 O–H, 3 O=O. Formed: 4 C=O, 6 O–H.'
+    explanation: 'Broken: 5(413) + 347 + 358 + 467 + 3(495) = 4722. Formed: 4(799) + 6(467) = 5998. ΔH = 4722 − 5998 = −1276 kJ.'
+  50:
+    topic: u6-7
+    question: Which bond would have the highest bond enthalpy?
+    A: N–H
+    B: N–N
+    C: N=N
+    D: N≡N
+    answer: D
+    hint: Bond order matters.
+    explanation: Triple bonds are stronger than double or single bonds between the same atoms (941 vs. 418 vs. 160 kJ/mol).
+  51:
+    topic: u6-7
+    question: If the bonds broken require 1000 kJ and the bonds formed release 1200 kJ, what is ΔH and what type of reaction is it?
+    A: −200 kJ, exothermic
+    B: −200 kJ, endothermic
+    C: +2200 kJ, exothermic
+    D: +200 kJ, endothermic
+    answer: A
+    hint: More energy released than required.
+    explanation: ΔH = 1000 − 1200 = −200 kJ, so the reaction releases net energy.
+  52:
+    topic: u6-8
+    question: What does the standard enthalpy of formation (ΔH°_f) of a compound describe?
+    A: The enthalpy change when 1 mole dissolves
+    B: The enthalpy change when 1 mole of the compound burns
+    C: The enthalpy change when 1 mole of the compound forms from its elements in their standard states
+    D: The energy needed to break all its bonds
+    answer: C
+    hint: Formation from elements.
+    explanation: ΔH°_f refers to forming one mole of compound from its elements in their standard states at 25 °C and 1 atm.
+  53:
+    topic: u6-8
+    question: What is ΔH°_f for O₂(g)?
+    A: 1 kJ/mol
+    B: −393.5 kJ/mol
+    C: 0 kJ/mol
+    D: +496 kJ/mol
+    answer: C
+    hint: An element in its standard state is formed from itself.
+    explanation: Elements in their standard states have ΔH°_f = 0.
+  54:
+    topic: u6-8
+    question: What is the formula for calculating ΔH°_rxn from enthalpies of formation?
+    A: ΔH°_rxn = ΣΔH°_f(reactants) − ΣΔH°_f(products)
+    B: ΔH°_rxn = ΣΔH°_f(products) + ΣΔH°_f(reactants)
+    C: ΔH°_rxn = ΔH°_f of the heaviest product
+    D: ΔH°_rxn = ΣΔH°_f(products) − ΣΔH°_f(reactants)
+    answer: D
+    hint: Products minus reactants, weighted by coefficients.
+    explanation: Multiply each ΔH°_f by its coefficient before summing.
+  55:
+    topic: u6-8
+    question: Which equation represents the formation of ammonia, NH₃(g), for ΔH°_f?
+    A: 1/2 N₂(g) + 3/2 H₂(g) → NH₃(g)
+    B: NH₃(g) → 1/2 N₂(g) + 3/2 H₂(g)
+    C: N(g) + 3H(g) → NH₃(g)
+    D: N₂(g) + 3H₂(g) → 2NH₃(g)
+    answer: A
+    hint: One mole of the compound from its elements in standard states.
+    explanation: The formation reaction forms exactly one mole of NH₃ from N₂ and H₂.
+  56:
+    topic: u6-8
+    question: Use ΔH°_f values (C₃H₈(g) −103.85, CO₂(g) −393.5, H₂O(g) −241.82, O₂(g) 0 kJ/mol) to calculate ΔH° for C₃H₈ + 5O₂ → 3CO₂ + 4H₂O(g).
+    A: About −2252 kJ
+    B: About −2044 kJ
+    C: About +2044 kJ
+    D: About −1148 kJ
+    answer: B
+    hint: 'Products: 3 CO₂ + 4 H₂O. Reactants: C₃H₈ + 5 O₂.'
+    explanation: '[3(−393.5) + 4(−241.82)] − [−103.85 + 0] = −2147.8 + 103.85 ≈ −2044 kJ.'
+  57:
+    topic: u6-8
+    question: 'Using ΔH°_f (C₂H₂ +227.4, CO₂ −393.5, H₂O(g) −241.8 kJ/mol), what is the ΔH° for the combustion of acetylene: 2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O(g)?'
+    A: About −1256 kJ
+    B: About −2057 kJ
+    C: About −2512 kJ
+    D: About +2512 kJ
+    answer: C
+    hint: 'Be careful with the coefficients: 2 mol C₂H₂, 4 mol CO₂, 2 mol H₂O.'
+    explanation: '[4(−393.5) + 2(−241.8)] − [2(227.4)] = −2057.6 − 454.8 = −2512 kJ, which is −1256 kJ per mole of C₂H₂.'
+  58:
+    topic: u6-8
+    question: The ΔH°_f of CO₂(g) is −393.5 kJ/mol. What is ΔH° for 2CO₂(g) → 2C(s) + 2O₂(g)?
+    A: +787 kJ
+    B: −787 kJ
+    C: −393.5 kJ
+    D: +393.5 kJ
+    answer: A
+    hint: Reverse the formation reaction and double it.
+    explanation: Formation of 2 mol CO₂ is −787 kJ; the reverse is +787 kJ.
+  59:
+    topic: u6-8
+    question: Which of the following has ΔH°_f = 0?
+    A: Br(g)
+    B: Br₂(g)
+    C: HBr(g)
+    D: Br₂(l)
+    answer: D
+    hint: The element in its standard state at 25 °C and 1 atm.
+    explanation: Bromine is a liquid under standard conditions, so Br₂(l) has ΔH°_f = 0.
+  60:
+    topic: u6-9
+    question: What does Hess's law state?
+    A: Enthalpy is always negative
+    B: The enthalpy change of an overall reaction equals the sum of the enthalpy changes of its steps
+    C: Reactions have only one pathway
+    D: Energy cannot be created
+    answer: B
+    hint: Add the steps.
+    explanation: If a reaction occurs in a series of steps, ΔH_overall = ΣΔH_steps.
+  61:
+    topic: u6-9
+    question: What happens to ΔH when you reverse a reaction?
+    A: ΔH becomes zero
+    B: ΔH doubles
+    C: The sign of ΔH is reversed
+    D: ΔH stays the same
+    answer: C
+    hint: The reverse process undoes the energy change.
+    explanation: ΔH(reverse) = −ΔH(forward).
+  62:
+    topic: u6-9
+    question: What happens to ΔH when you multiply the reaction coefficients by 3?
+    A: ΔH changes sign
+    B: ΔH is divided by 3
+    C: ΔH remains unchanged
+    D: ΔH is multiplied by 3
+    answer: D
+    hint: Three times as many moles react.
+    explanation: ΔH is proportional to the amount of reaction.
+  63:
+    topic: u6-9
+    question: Use Hess's law with C(s) + O₂(g) → CO₂(g), ΔH = −393.5 kJ; and H₂(g) + 1/2 O₂(g) → H₂O(l), ΔH = −285.8 kJ. What is ΔH for C(s) + 2H₂O(l) → CO₂(g) + 2H₂(g)?
+    A: +965.1 kJ
+    B: +178.1 kJ
+    C: −178.1 kJ
+    D: −965.1 kJ
+    answer: B
+    hint: Reverse and double the second reaction, then add to the first.
+    explanation: −393.5 + 2(+285.8) = +178.1 kJ.
+  64:
+    topic: u6-9
+    question: Use C(s) + O₂ → CO₂, ΔH = −393.5 kJ; H₂ + 1/2 O₂ → H₂O(l), ΔH = −285.8 kJ; CH₄ + 2O₂ → CO₂ + 2H₂O(l), ΔH = −890.8 kJ. What is ΔH for C(s) + 2H₂(g) → CH₄(g)?
+    A: −74.3 kJ
+    B: +74.3 kJ
+    C: −1570 kJ
+    D: +890.8 kJ
+    answer: A
+    hint: Use reaction 1 as written, reaction 2 multiplied by 2, and reverse reaction 3.
+    explanation: (−393.5) + 2(−285.8) + 890.8 = −74.3 kJ.
+  65:
+    topic: u6-9
+    question: ΔH for 2A → B is −50 kJ and ΔH for B → C is +20 kJ. What is ΔH for 2A → C?
+    A: +70 kJ
+    B: −30 kJ
+    C: +30 kJ
+    D: −70 kJ
+    answer: B
+    hint: Add the two steps.
+    explanation: −50 + 20 = −30 kJ.
+  66:
+    topic: u6-9
+    question: ΔH for X → Y is +40 kJ. What is ΔH for 2Y → 2X?
+    A: −80 kJ
+    B: +80 kJ
+    C: +40 kJ
+    D: −40 kJ
+    answer: A
+    hint: Reverse, then double.
+    explanation: Reversing gives −40 kJ for Y → X, and doubling gives −80 kJ.
+  67:
+    topic: u6-9
+    question: What happens to the thermal energy when the products of an exothermic reaction are hotter than their surroundings?
+    A: Heat flows from the surroundings to the products
+    B: No transfer occurs
+    C: The reaction reverses
+    D: Heat flows to the surroundings until thermal equilibrium
+    answer: D
+    hint: Hot to cold.
+    explanation: The surroundings absorb thermal energy from the hot products until their temperatures are equal.
