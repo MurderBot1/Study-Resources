@@ -1,0 +1,421 @@
+# Unit 0: Common Materials and Methods
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 0: Common Materials and Methods'
+description: Making solutions, choosing glassware, gravimetric analysis, chromatography, spectrophotometry and titration.
+topics:
+  u0-1:
+    title: Making Solutions
+  u0-2:
+    title: Laboratory Glassware
+  u0-3:
+    title: Gravimetric Analysis
+  u0-4:
+    title: Chromatography
+  u0-5:
+    title: Spectrophotometry
+  u0-6:
+    title: Titration
+questions:
+  1:
+    topic: u0-1
+    question: What is the correct order of steps for preparing a solution in a volumetric flask?
+    A: Mix the solute in a beaker and pour it into the flask without rinsing
+    B: Measure the solute or stock, add some distilled water and the solute or stock, mix, then fill to the mark with distilled water
+    C: Add the solute, then add exactly the final volume of water at once without mixing
+    D: Fill the flask to the mark with water first, then add the solute
+    answer: B
+    hint: The final volume must be set last.
+    explanation: Dissolving the solute in some water first and then diluting to the mark ensures the final volume of solution is exactly the volume of the flask.
+  2:
+    topic: u0-1
+    question: Why is the flask filled with water to the final volume only after the solute has been added and dissolved?
+    A: It makes the solution more concentrated
+    B: The flask is easier to swirl when full
+    C: The solute takes up volume, so the final volume of solution must be set last
+    D: Water must be added first to protect the glass
+    answer: C
+    hint: Molarity uses the volume of solution.
+    explanation: The solution volume includes the solute, so you fill to the mark after dissolving.
+  3:
+    topic: u0-1
+    question: How many grams of NaCl (58.44 g/mol) are needed to prepare 250.0 mL of a 0.100 M solution?
+    A: 1.46 g
+    B: 14.6 g
+    C: 5.84 g
+    D: 0.0250 g
+    answer: A
+    hint: Find the moles first with M × V.
+    explanation: 0.100 mol/L × 0.2500 L = 0.0250 mol; 0.0250 × 58.44 = 1.46 g.
+  4:
+    topic: u0-1
+    question: What volume of 1.00 M stock solution is needed to prepare 100.0 mL of 0.100 M solution?
+    A: 100. mL
+    B: 1.00 mL
+    C: 0.100 mL
+    D: 10.0 mL
+    answer: D
+    hint: M₁V₁ = M₂V₂.
+    explanation: V₁ = (0.100 × 100.0) ÷ 1.00 = 10.0 mL.
+  5:
+    topic: u0-1
+    question: Why should distilled or deionized water, not tap water, be used when preparing solutions for quantitative analysis?
+    A: Tap water is not a liquid at room temperature
+    B: Tap water contains dissolved ions that could interfere or change the concentration
+    C: Distilled water has a lower density
+    D: Tap water is always acidic
+    answer: B
+    hint: Think about dissolved minerals.
+    explanation: Dissolved ions in tap water can react with analytes or alter the concentration, introducing error.
+  6:
+    topic: u0-1
+    question: A student adds 100 mL of water to a flask containing 5.00 g of solute, instead of diluting to the volumetric mark. What is the effect on the stated molarity?
+    A: The actual volume of solution is not exactly known, so the molarity is uncertain
+    B: The molarity is always too high
+    C: The molarity is exact
+    D: The molarity is always too low
+    answer: A
+    hint: The solution volume is not the same as the solvent volume added.
+    explanation: Adding a measured volume of solvent does not give a known solution volume, so the concentration is not precisely defined.
+  7:
+    topic: u0-2
+    question: Which glassware is NOT a precise measuring tool for volume?
+    A: Buret
+    B: Graduated cylinder
+    C: Volumetric flask
+    D: Beaker
+    answer: D
+    hint: Beakers are used for holding and transferring.
+    explanation: Beakers have approximate markings and are not intended for precise measurements.
+  8:
+    topic: u0-2
+    question: What advantage do Erlenmeyer flasks have over beakers?
+    A: They are more precise for measuring volume
+    B: They can be heated to higher temperatures
+    C: They reduce spillage and evaporation
+    D: They pour more quickly
+    answer: C
+    hint: The narrow neck.
+    explanation: The sloped sides and narrow mouth help prevent spills and slow evaporation, which is why they are used when swirling during titrations.
+  9:
+    topic: u0-2
+    question: What is a feature of a volumetric flask or volumetric pipet?
+    A: It is precise at one specific listed volume
+    B: It has lines every 1 mL
+    C: It can measure any volume precisely
+    D: It is used only to heat liquids
+    answer: A
+    hint: It has a single calibration mark.
+    explanation: Volumetric glassware is calibrated to deliver or contain one exact volume.
+  10:
+    topic: u0-2
+    question: Which piece of glassware would be best for adding precisely controlled volumes of titrant?
+    A: Erlenmeyer flask
+    B: Beaker
+    C: Watch glass
+    D: Buret
+    answer: D
+    hint: It has a stopcock.
+    explanation: A buret delivers variable volumes accurately, with markings to 0.1 mL.
+  11:
+    topic: u0-2
+    question: A 50 mL buret has markings every 0.1 mL. To what precision can a volume reading be recorded?
+    A: To the nearest 1 mL
+    B: To the nearest 0.01 mL (estimating between the marks)
+    C: To the nearest 0.0001 mL
+    D: To the nearest 0.1 mL only
+    answer: B
+    hint: Record all certain digits plus one estimated digit.
+    explanation: Readings are recorded to one decimal place beyond the smallest marking.
+  12:
+    topic: u0-2
+    question: Which glassware is best for measuring approximately 25 mL of a liquid when a high level of precision is not required?
+    A: Test tube
+    B: Beaker
+    C: Graduated cylinder
+    D: Volumetric flask
+    answer: C
+    hint: It has a scale.
+    explanation: Graduated cylinders measure a variety of volumes with moderate precision.
+  13:
+    topic: u0-2
+    question: Why are glass beakers commonly used in experiments?
+    A: They have a narrow neck
+    B: They are heat and chemical resistant and clear for making observations
+    C: They are cheap and disposable only
+    D: They are precise for volume
+    answer: B
+    hint: Properties of glass.
+    explanation: Glass resists heat and most chemicals and allows observation of color and precipitates.
+  14:
+    topic: u0-3
+    question: What is the purpose of gravimetric analysis?
+    A: To measure the absorbance of a solution
+    B: To measure the volume of a solution
+    C: To separate components by polarity
+    D: To determine the amount or concentration of a compound by precipitating and weighing a product
+    answer: D
+    hint: Gravi = weight.
+    explanation: The ion is converted to an insoluble precipitate, which is isolated, dried and weighed.
+  15:
+    topic: u0-3
+    question: Why is an excess of the precipitating reagent added in a gravimetric analysis?
+    A: To increase the temperature
+    B: To dissolve the precipitate
+    C: To ensure all of the ion of interest precipitates
+    D: To reduce the mass of the precipitate
+    answer: C
+    hint: The limiting reagent should be the analyte.
+    explanation: Excess reagent drives precipitation to completion so the precipitate mass reflects the total analyte.
+  16:
+    topic: u0-3
+    question: 500. mL of AgNO₃ solution is reacted with excess NaCl. The filter paper has a mass of 7.34 g and the dried filter paper with AgCl has a mass of 54.82 g. What is the molarity of the AgNO₃ (AgCl = 143.32 g/mol)?
+    A: 0.663 M
+    B: 0.0950 M
+    C: 0.331 M
+    D: 1.33 M
+    answer: A
+    hint: Subtract the filter paper, convert AgCl to moles, then divide by volume.
+    explanation: 54.82 − 7.34 = 47.48 g AgCl ÷ 143.32 = 0.3313 mol; 1:1 with AgNO₃; ÷ 0.500 L = 0.663 M.
+  17:
+    topic: u0-3
+    question: In the same experiment, the precipitate is weighed before it is completely dry. How does this affect the calculated molarity of the original solution?
+    A: It will be calculated as too low
+    B: It is unaffected
+    C: It cannot be calculated
+    D: It will be calculated as too high
+    answer: D
+    hint: Residual water adds mass.
+    explanation: Extra water mass inflates the precipitate mass, so the calculated amount of AgNO₃ is too large.
+  18:
+    topic: u0-3
+    question: What is typically done to the precipitate before it is weighed?
+    A: It is dissolved in more water
+    B: It is diluted
+    C: It is filtered, dried or heated, and weighed on filter paper
+    D: It is titrated
+    answer: C
+    hint: Isolate and dry.
+    explanation: Drying removes water so that the mass is that of the pure compound.
+  19:
+    topic: u0-3
+    question: Which step is part of a gravimetric analysis?
+    A: Filtering the precipitate
+    B: Measuring absorbance
+    C: Reading the meniscus of a buret
+    D: Reading an R_f value
+    answer: A
+    hint: Isolate the solid.
+    explanation: A precipitate is separated from the solution by filtration.
+  20:
+    topic: u0-3
+    question: A student loses some of the precipitate during transfer in a gravimetric analysis. What is the effect on the calculated concentration?
+    A: No effect
+    B: It will be too low
+    C: It will be too high
+    D: It becomes zero
+    answer: B
+    hint: Less mass measured.
+    explanation: Lost precipitate means a lower mass, so the calculated moles of analyte are too small.
+  21:
+    topic: u0-4
+    question: What is the purpose of chromatography?
+    A: To determine pH
+    B: To separate the components of a mixture based on differences in intermolecular forces
+    C: To determine concentration by mass
+    D: To measure heat transfer
+    answer: B
+    hint: Differences in IMFs with the two phases.
+    explanation: Components interact differently with the stationary and mobile phases, so they travel at different rates.
+  22:
+    topic: u0-4
+    question: In chromatography, what are the "mobile phase" and "stationary phase"?
+    A: They are the same substance
+    B: The stationary phase moves faster
+    C: The mobile phase moves through the stationary phase, which stays fixed
+    D: Both phases move at the same rate
+    answer: C
+    hint: One flows, one stays.
+    explanation: A solvent (mobile phase) moves through a fixed material such as paper or silica (stationary phase).
+  23:
+    topic: u0-4
+    question: Which components travel the fastest and farthest in chromatography?
+    A: Those that are colorless
+    B: Those that interact most strongly with the stationary phase
+    C: Those with the lowest molar mass
+    D: Those that interact most strongly with the mobile phase compared with the stationary phase
+    answer: D
+    hint: Stronger attraction to the mobile phase carries a component along.
+    explanation: Components with stronger IMFs to the solvent and weaker to the stationary phase move farther.
+  24:
+    topic: u0-4
+    question: Why should the stationary phase and mobile phase have somewhat different polarities?
+    A: So the components can be distributed between the phases according to their polarity
+    B: To increase the temperature
+    C: So the solvent does not move
+    D: To make the paper dissolve
+    answer: A
+    hint: Components need a choice.
+    explanation: If both phases had the same polarity, all components would behave similarly and not separate well.
+  25:
+    topic: u0-4
+    question: A highly polar dye sticks strongly to a polar paper stationary phase while a nonpolar solvent is the mobile phase. What will the dye's R_f value be?
+    A: Low
+    B: It will dissolve
+    C: High
+    D: Exactly 1
+    answer: A
+    hint: R_f = solute distance ÷ solvent distance.
+    explanation: The dye is held by the paper and does not travel far, so R_f is small.
+  26:
+    topic: u0-4
+    question: What is the R_f value of a component that traveled 4.5 cm when the solvent front traveled 9.0 cm?
+    A: '4.5'
+    B: '0.50'
+    C: '2.0'
+    D: '0.22'
+    answer: B
+    hint: Divide the solute distance by the solvent distance.
+    explanation: R_f = 4.5 ÷ 9.0 = 0.50.
+  27:
+    topic: u0-5
+    question: What is the purpose of spectrophotometry in the lab?
+    A: To separate a mixture
+    B: To measure pH
+    C: To find the mass of a precipitate
+    D: To determine the concentration of a soluble colored compound
+    answer: D
+    hint: It uses light.
+    explanation: Absorbance of a specific wavelength is related to the concentration of the absorbing species.
+  28:
+    topic: u0-5
+    question: What is a standard curve?
+    A: A distillation curve
+    B: A plot of mass versus time
+    C: A plot of absorbance versus concentration for known solutions
+    D: A plot of pH versus volume
+    answer: C
+    hint: It is used to find an unknown.
+    explanation: Known concentrations give a calibration line against which an unknown's absorbance is compared.
+  29:
+    topic: u0-5
+    question: How is the concentration of an unknown determined from a standard curve?
+    A: By finding the concentration that corresponds to the unknown's measured absorbance
+    B: By boiling it
+    C: By titrating it
+    D: By measuring its mass
+    answer: A
+    hint: Use the line.
+    explanation: Read across from the absorbance on the curve to find the concentration.
+  30:
+    topic: u0-5
+    question: Why must the spectrophotometer be set to zero using a blank (solvent only)?
+    A: To increase the sensitivity
+    B: To lower the temperature
+    C: So the solvent's absorbance is not included in the sample's reading
+    D: To change the wavelength
+    answer: C
+    hint: The solvent and cuvette absorb some light.
+    explanation: Zeroing on a blank means that the measured absorbance is due only to the solute.
+  31:
+    topic: u0-5
+    question: Absorbance is measured at a specific wavelength. Which wavelength is typically chosen?
+    A: A wavelength that is not absorbed
+    B: One that the solute absorbs strongly
+    C: Any wavelength
+    D: One that the solvent absorbs strongly
+    answer: B
+    hint: Sensitivity depends on strong absorption.
+    explanation: Choosing a wavelength where the solute absorbs strongly gives the largest signal and best sensitivity.
+  32:
+    topic: u0-5
+    question: What would happen to the absorbance reading if the outside of a cuvette has fingerprints?
+    A: It would be too low
+    B: No effect
+    C: The solution would be heated
+    D: The reading would be too high (light scattering and absorption)
+    answer: D
+    hint: Extra light is blocked.
+    explanation: Smudges scatter or absorb light, increasing the apparent absorbance.
+  33:
+    topic: u0-6
+    question: What is the purpose of a titration?
+    A: To measure a precipitate
+    B: To separate a mixture
+    C: To measure absorbance
+    D: To determine the concentration of an analyte by reacting it with a titrant of known concentration
+    answer: D
+    hint: A known solution is added to an unknown.
+    explanation: The volume of titrant required to reach equivalence reveals the amount of analyte.
+  34:
+    topic: u0-6
+    question: How is the equivalence point of a titration recognized?
+    A: By a mass measurement
+    B: By a color change of an indicator (or a change in pH or product formation)
+    C: By the volume of titrant reaching 50 mL
+    D: By a temperature change only
+    answer: B
+    hint: There is a visible signal.
+    explanation: An indicator changes color at or near the point where the analyte is consumed.
+  35:
+    topic: u0-6
+    question: Which glassware is used to hold and deliver the titrant?
+    A: A beaker
+    B: A watch glass
+    C: A buret
+    D: A graduated cylinder
+    answer: C
+    hint: It allows drop-by-drop addition.
+    explanation: A buret allows precise, controlled delivery.
+  36:
+    topic: u0-6
+    question: 25.00 mL of HCl is titrated to the endpoint with 20.00 mL of 0.100 M NaOH. What is the molarity of the HCl?
+    A: 0.0800 M
+    B: 0.200 M
+    C: 0.125 M
+    D: 0.0500 M
+    answer: A
+    hint: HCl + NaOH → NaCl + H₂O is 1:1.
+    explanation: 2.00 × 10⁻³ mol NaOH = mol HCl; ÷ 0.02500 L = 0.0800 M.
+  37:
+    topic: u0-6
+    question: A student overshoots the endpoint by adding too much titrant. How does this affect the calculated concentration of the analyte?
+    A: It will be calculated as too high
+    B: It is zero
+    C: It is unaffected
+    D: It will be calculated as too low
+    answer: A
+    hint: More titrant volume was recorded.
+    explanation: The recorded titrant volume is greater than needed, so the calculated amount of analyte is too large.
+  38:
+    topic: u0-6
+    question: Why is the titration flask swirled while titrant is added?
+    A: To heat the solution
+    B: To increase the concentration
+    C: To mix the solution so that the reaction occurs uniformly and the endpoint is accurate
+    D: To dilute the solution
+    answer: C
+    hint: The reactants must come into contact.
+    explanation: Swirling ensures the titrant mixes with the analyte so the color change is accurate.
+  39:
+    topic: u0-6
+    question: 'Rinsing a buret with the titrant solution before filling it is done to:'
+    A: Raise the temperature
+    B: Cool the titrant
+    C: Clean the glass
+    D: Avoid diluting the titrant with leftover water
+    answer: D
+    hint: Residual water would change the concentration.
+    explanation: Water droplets would dilute the titrant and cause error.
+  40:
+    topic: u0-6
+    question: What is the difference between the equivalence point and the endpoint?
+    A: They are always identical
+    B: The equivalence point is when the reaction is exactly complete; the endpoint is where the indicator changes color
+    C: The equivalence point is measured with a balance
+    D: The endpoint is a property of the analyte
+    answer: B
+    hint: One is theoretical, one is observed.
+    explanation: A good indicator is chosen so the endpoint is at or very near the equivalence point.

@@ -155,6 +155,12 @@ window.CATALOG = {
       subtitle: "AP Chemistry · Mr. Langberg · Units 0–9",
       quizzes: [
         {
+          title: "Unit 0: Common Materials and Methods",
+          description: "Making solutions, laboratory glassware, gravimetric analysis, chromatography, spectrophotometry, and titration.",
+          meta: "40 questions · hints",
+          quiz: "unit-0"
+        },
+        {
           title: "Unit 1: Atomic Structure and Properties",
           description: "Moles and molar mass, mass spectra, composition and naming of pure substances, mixtures, electron configuration, PES, periodic trends, and ionic compounds.",
           meta: "92 questions · hints",
@@ -210,6 +216,12 @@ window.CATALOG = {
         }
       ],
       flashcards: [
+        {
+          title: "Unit 0 flashcards: Common Materials and Methods",
+          description: "Key lab equipment and techniques from Unit 0",
+          meta: "27 cards",
+          href: "flashcards/unit-0/"
+        },
         {
           title: "Unit 1 flashcards: Atomic Structure and Properties",
           description: "Key terms, formulas and rules from Unit 1 (Topics 1.1–1.8)",
