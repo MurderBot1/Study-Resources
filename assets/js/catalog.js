@@ -195,6 +195,12 @@ window.CATALOG = {
           description: "Dynamic equilibrium, reaction quotients and equilibrium constants, ICE-table calculations, Le Chatelier's principle, solubility product, and the common-ion effect.",
           meta: "90 questions · hints",
           quiz: "unit-7"
+        },
+        {
+          title: "Unit 8: Acids and Bases",
+          description: "pH and pOH, strong and weak acid and base equilibria, acid-base reactions and buffers, titration curves, molecular structure and acid strength, pH and pKa, buffers, and pH and solubility.",
+          meta: "99 questions · hints",
+          quiz: "unit-8"
         }
       ],
       flashcards: [
@@ -239,6 +245,12 @@ window.CATALOG = {
           description: "Key terms, expressions and rules from Unit 7 (Topics 7.1–7.12)",
           meta: "48 cards",
           href: "flashcards/unit-7/"
+        },
+        {
+          title: "Unit 8 flashcards: Acids and Bases",
+          description: "Key terms, equations and rules from Unit 8 (Topics 8.1–8.11)",
+          meta: "56 cards",
+          href: "flashcards/unit-8/"
         }
       ]
     }

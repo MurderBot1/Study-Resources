@@ -1,0 +1,1021 @@
+# Unit 8: Acids and Bases
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 8: Acids and Bases'
+description: pH and pOH, strong and weak acid and base equilibria, acid-base reactions and buffers, titration curves, molecular structure and strength, pH and pKa, buffers and their capacity, and pH and solubility.
+topics:
+  u8-1:
+    title: 8.1 Introduction to Acids and Bases
+  u8-2:
+    title: 8.2 pH and pOH of Strong Acids and Bases
+  u8-3:
+    title: 8.3 Weak Acid and Base Equilibria
+  u8-4:
+    title: 8.4 Acid-Base Reactions and Buffers
+  u8-5:
+    title: 8.5 Acid-Base Titrations
+  u8-6:
+    title: 8.6 Molecular Structure of Acids and Bases
+  u8-7:
+    title: 8.7 pH and pKa
+  u8-8:
+    title: 8.8 Properties of Buffers
+  u8-9:
+    title: 8.9 Henderson-Hasselbalch Equation
+  u8-10:
+    title: 8.10 Buffer Capacity
+  u8-11:
+    title: 8.11 pH and Solubility
+questions:
+  1:
+    topic: u8-1
+    question: What is the definition of pH?
+    A: pH = [H₃O⁺]
+    B: pH = −log[H₃O⁺]
+    C: pH = log[H₃O⁺]
+    D: pH = −log[OH⁻]
+    answer: B
+    hint: A negative logarithm of the hydronium concentration.
+    explanation: pH = −log[H₃O⁺] (H⁺ is also accepted on the AP exam).
+  2:
+    topic: u8-1
+    question: What is the value of K_w at 25 °C?
+    A: 1.0 × 10¹⁴
+    B: 1.0 × 10⁻⁷
+    C: '14.0'
+    D: 1.0 × 10⁻¹⁴
+    answer: D
+    hint: K_w = [H₃O⁺][OH⁻].
+    explanation: At 25 °C, K_w = 1.0 × 10⁻¹⁴, so pK_w = 14.0.
+  3:
+    topic: u8-1
+    question: What is the relationship between pH and pOH at 25 °C?
+    A: pH = pOH always
+    B: pH × pOH = 14.0
+    C: pH + pOH = 14.0
+    D: pH − pOH = 14.0
+    answer: C
+    hint: pK_w = 14.
+    explanation: pH + pOH = pK_w = 14.0 at 25 °C.
+  4:
+    topic: u8-1
+    question: At 25 °C, a solution has [H₃O⁺] = 1.0 × 10⁻³ M. What is its pH?
+    A: '3.00'
+    B: '11.00'
+    C: −3.00
+    D: '0.0010'
+    answer: A
+    hint: Take the negative log.
+    explanation: pH = −log(1.0 × 10⁻³) = 3.00.
+  5:
+    topic: u8-1
+    question: At 25 °C, a solution has pH = 3. What is its [OH⁻]?
+    A: 11 M
+    B: 1.0 × 10⁻³ M
+    C: 1.0 × 10⁻¹⁴ M
+    D: 1.0 × 10⁻¹¹ M
+    answer: D
+    hint: pOH = 14 − pH.
+    explanation: pOH = 11, so [OH⁻] = 10⁻¹¹ M.
+  6:
+    topic: u8-1
+    question: The pH of a solution decreases from 6 to 3. By what factor does [H₃O⁺] change?
+    A: It increases by a factor of 1000
+    B: It increases by a factor of 3
+    C: It decreases by a factor of 1000
+    D: It increases by a factor of 100
+    answer: A
+    hint: pH is logarithmic.
+    explanation: Each pH unit is a factor of 10, so 3 units is 10³.
+  7:
+    topic: u8-1
+    question: At 25 °C, which is true of a neutral solution?
+    A: '[OH⁻] = 0'
+    B: pH = 14
+    C: '[H₃O⁺] = [OH⁻] = 1.0 × 10⁻⁷ M and pH = 7'
+    D: '[H₃O⁺] > [OH⁻]'
+    answer: C
+    hint: Neutral means equal concentrations.
+    explanation: In neutral water, both ions have a concentration of 1.0 × 10⁻⁷ M at 25 °C.
+  8:
+    topic: u8-1
+    question: In an acidic solution, how do pH and pOH compare?
+    A: pH > pOH
+    B: pH < pOH
+    C: pH = pOH
+    D: pH = 0
+    answer: B
+    hint: Acidic means a high [H₃O⁺].
+    explanation: High [H₃O⁺] means a low pH and a higher pOH.
+  9:
+    topic: u8-1
+    question: At 37 °C K_w = 2.4 × 10⁻¹⁴. Compared with 25 °C, what is the pH of neutral water at 37 °C?
+    A: About 7.2
+    B: About 6.8, which is lower than 7.0
+    C: About 7.0
+    D: About 14
+    answer: B
+    hint: Neutral means [H₃O⁺] = √K_w.
+    explanation: '[H₃O⁺] = √(2.4 × 10⁻¹⁴) = 1.5 × 10⁻⁷, so pH = 6.8. Water ionization is endothermic, so K_w increases with temperature.'
+  10:
+    topic: u8-1
+    question: In pure water at 0 °C, [H₃O⁺] = 3.376 × 10⁻⁸ M. What is the pH and is the water neutral?
+    A: pH = 6.53; no, it is acidic
+    B: pH = 7.47; no, it is basic
+    C: pH = 7.00; yes
+    D: pH = 7.47; yes, because [H₃O⁺] = [OH⁻]
+    answer: D
+    hint: Pure water always has [H₃O⁺] = [OH⁻].
+    explanation: pH = −log(3.376 × 10⁻⁸) = 7.47. The water is still neutral, and pK_w = 14.94 at this temperature.
+  11:
+    topic: u8-1
+    question: A solution at 25 °C has [OH⁻] = 2.79 × 10⁻¹⁵ M. What is the pH?
+    A: About −0.6
+    B: About 14.0
+    C: About 14.6
+    D: About 0.6
+    answer: A
+    hint: '[H₃O⁺] = K_w ÷ [OH⁻].'
+    explanation: '[H₃O⁺] = 10⁻¹⁴ ÷ 2.79 × 10⁻¹⁵ = 3.58 M, so pH = −0.55 ≈ −0.6. pH can be negative for very strong acids.'
+  12:
+    topic: u8-2
+    question: What is the pH of 0.0010 M HCl?
+    A: '1.0'
+    B: '0.0010'
+    C: '3.00'
+    D: '11.00'
+    answer: C
+    hint: HCl is a strong acid.
+    explanation: '[H₃O⁺] = 0.0010 M, so pH = 3.00.'
+  13:
+    topic: u8-2
+    question: What is the pH of 0.020 M Ba(OH)₂ at 25 °C?
+    A: '1.40'
+    B: '12.30'
+    C: '12.60'
+    D: '1.70'
+    answer: C
+    hint: Each formula unit gives 2 OH⁻.
+    explanation: '[OH⁻] = 0.040 M, pOH = 1.40, pH = 12.60.'
+  14:
+    topic: u8-2
+    question: What is the pH of 0.010 M NaOH?
+    A: '12.00'
+    B: '7.00'
+    C: '10.00'
+    D: '2.00'
+    answer: A
+    hint: 'Strong base: [OH⁻] = 0.010 M.'
+    explanation: pOH = 2.00, pH = 14.00 − 2.00 = 12.00.
+  15:
+    topic: u8-2
+    question: Which of these solutions has the lowest pH?
+    A: 0.10 M CH₃COOH
+    B: 0.10 M HCl
+    C: 0.10 M NaOH
+    D: 0.010 M HCl
+    answer: B
+    hint: 'Compare [H₃O⁺]: a strong acid ionizes completely, a weak acid only slightly.'
+    explanation: 0.10 M HCl gives [H₃O⁺] = 0.10 M (pH 1). 0.010 M HCl has pH 2, acetic acid is only slightly ionized (pH about 2.9), and NaOH is basic.
+  16:
+    topic: u8-2
+    question: What is the pH when 50. mL of 0.50 M HCl is mixed with 50. mL of 0.30 M NaOH?
+    A: '7.00'
+    B: '0.70'
+    C: '1.40'
+    D: '1.00'
+    answer: D
+    hint: Find the moles of excess H⁺ and divide by the total volume.
+    explanation: 25 mmol H⁺ − 15 mmol OH⁻ = 10 mmol excess in 100 mL = 0.10 M, so pH = 1.00.
+  17:
+    topic: u8-2
+    question: For a strong acid HA at concentration C (not very dilute), what is [H₃O⁺]?
+    A: Equal to K_a
+    B: Equal to C²
+    C: Much smaller than C
+    D: Approximately C
+    answer: D
+    hint: Strong acids ionize essentially completely.
+    explanation: '[H₃O⁺] ≈ [HA]_initial.'
+  18:
+    topic: u8-2
+    question: Which strong base releases two moles of hydroxide per mole of compound?
+    A: Ca(OH)₂
+    B: KOH
+    C: NaOH
+    D: LiOH
+    answer: A
+    hint: Look at the formula.
+    explanation: Ca(OH)₂ → Ca²⁺ + 2OH⁻.
+  19:
+    topic: u8-3
+    question: What is the K_a expression for HA + H₂O ⇌ H₃O⁺ + A⁻?
+    A: K_a = [HA] / ([H₃O⁺][A⁻])
+    B: K_a = [H₃O⁺][A⁻] / [HA]
+    C: K_a = [A⁻] / [HA]
+    D: K_a = [H₃O⁺][A⁻]
+    answer: B
+    hint: Water is a pure liquid and is excluded.
+    explanation: Products over reactants, excluding the solvent.
+  20:
+    topic: u8-3
+    question: What is the K_b expression for B + H₂O ⇌ BH⁺ + OH⁻?
+    A: K_b = [OH⁻]
+    B: K_b = [H₃O⁺][B]
+    C: K_b = [BH⁺][OH⁻] / [B]
+    D: K_b = [B] / ([BH⁺][OH⁻])
+    answer: C
+    hint: Water is excluded.
+    explanation: K_b = [products] ÷ [base].
+  21:
+    topic: u8-3
+    question: What is the pH of 0.15 M acetic acid? (K_a = 1.8 × 10⁻⁵)
+    A: '4.74'
+    B: '2.78'
+    C: '1.0'
+    D: '5.57'
+    answer: B
+    hint: K_a = x² / 0.15, where x = [H₃O⁺].
+    explanation: x = √(1.8 × 10⁻⁵ × 0.15) = 1.6 × 10⁻³ M, so pH = 2.78.
+  22:
+    topic: u8-3
+    question: What concentration of pyridine (K_b = 1.7 × 10⁻⁹) gives a pH of 9.50 at 25 °C?
+    A: About 0.59 M
+    B: About 1.7 M
+    C: About 3.2 × 10⁻⁵ M
+    D: About 5.9 × 10⁻⁵ M
+    answer: A
+    hint: pOH = 4.50 so [OH⁻] = x. K_b = x² / C.
+    explanation: '[OH⁻] = 3.16 × 10⁻⁵; C ≈ x² / K_b = (3.16 × 10⁻⁵)² ÷ 1.7 × 10⁻⁹ = 0.59 M.'
+  23:
+    topic: u8-3
+    question: The pK_a of HClO is 7.53. What is the percent ionization of 0.10 M HClO?
+    A: About 0.54%
+    B: About 54%
+    C: About 0.054%
+    D: About 5.4%
+    answer: C
+    hint: K_a = 10⁻pK_a = 2.95 × 10⁻⁸; x = √(K_a × 0.10).
+    explanation: x = 5.4 × 10⁻⁵ M; % ionization = (5.4 × 10⁻⁵ ÷ 0.10) × 100 = 0.054%.
+  24:
+    topic: u8-3
+    question: What is the relationship between K_a of an acid and K_b of its conjugate base?
+    A: K_a = K_b
+    B: K_a / K_b = K_w
+    C: K_a + K_b = K_w
+    D: K_a × K_b = K_w
+    answer: D
+    hint: Product equals the autoionization constant.
+    explanation: K_a × K_b = 1.0 × 10⁻¹⁴ at 25 °C, so pK_a + pK_b = 14.
+  25:
+    topic: u8-3
+    question: 'Which of the following is a stronger acid: one with pK_a = 3 or pK_a = 5?'
+    A: They are equal
+    B: pK_a = 3
+    C: It depends on concentration
+    D: pK_a = 5
+    answer: B
+    hint: A smaller pK_a means a larger K_a.
+    explanation: pK_a = 3 corresponds to K_a = 10⁻³, much larger than 10⁻⁵.
+  26:
+    topic: u8-3
+    question: Which acid has the highest percent ionization at the same concentration?
+    A: All are equal
+    B: The one with the highest molar mass
+    C: The one with the smallest K_a
+    D: The one with the largest K_a
+    answer: D
+    hint: Stronger acids ionize more.
+    explanation: A larger K_a means more complete ionization.
+  27:
+    topic: u8-3
+    question: What is the pH of 0.10 M NH₃ (K_b = 1.8 × 10⁻⁵)?
+    A: About 13.0
+    B: About 9.25
+    C: About 11.13
+    D: About 2.87
+    answer: C
+    hint: Find [OH⁻] with K_b = x² / 0.10, then convert to pH.
+    explanation: x = [OH⁻] = 1.34 × 10⁻³ M; pOH = 2.87; pH = 11.13.
+  28:
+    topic: u8-3
+    question: Weak acids ionize less than what percent in water, in the approximation used in class?
+    A: About 1%
+    B: About 10%
+    C: About 100%
+    D: About 50%
+    answer: A
+    hint: The "x is small" approximation.
+    explanation: Weak acids and bases typically ionize <1%, so [HA] − x ≈ [HA].
+  29:
+    topic: u8-3
+    question: What is the K_a of the conjugate acid NH₄⁺, if K_b of NH₃ = 1.8 × 10⁻⁵?
+    A: 1.8 × 10⁻⁹
+    B: 1.8 × 10⁻⁵
+    C: 5.6 × 10⁻¹⁰
+    D: 5.6 × 10⁻⁵
+    answer: C
+    hint: K_a = K_w / K_b.
+    explanation: 1.0 × 10⁻¹⁴ ÷ 1.8 × 10⁻⁵ = 5.6 × 10⁻¹⁰.
+  30:
+    topic: u8-4
+    question: 150. mL of 0.100 M Ba(OH)₂ is mixed with 200. mL of 0.100 M HBr. What is the pH?
+    A: '7.00'
+    B: '12.00'
+    C: '1.54'
+    D: '12.46'
+    answer: D
+    hint: Find the moles of OH⁻ (remember 2 per formula unit) and H⁺, then the excess.
+    explanation: 'OH⁻: 0.0300 mol; H⁺: 0.0200 mol; excess OH⁻: 0.0100 mol in 350 mL = 0.0286 M; pOH = 1.54; pH = 12.46.'
+  31:
+    topic: u8-4
+    question: 50.0 mL of 0.50 M methylamine (K_b = 4.4 × 10⁻⁴) is mixed with 50.0 mL of 0.50 M HNO₃. What is the resulting pH?
+    A: '11.4'
+    B: '5.62'
+    C: '7.00'
+    D: '8.38'
+    answer: B
+    hint: The reaction goes to completion, forming CH₃NH₃⁺ (a weak acid).
+    explanation: 0.025 mol CH₃NH₃⁺ in 100 mL = 0.25 M. K_a = 1.0 × 10⁻¹⁴ ÷ 4.4 × 10⁻⁴ = 2.27 × 10⁻¹¹; x = √(K_a × 0.25) = 2.4 × 10⁻⁶; pH = 5.62.
+  32:
+    topic: u8-4
+    question: 80.0 mL of 0.50 M Pb(OH)₂ is mixed with 80.0 mL of 1.50 M HCl. What is the pH?
+    A: '0.60'
+    B: '1.20'
+    C: '7.00'
+    D: '13.4'
+    answer: A
+    hint: Each Pb(OH)₂ provides 2 OH⁻; find the excess H⁺.
+    explanation: 0.080 mol OH⁻ vs. 0.120 mol H⁺; excess 0.040 mol in 160 mL = 0.25 M; pH = 0.60.
+  33:
+    topic: u8-4
+    question: 20.0 mL of 0.30 M hydrazine (K_b = 1.7 × 10⁻⁶) is mixed with 20.0 mL of 0.10 M HClO₃. What is the pH?
+    A: '8.53'
+    B: '11.9'
+    C: '5.47'
+    D: '7.00'
+    answer: A
+    hint: The base is in excess; this forms a buffer. Use pOH = pK_b + log([BH⁺]/[B]).
+    explanation: 0.0060 mol base − 0.0020 mol acid → 0.0040 mol base and 0.0020 mol conjugate acid. pOH = 5.77 + log(0.050/0.10) = 5.47; pH = 8.53.
+  34:
+    topic: u8-4
+    question: 70.0 mL of 0.30 M HClO (K_a = 3.0 × 10⁻⁸) is mixed with 70.0 mL of 0.30 M KOH. What is the pH?
+    A: '7.00'
+    B: '13.2'
+    C: '10.35'
+    D: '3.65'
+    answer: C
+    hint: Equimolar amounts form the conjugate base ClO⁻, a weak base.
+    explanation: 0.021 mol ClO⁻ in 140 mL = 0.15 M. K_b = 3.3 × 10⁻⁷; [OH⁻] = 2.2 × 10⁻⁴; pOH = 3.65; pH = 10.35.
+  35:
+    topic: u8-4
+    question: 80.0 mL of 0.20 M HNO₂ is mixed with 80.0 mL of 0.60 M LiOH. What is the pH?
+    A: '7.00'
+    B: '13.30'
+    C: '3.4'
+    D: '0.70'
+    answer: B
+    hint: The strong base is in excess.
+    explanation: 0.016 mol acid, 0.048 mol base; excess 0.032 mol OH⁻ in 160 mL = 0.20 M; pOH = 0.70; pH = 13.30.
+  36:
+    topic: u8-4
+    question: 60.0 mL of 0.15 M propanoic acid (K_a = 1.34 × 10⁻⁵) is mixed with 50.0 mL of 0.12 M NaOH. What is the pH?
+    A: '7.00'
+    B: '8.83'
+    C: '4.87'
+    D: '5.17'
+    answer: D
+    hint: After the reaction, weak acid and its conjugate base remain, a buffer.
+    explanation: 0.0090 mol HA − 0.0060 mol OH⁻ → 0.0030 mol HA and 0.0060 mol A⁻. pH = 4.87 + log(0.0060/0.0030) = 5.17.
+  37:
+    topic: u8-4
+    question: What is the net ionic equation for the reaction of a strong acid with a strong base?
+    A: B + H⁺ ⇌ BH⁺
+    B: HA + OH⁻ ⇌ A⁻ + H₂O
+    C: H₂O → H⁺ + OH⁻
+    D: H⁺(aq) + OH⁻(aq) → H₂O(l)
+    answer: D
+    hint: Spectator ions are removed.
+    explanation: Strong acid and strong base react quantitatively to form water.
+  38:
+    topic: u8-4
+    question: 'When a weak acid and a strong base are mixed in exactly equal moles, the resulting solution is:'
+    A: Neutral
+    B: Slightly acidic
+    C: Slightly basic
+    D: Strongly acidic
+    answer: C
+    hint: What species remains?
+    explanation: Only the conjugate base of the weak acid remains, and it reacts with water to produce OH⁻.
+  39:
+    topic: u8-4
+    question: 'When a weak base and a strong acid are mixed in exactly equal moles, the resulting solution is:'
+    A: Strongly basic
+    B: Slightly acidic
+    C: Neutral
+    D: Slightly basic
+    answer: B
+    hint: Only the conjugate acid remains.
+    explanation: The conjugate acid (e.g., NH₄⁺) produces H₃O⁺, lowering the pH below 7.
+  40:
+    topic: u8-4
+    question: When a weak acid is in excess after reacting with a strong base, what is formed?
+    A: A buffer
+    B: A precipitate
+    C: A solution of strong acid
+    D: A neutral solution
+    answer: A
+    hint: Weak acid and conjugate base are both present.
+    explanation: A mixture of a weak acid and its conjugate base is a buffer, so the Henderson-Hasselbalch equation applies.
+  41:
+    topic: u8-4
+    question: When a strong acid is in excess after reacting with a base, how is the pH determined?
+    A: From K_a of the conjugate acid
+    B: From the Henderson-Hasselbalch equation
+    C: From the moles of excess H⁺ divided by the total volume
+    D: From K_w only
+    answer: C
+    hint: The excess strong acid controls the pH.
+    explanation: The strong acid's [H⁺] is far greater than any contribution from weak species.
+  42:
+    topic: u8-5
+    question: In the titration of a strong acid with a strong base, what is the pH at the equivalence point?
+    A: Less than 7
+    B: '14.0'
+    C: Greater than 7
+    D: '7.00'
+    answer: D
+    hint: Neither ion affects the pH.
+    explanation: Only a neutral salt and water remain, so pH = 7 at 25 °C.
+  43:
+    topic: u8-5
+    question: 'In the titration of a weak acid with a strong base, the pH at the equivalence point is:'
+    A: Equal to pK_a
+    B: Greater than 7
+    C: Less than 7
+    D: Exactly 7
+    answer: B
+    hint: Which species is present at the equivalence point?
+    explanation: Only the conjugate base of the weak acid is present, which makes the solution basic.
+  44:
+    topic: u8-5
+    question: 'In the titration of a weak base with a strong acid, the pH at the equivalence point is:'
+    A: Less than 7
+    B: Exactly 7
+    C: Equal to pK_b
+    D: Greater than 7
+    answer: A
+    hint: Only the conjugate acid is present.
+    explanation: The conjugate acid donates protons to water, giving an acidic solution.
+  45:
+    topic: u8-5
+    question: In a weak acid–strong base titration, what is the pH at the half-equivalence point?
+    A: pH = pK_a
+    B: pH = 7
+    C: pH = pK_b
+    D: pH = 14 − pK_a
+    answer: A
+    hint: '[HA] = [A⁻] at this point.'
+    explanation: Half of the weak acid has been converted to its conjugate base, so log([A⁻]/[HA]) = 0 and pH = pK_a.
+  46:
+    topic: u8-5
+    question: A weak acid is titrated with NaOH. The pH at half the equivalence volume is 4.8. What is the pK_a?
+    A: '2.4'
+    B: '4.8'
+    C: '7.0'
+    D: '9.2'
+    answer: B
+    hint: Use the half-equivalence relationship.
+    explanation: At half-equivalence pH = pK_a = 4.8.
+  47:
+    topic: u8-5
+    question: In a weak base–strong acid titration, what is true at the half-equivalence point?
+    A: pH = pK_b
+    B: pH = 7
+    C: pOH = pK_b
+    D: pOH = 7
+    answer: C
+    hint: '[B] = [BH⁺].'
+    explanation: Equal concentrations of base and conjugate acid make pOH = pK_b.
+  48:
+    topic: u8-5
+    question: A strong acid is titrated with a strong base. How does the pH change from the beginning of the titration?
+    A: It rises linearly
+    B: It stays constant
+    C: It starts high and falls
+    D: It starts very low, rises slowly, then rises sharply near the equivalence point and levels off high
+    answer: D
+    hint: Think about the shape of the curve.
+    explanation: The curve is flat near the start, steep at the equivalence point, and flat again once excess base is present.
+  49:
+    topic: u8-5
+    question: 'The equivalence point is reached when:'
+    A: The pH equals 7
+    B: The indicator changes color
+    C: Moles of titrant added equal the moles of analyte (accounting for stoichiometry)
+    D: The volume of titrant equals the volume of analyte
+    answer: C
+    hint: Moles, not volume.
+    explanation: At equivalence, the titrant has exactly consumed the analyte.
+  50:
+    topic: u8-5
+    question: Which indicator is most suitable for a weak acid–strong base titration with an equivalence pH of about 9?
+    A: Bromophenol blue (pK_a ≈ 4)
+    B: Phenolphthalein (pK_a ≈ 9)
+    C: Bromothymol blue (pK_a ≈ 7)
+    D: Methyl red (pK_a ≈ 5)
+    answer: B
+    hint: Choose an indicator whose color change range includes the equivalence point pH.
+    explanation: Phenolphthalein changes color between pH 8 and 10.
+  51:
+    topic: u8-5
+    question: A polyprotic acid titration curve shows two distinct equivalence points. What does this tell you?
+    A: The acid is monoprotic
+    B: The acid is a strong acid
+    C: The titrant is a weak base
+    D: The acid has two acidic protons
+    answer: D
+    hint: Each proton is removed in a separate step.
+    explanation: The number of equivalence points reflects the number of protons that can be titrated.
+  52:
+    topic: u8-5
+    question: Comparing titration of 0.10 M HCl and 0.10 M CH₃COOH with NaOH, where does the initial pH differ?
+    A: HCl starts at a much lower pH than CH₃COOH
+    B: Both start at 7
+    C: They start at the same pH
+    D: CH₃COOH starts at a lower pH
+    answer: A
+    hint: A strong acid ionizes completely.
+    explanation: 'HCl: pH 1.0; acetic acid: pH about 2.9.'
+  53:
+    topic: u8-6
+    question: Which statement about strong acids is true?
+    A: Their conjugate bases are very weak and stabilized by electronegativity, inductive effects or resonance
+    B: They do not ionize
+    C: They contain only one atom
+    D: Their conjugate bases are strong
+    answer: A
+    hint: Strong acids give up their proton easily.
+    explanation: If the conjugate base is very stable, the acid ionizes extensively.
+  54:
+    topic: u8-6
+    question: 'Which is the strongest acid: HClO, HClO₂, HClO₃ or HClO₄?'
+    A: HClO₃
+    B: HClO₂
+    C: HClO₄
+    D: HClO
+    answer: C
+    hint: More oxygen atoms spread out the negative charge in the conjugate base.
+    explanation: ClO₄⁻ has four resonance structures and the greatest inductive effect, making it the most stable and HClO₄ the strongest acid (pK_a ≈ −6.7).
+  55:
+    topic: u8-6
+    question: Which conjugate base is the weakest?
+    A: ClO₂⁻
+    B: ClO⁻
+    C: ClO₃⁻
+    D: ClO₄⁻
+    answer: D
+    hint: The strongest acid has the weakest conjugate base.
+    explanation: ClO₄⁻ is derived from the strongest acid.
+  56:
+    topic: u8-6
+    question: What is the inductive effect?
+    A: The transfer of protons
+    B: The spread of charge due to nearby electronegative atoms
+    C: The ionization of water
+    D: A change in nuclear charge
+    answer: B
+    hint: Electronegative atoms pull electron density.
+    explanation: Electronegative atoms near a charged site stabilize the charge by delocalizing it.
+  57:
+    topic: u8-6
+    question: Which common weak acids have a carboxyl group?
+    A: Hydrochloric acid
+    B: Perchloric acid
+    C: Nitric acid
+    D: Carboxylic acids such as acetic acid
+    answer: D
+    hint: The −COOH group.
+    explanation: Carboxylic acids (formic, acetic, propanoic) are common weak acids.
+  58:
+    topic: u8-6
+    question: Which of the following is a weak base?
+    A: NaOH
+    B: Methylamine, CH₃NH₂
+    C: KOH
+    D: Ba(OH)₂
+    answer: B
+    hint: Nitrogenous bases with lone pairs are weak.
+    explanation: Amines have a lone pair on N that can accept a proton but only slightly ionize.
+  59:
+    topic: u8-6
+    question: Which of the following salts forms a basic solution?
+    A: Sodium acetate
+    B: Calcium chloride
+    C: Potassium nitrate
+    D: Sodium chloride
+    answer: A
+    hint: The carboxylate ion is a weak base.
+    explanation: CH₃COO⁻ is the conjugate base of a weak acid and accepts protons from water.
+  60:
+    topic: u8-6
+    question: Why are electronegative atoms attached to a molecule likely to make it a stronger acid?
+    A: They increase the pH
+    B: They destabilize the conjugate base
+    C: They stabilize the conjugate base by drawing electron density
+    D: They increase the molar mass
+    answer: C
+    hint: Compare CH₃COOH with ClCH₂COOH.
+    explanation: Electronegative substituents stabilize the negative charge in the conjugate base, making the acid stronger.
+  61:
+    topic: u8-6
+    question: Which factor does NOT generally help explain why the conjugate base of a strong acid is stable?
+    A: Resonance
+    B: A large molar mass
+    C: Electronegativity
+    D: Inductive effects
+    answer: B
+    hint: Look at the factors listed.
+    explanation: Strong acids have conjugate bases stabilized by electronegativity, inductive effects and resonance.
+  62:
+    topic: u8-7
+    question: If the pH of a solution is lower than the pK_a of a weak acid, which form predominates?
+    A: The acid form, HA
+    B: Neither
+    C: The base form, A⁻
+    D: Equal amounts of both
+    answer: A
+    hint: Compare pH and pK_a.
+    explanation: When pH < pK_a, the protonated form has a higher concentration.
+  63:
+    topic: u8-7
+    question: If the pH of a solution is greater than the pK_a, which form predominates?
+    A: Neither
+    B: The acid, HA
+    C: The conjugate base, A⁻
+    D: Equal amounts
+    answer: C
+    hint: High pH removes protons.
+    explanation: When pH > pK_a, [A⁻] > [HA].
+  64:
+    topic: u8-7
+    question: What is the ratio [A⁻]/[HA] when pH = pK_a?
+    A: '10'
+    B: '0.1'
+    C: '0'
+    D: '1'
+    answer: D
+    hint: Henderson-Hasselbalch.
+    explanation: log([A⁻]/[HA]) = 0, so the ratio is 1.
+  65:
+    topic: u8-7
+    question: For an acid with pK_a = 5, what is the ratio [A⁻]/[HA] at pH 6?
+    A: '100'
+    B: '0.1'
+    C: '10'
+    D: '1'
+    answer: C
+    hint: pH − pK_a = 1.
+    explanation: log ratio = 1, so the ratio is 10.
+  66:
+    topic: u8-7
+    question: What is an acid-base indicator?
+    A: A substance that changes color depending on whether it is protonated or deprotonated
+    B: A catalyst
+    C: A strong acid
+    D: A buffer
+    answer: A
+    hint: The two forms have different colors.
+    explanation: Indicators change color as pH crosses their pK_a.
+  67:
+    topic: u8-7
+    question: Phenolphthalein is colorless in acid and pink in base. Which form is pink?
+    A: The protonated form
+    B: The deprotonated form
+    C: Neither
+    D: Both
+    answer: B
+    hint: Basic solution means deprotonation.
+    explanation: It is colorless when protonated (acidic) and pink when deprotonated (basic).
+  68:
+    topic: u8-7
+    question: Which indicator would change color closest to pH 7?
+    A: Methyl red
+    B: Phenolphthalein
+    C: Alizarin yellow R
+    D: Bromothymol blue
+    answer: D
+    hint: 'Check pK_a values: 7, 5, 9 and 11.'
+    explanation: Bromothymol blue has a pK_a of about 7 and changes from yellow to blue between pH 6 and 7.5.
+  69:
+    topic: u8-7
+    question: At what pH is an acid with pK_a = 4.7 exactly 50% ionized?
+    A: '7.0'
+    B: '4.7'
+    C: '9.3'
+    D: '2.35'
+    answer: B
+    hint: Half protonated, half deprotonated.
+    explanation: pH = pK_a gives equal concentrations of HA and A⁻.
+  70:
+    topic: u8-8
+    question: What is a buffer?
+    A: A solution that resists changes in pH when small amounts of acid or base are added
+    B: A solution of strong acid
+    C: Pure water
+    D: A solution with pH 7
+    answer: A
+    hint: It contains a weak acid and its conjugate base (or weak base and its conjugate acid).
+    explanation: Buffers contain significant amounts of both members of a conjugate acid-base pair.
+  71:
+    topic: u8-8
+    question: Which mixture forms a buffer?
+    A: HNO₃ and NaNO₃
+    B: HCl and NaCl
+    C: NaOH and NaCl
+    D: HF and NaF
+    answer: D
+    hint: A buffer needs a weak acid and its conjugate base.
+    explanation: HF is a weak acid and F⁻ is its conjugate base. HCl and HNO₃ are strong acids.
+  72:
+    topic: u8-8
+    question: Which mixture forms a buffer?
+    A: NaOH and NaNO₃
+    B: HBr and NaBr
+    C: NH₃ and NH₄Cl
+    D: NaCl and KCl
+    answer: C
+    hint: Weak base plus its conjugate acid.
+    explanation: NH₃ and NH₄⁺ are a conjugate pair.
+  73:
+    topic: u8-8
+    question: In an HF/F⁻ buffer, which species neutralizes added strong base?
+    A: H₂O only
+    B: Na⁺
+    C: HF
+    D: F⁻
+    answer: C
+    hint: A base reacts with an acid.
+    explanation: HF + OH⁻ → F⁻ + H₂O.
+  74:
+    topic: u8-8
+    question: In an HF/F⁻ buffer, which species neutralizes added strong acid?
+    A: F⁻
+    B: OH⁻
+    C: Na⁺
+    D: HF
+    answer: A
+    hint: An acid reacts with a base.
+    explanation: F⁻ + H⁺ → HF.
+  75:
+    topic: u8-8
+    question: 2.2 mol HF is mixed with 1.2 mol NaOH. What does the mixture contain?
+    A: 2.2 mol F⁻
+    B: 1.0 mol HF and 1.2 mol F⁻
+    C: 1.0 mol OH⁻
+    D: 3.4 mol HF
+    answer: B
+    hint: OH⁻ reacts with HF in a 1:1 ratio.
+    explanation: '1.2 mol OH⁻ converts 1.2 mol HF to F⁻, leaving 1.0 mol HF: a buffer.'
+  76:
+    topic: u8-8
+    question: 1.6 mol CH₃NH₂ is mixed with 1.0 mol HCl. What does the mixture contain?
+    A: 1.6 mol CH₃NH₃⁺
+    B: 2.6 mol CH₃NH₂
+    C: 0.6 mol HCl
+    D: 0.6 mol CH₃NH₂ and 1.0 mol CH₃NH₃⁺
+    answer: D
+    hint: H⁺ reacts with the base in a 1:1 ratio.
+    explanation: 1.0 mol H⁺ converts 1.0 mol of the base to its conjugate acid, leaving 0.6 mol of base.
+  77:
+    topic: u8-8
+    question: Around what pH does a buffer work best?
+    A: Near the pK_a of the weak acid
+    B: pH 0
+    C: pH 7 always
+    D: pH 14
+    answer: A
+    hint: Ratio near 1.
+    explanation: A buffer is most effective when [HA] ≈ [A⁻], i.e., pH ≈ pK_a.
+  78:
+    topic: u8-8
+    question: What happens to the pH when a small amount of strong acid is added to a buffer?
+    A: It increases greatly
+    B: It decreases slightly
+    C: It decreases greatly
+    D: It stays exactly the same
+    answer: B
+    hint: The ratio [A⁻]/[HA] changes only a little.
+    explanation: The conjugate base consumes the acid, so the pH decreases only slightly.
+  79:
+    topic: u8-9
+    question: What is the Henderson-Hasselbalch equation for a weak acid buffer?
+    A: pH = −log([A⁻][HA])
+    B: pH = pK_a − log([A⁻]/[HA])
+    C: pH = pK_a + log([A⁻]/[HA])
+    D: pH = pK_a + log([HA]/[A⁻])
+    answer: C
+    hint: Conjugate base in the numerator.
+    explanation: The pH is the pK_a plus the log of the ratio of base to acid.
+  80:
+    topic: u8-9
+    question: What is the pH of a buffer containing 0.20 M acetic acid and 0.10 M sodium acetate? (K_a = 1.8 × 10⁻⁵)
+    A: '4.74'
+    B: '5.04'
+    C: '9.26'
+    D: '4.44'
+    answer: D
+    hint: pK_a = 4.74. The ratio [A⁻]/[HA] = 0.5.
+    explanation: pH = 4.74 + log(0.10/0.20) = 4.74 − 0.30 = 4.44.
+  81:
+    topic: u8-9
+    question: A buffer has [A⁻] = [HA]. What is its pH?
+    A: pK_b
+    B: pK_a
+    C: '7'
+    D: 14 − pK_a
+    answer: B
+    hint: log(1) = 0.
+    explanation: pH = pK_a.
+  82:
+    topic: u8-9
+    question: What is the pH of a buffer with 0.50 M NH₃ (pK_b = 4.74) and 0.50 M NH₄Cl?
+    A: '7.00'
+    B: '4.74'
+    C: '9.26'
+    D: '5.00'
+    answer: C
+    hint: pOH = pK_b when [B] = [BH⁺]. Then pH = 14 − pOH.
+    explanation: pOH = 4.74, so pH = 9.26.
+  83:
+    topic: u8-9
+    question: A buffer has [HA] = 0.10 M and [A⁻] = 1.0 M. How does its pH compare with the pK_a?
+    A: pH = 7
+    B: pH = pK_a − 1
+    C: pH = pK_a
+    D: pH = pK_a + 1
+    answer: D
+    hint: log(10) = 1.
+    explanation: pH = pK_a + log(1.0/0.10) = pK_a + 1.
+  84:
+    topic: u8-9
+    question: A buffer has [HA] = 1.0 M and [A⁻] = 0.01 M. How does its pH compare with the pK_a?
+    A: pH = pK_a − 2
+    B: pH = pK_a
+    C: pH = pK_a − 1
+    D: pH = pK_a + 2
+    answer: A
+    hint: log(0.01) = −2.
+    explanation: pH = pK_a + log(0.01/1.0) = pK_a − 2.
+  85:
+    topic: u8-9
+    question: 'Adding a small amount of strong base to a buffer will:'
+    A: Destroy the buffer
+    B: Greatly increase the pH
+    C: Slightly increase the pH by converting weak acid to its conjugate base
+    D: Decrease the pH
+    answer: C
+    hint: The ratio shifts a little.
+    explanation: OH⁻ reacts with HA, increasing [A⁻]/[HA] slightly.
+  86:
+    topic: u8-9
+    question: A buffer is made by mixing equal volumes of 0.40 M HF and 0.40 M NaF (pK_a of HF = 3.17). What is the pH?
+    A: '3.17'
+    B: '7.00'
+    C: '0.40'
+    D: '10.83'
+    answer: A
+    hint: Equal concentrations.
+    explanation: pH = pK_a + log(1) = 3.17.
+  87:
+    topic: u8-10
+    question: Buffer 1 contains 0.40 M HF and 0.40 M NaF. Buffer 2 contains 0.040 M HF and 0.040 M NaF (same volumes). Which statement is correct?
+    A: They have the same capacity
+    B: Buffer 2 has the higher pH
+    C: Buffer 1 has the higher pH and lower capacity
+    D: They have the same pH, but Buffer 1 has the greater buffer capacity
+    answer: D
+    hint: pH depends on the ratio; capacity depends on the amounts.
+    explanation: Both have pH = pK_a = 3.17; Buffer 1 contains ten times as many moles of conjugate acid and base to neutralize added acid or base.
+  88:
+    topic: u8-10
+    question: What does buffer capacity measure?
+    A: The volume of the solution
+    B: How much strong acid or base the buffer can neutralize before the pH changes significantly
+    C: The pH of the solution
+    D: The pK_a of the acid
+    answer: B
+    hint: The "amount" of protection.
+    explanation: The capacity depends on the number of moles of weak acid and conjugate base.
+  89:
+    topic: u8-10
+    question: A buffer has more conjugate acid than conjugate base. For which added substance does it have the greater capacity?
+    A: Added base
+    B: Neither
+    C: Both equally
+    D: Added acid
+    answer: A
+    hint: The acid component neutralizes base.
+    explanation: Excess HA can react with a larger amount of OH⁻.
+  90:
+    topic: u8-10
+    question: A buffer has more conjugate base than conjugate acid. For which added substance does it have the greater capacity?
+    A: Added base
+    B: Neither
+    C: Added acid
+    D: Both equally
+    answer: C
+    hint: The base component neutralizes acid.
+    explanation: Excess A⁻ can react with more H⁺.
+  91:
+    topic: u8-10
+    question: 'Doubling the concentrations of both buffer components, keeping their ratio constant, will:'
+    A: Change the pH and increase the capacity
+    B: Change the pH only
+    C: Decrease the capacity
+    D: Not change the pH but increase the buffer capacity
+    answer: D
+    hint: The pH depends on the ratio.
+    explanation: The ratio [A⁻]/[HA] is unchanged but more moles are available.
+  92:
+    topic: u8-10
+    question: What determines the pH of a buffer?
+    A: Only the total concentration
+    B: The ratio of the conjugate base to the weak acid and the pK_a
+    C: Only the temperature
+    D: Only the volume
+    answer: B
+    hint: Henderson-Hasselbalch.
+    explanation: pH = pK_a + log([A⁻]/[HA]).
+  93:
+    topic: u8-11
+    question: How does decreasing the pH (adding acid) affect the solubility of Mg(OH)₂?
+    A: It has no effect
+    B: It decreases the solubility
+    C: It makes it insoluble
+    D: It increases the solubility
+    answer: D
+    hint: H⁺ reacts with OH⁻.
+    explanation: H⁺ removes OH⁻, shifting Mg(OH)₂(s) ⇌ Mg²⁺ + 2OH⁻ to the right.
+  94:
+    topic: u8-11
+    question: How does increasing the pH (adding base) affect the solubility of Mg(OH)₂?
+    A: It decreases the solubility
+    B: It makes it dissolve completely
+    C: It has no effect
+    D: It increases the solubility
+    answer: A
+    hint: The OH⁻ is a common ion.
+    explanation: Extra OH⁻ shifts the equilibrium to the left.
+  95:
+    topic: u8-11
+    question: Which salt's solubility is least affected by changing the pH?
+    A: Mg(OH)₂
+    B: CaF₂
+    C: AgCl
+    D: CaCO₃
+    answer: C
+    hint: Look for an anion that is not a base.
+    explanation: Cl⁻ is the conjugate base of a strong acid and does not react with H⁺.
+  96:
+    topic: u8-11
+    question: Why is CaF₂ more soluble in acidic solution than in water?
+    A: Ca²⁺ reacts with H⁺
+    B: F⁻ is a weak base and reacts with H⁺ to form HF, shifting the equilibrium to the right
+    C: Acid increases K_sp
+    D: F⁻ is acidic
+    answer: B
+    hint: F⁻ is the conjugate base of the weak acid HF.
+    explanation: H⁺ removes F⁻ from solution as HF, so more CaF₂ dissolves to replace it.
+  97:
+    topic: u8-11
+    question: Why is CaCO₃ more soluble in acid?
+    A: CaCO₃ is an acid
+    B: CO₃²⁻ reacts with H⁺ to form HCO₃⁻ and H₂CO₃ (CO₂ + H₂O)
+    C: Ca²⁺ is acidic
+    D: Acid increases the temperature
+    answer: B
+    hint: Carbonate is a base.
+    explanation: The reaction consumes CO₃²⁻, shifting the dissolution equilibrium to the right.
+  98:
+    topic: u8-11
+    question: Which ions are generally neutral in solution?
+    A: Fe³⁺ and CO₃²⁻
+    B: NH₄⁺ and CH₃COO⁻
+    C: Alkali metal cations and Cl⁻, Br⁻, I⁻, NO₃⁻, ClO₄⁻
+    D: Al³⁺ and F⁻
+    answer: C
+    hint: Ions of strong acids and bases.
+    explanation: Alkali metals, Ca²⁺, Sr²⁺, Ba²⁺ and conjugate bases of strong acids do not change pH.
+  99:
+    topic: u8-11
+    question: Does changing the pH change the value of K_sp?
+    A: No, K_sp depends only on temperature; pH changes the solubility
+    B: Yes, K_sp decreases with pH
+    C: Yes, K_sp equals pH
+    D: Yes, K_sp increases with pH
+    answer: A
+    hint: Only the position of the equilibrium is shifted.
+    explanation: pH affects the ion concentrations, not the K_sp.
