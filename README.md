@@ -8,6 +8,7 @@ Quizzes and flashcards to share with classmates. It's a plain static site (HTML,
 | --- | --- | --- |
 | **APUSH – Williams** (`classes/apush-williams/`) | Enduring Vision Quiz, Early Republic Quiz, Road to the Civil War Quiz | Terms quiz flashcards (230 terms), Enduring Vision flashcards (111 cards) |
 | **Calculus AB** (`classes/calculus-ab/`) | One quiz per chapter of *Thomas' Calculus: Early Transcendentals* (11th ed.), chapters 1–16 | |
+| **AP Chemistry** (`classes/ap-chemistry-langberg/`) | One quiz per unit (Units 0–9) plus a polyatomic ions and strong acids/bases quiz | One flashcard deck per unit (Units 0–9) |
 
 ## Publish with GitHub Pages
 
@@ -93,6 +94,20 @@ classes/apush-williams/
   quizzes/                       enduring-vision.yml, early-republic.yml, road-to-civil-war.yml
   flashcards/terms/              Terms quiz flashcards (+ terms-data.js)
   flashcards/enduring-vision/    Enduring Vision flashcards (+ deck-data.js)
+classes/ap-chemistry-langberg/
+  quizzes/                       unit-0.yml … unit-9.yml, polyatomics-strong-acids-bases.yml
+  flashcards/unit-0 … unit-9/    one deck per unit (+ deck-data.js each)
 ```
 
 The terms were imported from the Quizlet export "DHS Mr. Williams APUSH terms (in order)". A few obvious typos were corrected (for example "Millitary" → "Military" and "Pendelton" → "Pendleton"), and the terms that Quizlet split across page breaks were put back together.
+
+## AP Chemistry
+
+The AP Chemistry class (`classes/ap-chemistry-langberg/`) follows the unit and topic structure of the Langberg AP Chemistry class resources site (Units 0–9, Topics 1.1–9.11). Each unit has:
+
+- a **quiz** with hints and explanations, grouped by topic so you can pick topics from the setup screen, and
+- a **flashcard deck** whose cards are tagged by topic (use the card range to study one topic at a time).
+
+There is also a standalone **Polyatomic Ions and Strong Acids/Bases** quiz for the ions, oxyanion patterns, acid names, and strong and weak acids and bases that the course expects students to know.
+
+Chemistry formulas are written with Unicode subscripts and superscripts (for example H₂SO₄ and SO₄²⁻), so no math rendering is needed. Questions were written from the unit slide decks and are original wording, not copies of the practice question sets.
