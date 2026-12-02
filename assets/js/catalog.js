@@ -213,6 +213,12 @@ window.CATALOG = {
           description: "Entropy, Gibbs free energy and thermodynamic favorability, kinetic control, free energy and equilibrium, dissolution, coupled reactions, galvanic and electrolytic cells, cell potential, and Faraday's law.",
           meta: "102 questions · hints",
           quiz: "unit-9"
+        },
+        {
+          title: "Polyatomic Ions and Strong Acids/Bases",
+          description: "Names, formulas and charges of polyatomic ions, oxyanion patterns, compounds with polyatomic ions, acid names, and strong versus weak acids and bases.",
+          meta: "140 questions · hints",
+          quiz: "polyatomics-strong-acids-bases"
         }
       ],
       flashcards: [

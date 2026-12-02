@@ -1,0 +1,1427 @@
+# Polyatomic Ions and Strong Acids/Bases
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: Polyatomic Ions and Strong Acids/Bases
+description: Names, formulas and charges of the polyatomic ions to memorize, oxyanion patterns, compounds with polyatomic ions, acid names, and which acids and bases are strong or weak.
+topics:
+  p-names:
+    title: Names to Formulas
+  p-formulas:
+    title: Formulas to Names
+  p-charges:
+    title: Charges of Polyatomic Ions
+  p-patterns:
+    title: Oxyanion Naming Patterns
+  p-compounds:
+    title: Compounds with Polyatomic Ions
+  p-oxyacids:
+    title: Naming Acids
+  p-strongacids:
+    title: Strong and Weak Acids
+  p-strongbases:
+    title: Strong and Weak Bases
+  p-apply:
+    title: Strong and Weak in Reactions
+questions:
+  1:
+    topic: p-names
+    question: What is the formula of the ammonium ion?
+    A: NH₄⁺
+    B: CN⁻
+    C: NO₃⁻
+    D: NO₂⁻
+    answer: A
+    hint: This is the only common polyatomic cation.
+    explanation: Ammonium is NH₄⁺, the one common polyatomic cation.
+  2:
+    topic: p-names
+    question: What is the formula of the hydroxide ion?
+    A: CN⁻
+    B: SCN⁻
+    C: OH⁻
+    D: O₂²⁻
+    answer: C
+    hint: It is made of the two elements in water minus one hydrogen.
+    explanation: Hydroxide is OH⁻.
+  3:
+    topic: p-names
+    question: What is the formula of the nitrite ion?
+    A: NH₄⁺
+    B: NO₂⁻
+    C: NO₃⁻
+    D: CN⁻
+    answer: B
+    hint: The -ite ion has one fewer oxygen than the -ate ion.
+    explanation: Nitrite is NO₂⁻ (nitrate, with one more oxygen, is NO₃⁻).
+  4:
+    topic: p-names
+    question: What is the formula of the nitrate ion?
+    A: NO₂⁻
+    B: NH₄⁺
+    C: CN⁻
+    D: NO₃⁻
+    answer: D
+    hint: The -ate ion is the one with more oxygens in this pair.
+    explanation: Nitrate is NO₃⁻ (nitrite is NO₂⁻).
+  5:
+    topic: p-names
+    question: What is the formula of the acetate ion?
+    A: C₂O₄²⁻
+    B: HCO₃⁻
+    C: CH₃COO⁻
+    D: CO₃²⁻
+    answer: C
+    hint: It is the conjugate base of the acid in vinegar.
+    explanation: Acetate is CH₃COO⁻, from acetic acid, CH₃COOH.
+  6:
+    topic: p-names
+    question: What is the formula of the hydrogen carbonate (bicarbonate) ion?
+    A: CH₃COO⁻
+    B: HCO₃⁻
+    C: C₂O₄²⁻
+    D: CO₃²⁻
+    answer: B
+    hint: It is carbonate with one proton added.
+    explanation: Hydrogen carbonate (bicarbonate) is HCO₃⁻.
+  7:
+    topic: p-names
+    question: What is the formula of the hypochlorite ion?
+    A: ClO⁻
+    B: ClO₂⁻
+    C: ClO₃⁻
+    D: ClO₄⁻
+    answer: A
+    hint: Hypo- means the fewest oxygens in the chlorine series.
+    explanation: 'Hypochlorite is ClO⁻: one oxygen, charge −1.'
+  8:
+    topic: p-names
+    question: What is the formula of the chlorite ion?
+    A: ClO₄⁻
+    B: ClO₃⁻
+    C: ClO⁻
+    D: ClO₂⁻
+    answer: D
+    hint: The -ite ion has one fewer oxygen than the -ate ion.
+    explanation: Chlorite is ClO₂⁻.
+  9:
+    topic: p-names
+    question: What is the formula of the chlorate ion?
+    A: ClO₂⁻
+    B: ClO⁻
+    C: ClO₄⁻
+    D: ClO₃⁻
+    answer: D
+    hint: The base -ate name is the most common member of the series.
+    explanation: Chlorate is ClO₃⁻.
+  10:
+    topic: p-names
+    question: What is the formula of the perchlorate ion?
+    A: ClO₃⁻
+    B: ClO₄⁻
+    C: ClO₂⁻
+    D: ClO⁻
+    answer: B
+    hint: Per- means the most oxygens in the series.
+    explanation: Perchlorate is ClO₄⁻.
+  11:
+    topic: p-names
+    question: What is the formula of the cyanide ion?
+    A: SCN⁻
+    B: O₂²⁻
+    C: CN⁻
+    D: OH⁻
+    answer: C
+    hint: It is an -ide ion made of two atoms.
+    explanation: Cyanide is CN⁻.
+  12:
+    topic: p-names
+    question: What is the formula of the permanganate ion?
+    A: MnO₄⁻
+    B: CrO₄²⁻
+    C: O₂²⁻
+    D: Cr₂O₇²⁻
+    answer: A
+    hint: It contains manganese and four oxygen atoms.
+    explanation: Permanganate is MnO₄⁻, a purple ion.
+  13:
+    topic: p-names
+    question: What is the formula of the hydrogen sulfate (bisulfate) ion?
+    A: SO₄²⁻
+    B: SO₃²⁻
+    C: HSO₄⁻
+    D: CO₃²⁻
+    answer: C
+    hint: It is sulfate with one proton added.
+    explanation: Hydrogen sulfate is HSO₄⁻.
+  14:
+    topic: p-names
+    question: What is the formula of the thiocyanate ion?
+    A: OH⁻
+    B: SCN⁻
+    C: O₂²⁻
+    D: CN⁻
+    answer: B
+    hint: It is cyanide with sulfur replacing the oxygen of cyanate.
+    explanation: Thiocyanate is SCN⁻.
+  15:
+    topic: p-names
+    question: What is the formula of the dihydrogen phosphate ion?
+    A: PO₄³⁻
+    B: HPO₄²⁻
+    C: PO₃³⁻
+    D: H₂PO₄⁻
+    answer: D
+    hint: It is phosphate with two protons added.
+    explanation: Dihydrogen phosphate is H₂PO₄⁻.
+  16:
+    topic: p-names
+    question: What is the formula of the sulfate ion?
+    A: SO₄²⁻
+    B: CO₃²⁻
+    C: HSO₄⁻
+    D: SO₃²⁻
+    answer: A
+    hint: The -ate ion has one more oxygen than the -ite ion.
+    explanation: Sulfate is SO₄²⁻ (sulfite is SO₃²⁻).
+  17:
+    topic: p-names
+    question: What is the formula of the sulfite ion?
+    A: HSO₄⁻
+    B: SO₃²⁻
+    C: SO₄²⁻
+    D: CO₃²⁻
+    answer: B
+    hint: The -ite ion has one fewer oxygen than the -ate ion.
+    explanation: Sulfite is SO₃²⁻ (sulfate is SO₄²⁻).
+  18:
+    topic: p-names
+    question: What is the formula of the carbonate ion?
+    A: CO₃²⁻
+    B: HSO₄⁻
+    C: SO₃²⁻
+    D: HCO₃⁻
+    answer: A
+    hint: It has three oxygens around carbon.
+    explanation: Carbonate is CO₃²⁻.
+  19:
+    topic: p-names
+    question: What is the formula of the chromate ion?
+    A: O₂²⁻
+    B: Cr₂O₇²⁻
+    C: MnO₄⁻
+    D: CrO₄²⁻
+    answer: D
+    hint: It has one chromium atom.
+    explanation: Chromate is CrO₄²⁻ (dichromate is Cr₂O₇²⁻).
+  20:
+    topic: p-names
+    question: What is the formula of the dichromate ion?
+    A: O₂²⁻
+    B: MnO₄⁻
+    C: Cr₂O₇²⁻
+    D: CrO₄²⁻
+    answer: C
+    hint: Di- means two chromium atoms.
+    explanation: Dichromate is Cr₂O₇²⁻.
+  21:
+    topic: p-names
+    question: What is the formula of the peroxide ion?
+    A: OH⁻
+    B: CN⁻
+    C: O₂²⁻
+    D: SCN⁻
+    answer: C
+    hint: It has just two atoms, both oxygen.
+    explanation: Peroxide is O₂²⁻; it is different from oxide, O²⁻.
+  22:
+    topic: p-names
+    question: What is the formula of the oxalate ion?
+    A: C₂O₄²⁻
+    B: HCO₃⁻
+    C: CH₃COO⁻
+    D: CO₃²⁻
+    answer: A
+    hint: It contains two carbon atoms and four oxygen atoms.
+    explanation: Oxalate is C₂O₄²⁻.
+  23:
+    topic: p-names
+    question: What is the formula of the hydrogen phosphate ion?
+    A: PO₄³⁻
+    B: H₂PO₄⁻
+    C: PO₃³⁻
+    D: HPO₄²⁻
+    answer: D
+    hint: It is phosphate with one proton added.
+    explanation: Hydrogen phosphate is HPO₄²⁻.
+  24:
+    topic: p-names
+    question: What is the formula of the phosphate ion?
+    A: PO₃³⁻
+    B: PO₄³⁻
+    C: H₂PO₄⁻
+    D: HPO₄²⁻
+    answer: B
+    hint: The -ate ion has one more oxygen than the -ite ion.
+    explanation: Phosphate is PO₄³⁻ (phosphite is PO₃³⁻).
+  25:
+    topic: p-names
+    question: What is the formula of the phosphite ion?
+    A: PO₄³⁻
+    B: HPO₄²⁻
+    C: PO₃³⁻
+    D: H₂PO₄⁻
+    answer: C
+    hint: The -ite ion has one fewer oxygen than the -ate ion.
+    explanation: Phosphite is PO₃³⁻ (phosphate is PO₄³⁻).
+  26:
+    topic: p-formulas
+    question: What is the name of the ion NH₄⁺?
+    A: cyanide
+    B: nitrite
+    C: nitrate
+    D: ammonium
+    answer: D
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Ammonium is NH₄⁺, the one common polyatomic cation.
+  27:
+    topic: p-formulas
+    question: What is the name of the ion OH⁻?
+    A: hydroxide
+    B: peroxide
+    C: thiocyanate
+    D: cyanide
+    answer: A
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Hydroxide is OH⁻.
+  28:
+    topic: p-formulas
+    question: What is the name of the ion NO₂⁻?
+    A: cyanide
+    B: nitrite
+    C: ammonium
+    D: nitrate
+    answer: B
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Nitrite is NO₂⁻ (nitrate, with one more oxygen, is NO₃⁻).
+  29:
+    topic: p-formulas
+    question: What is the name of the ion NO₃⁻?
+    A: nitrate
+    B: ammonium
+    C: cyanide
+    D: nitrite
+    answer: A
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Nitrate is NO₃⁻ (nitrite is NO₂⁻).
+  30:
+    topic: p-formulas
+    question: What is the name of the ion CH₃COO⁻?
+    A: oxalate
+    B: hydrogen carbonate (bicarbonate)
+    C: acetate
+    D: carbonate
+    answer: C
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Acetate is CH₃COO⁻, from acetic acid, CH₃COOH.
+  31:
+    topic: p-formulas
+    question: What is the name of the ion HCO₃⁻?
+    A: carbonate
+    B: oxalate
+    C: acetate
+    D: hydrogen carbonate (bicarbonate)
+    answer: D
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Hydrogen carbonate (bicarbonate) is HCO₃⁻.
+  32:
+    topic: p-formulas
+    question: What is the name of the ion ClO⁻?
+    A: perchlorate
+    B: hypochlorite
+    C: chlorite
+    D: chlorate
+    answer: B
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: 'Hypochlorite is ClO⁻: one oxygen, charge −1.'
+  33:
+    topic: p-formulas
+    question: What is the name of the ion ClO₂⁻?
+    A: chlorite
+    B: chlorate
+    C: perchlorate
+    D: hypochlorite
+    answer: A
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Chlorite is ClO₂⁻.
+  34:
+    topic: p-formulas
+    question: What is the name of the ion ClO₃⁻?
+    A: perchlorate
+    B: chlorite
+    C: chlorate
+    D: hypochlorite
+    answer: C
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Chlorate is ClO₃⁻.
+  35:
+    topic: p-formulas
+    question: What is the name of the ion ClO₄⁻?
+    A: hypochlorite
+    B: perchlorate
+    C: chlorite
+    D: chlorate
+    answer: B
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Perchlorate is ClO₄⁻.
+  36:
+    topic: p-formulas
+    question: What is the name of the ion CN⁻?
+    A: thiocyanate
+    B: nitrite
+    C: peroxide
+    D: cyanide
+    answer: D
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Cyanide is CN⁻.
+  37:
+    topic: p-formulas
+    question: What is the name of the ion MnO₄⁻?
+    A: permanganate
+    B: peroxide
+    C: chromate
+    D: dichromate
+    answer: A
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Permanganate is MnO₄⁻, a purple ion.
+  38:
+    topic: p-formulas
+    question: What is the name of the ion HSO₄⁻?
+    A: carbonate
+    B: sulfate
+    C: hydrogen sulfate (bisulfate)
+    D: sulfite
+    answer: C
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Hydrogen sulfate is HSO₄⁻.
+  39:
+    topic: p-formulas
+    question: What is the name of the ion SCN⁻?
+    A: peroxide
+    B: thiocyanate
+    C: hydroxide
+    D: cyanide
+    answer: B
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Thiocyanate is SCN⁻.
+  40:
+    topic: p-formulas
+    question: What is the name of the ion H₂PO₄⁻?
+    A: phosphite
+    B: hydrogen phosphate
+    C: phosphate
+    D: dihydrogen phosphate
+    answer: D
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Dihydrogen phosphate is H₂PO₄⁻.
+  41:
+    topic: p-formulas
+    question: What is the name of the ion SO₄²⁻?
+    A: sulfate
+    B: hydrogen sulfate (bisulfate)
+    C: carbonate
+    D: sulfite
+    answer: A
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Sulfate is SO₄²⁻ (sulfite is SO₃²⁻).
+  42:
+    topic: p-formulas
+    question: What is the name of the ion SO₃²⁻?
+    A: hydrogen sulfate (bisulfate)
+    B: sulfite
+    C: sulfate
+    D: carbonate
+    answer: B
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Sulfite is SO₃²⁻ (sulfate is SO₄²⁻).
+  43:
+    topic: p-formulas
+    question: What is the name of the ion CO₃²⁻?
+    A: hydrogen carbonate (bicarbonate)
+    B: oxalate
+    C: sulfite
+    D: carbonate
+    answer: D
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Carbonate is CO₃²⁻.
+  44:
+    topic: p-formulas
+    question: What is the name of the ion CrO₄²⁻?
+    A: permanganate
+    B: peroxide
+    C: chromate
+    D: dichromate
+    answer: C
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Chromate is CrO₄²⁻ (dichromate is Cr₂O₇²⁻).
+  45:
+    topic: p-formulas
+    question: What is the name of the ion Cr₂O₇²⁻?
+    A: dichromate
+    B: peroxide
+    C: permanganate
+    D: chromate
+    answer: A
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Dichromate is Cr₂O₇²⁻.
+  46:
+    topic: p-formulas
+    question: What is the name of the ion O₂²⁻?
+    A: hydroxide
+    B: peroxide
+    C: cyanide
+    D: chromate
+    answer: B
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Peroxide is O₂²⁻; it is different from oxide, O²⁻.
+  47:
+    topic: p-formulas
+    question: What is the name of the ion C₂O₄²⁻?
+    A: acetate
+    B: hydrogen carbonate (bicarbonate)
+    C: carbonate
+    D: oxalate
+    answer: D
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Oxalate is C₂O₄²⁻.
+  48:
+    topic: p-formulas
+    question: What is the name of the ion HPO₄²⁻?
+    A: phosphite
+    B: phosphate
+    C: hydrogen phosphate
+    D: dihydrogen phosphate
+    answer: C
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Hydrogen phosphate is HPO₄²⁻.
+  49:
+    topic: p-formulas
+    question: What is the name of the ion PO₄³⁻?
+    A: phosphite
+    B: hydrogen phosphate
+    C: dihydrogen phosphate
+    D: phosphate
+    answer: D
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Phosphate is PO₄³⁻ (phosphite is PO₃³⁻).
+  50:
+    topic: p-formulas
+    question: What is the name of the ion PO₃³⁻?
+    A: dihydrogen phosphate
+    B: phosphate
+    C: phosphite
+    D: hydrogen phosphate
+    answer: C
+    hint: Think about the elements and the number of oxygens or hydrogens in the formula.
+    explanation: Phosphite is PO₃³⁻ (phosphate is PO₄³⁻).
+  51:
+    topic: p-charges
+    question: What is the charge of the ammonium ion, NH₄?
+    A: '+1'
+    B: −1
+    C: −2
+    D: −3
+    answer: A
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Ammonium is NH₄⁺, the one common polyatomic cation.
+  52:
+    topic: p-charges
+    question: What is the charge of the hydroxide ion, OH?
+    A: −2
+    B: −1
+    C: −3
+    D: '+1'
+    answer: B
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Hydroxide is OH⁻.
+  53:
+    topic: p-charges
+    question: What is the charge of the nitrite ion, NO₂?
+    A: −2
+    B: −3
+    C: '+1'
+    D: −1
+    answer: D
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Nitrite is NO₂⁻ (nitrate, with one more oxygen, is NO₃⁻).
+  54:
+    topic: p-charges
+    question: What is the charge of the nitrate ion, NO₃?
+    A: −2
+    B: −1
+    C: −3
+    D: '+1'
+    answer: B
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Nitrate is NO₃⁻ (nitrite is NO₂⁻).
+  55:
+    topic: p-charges
+    question: What is the charge of the acetate ion, CH₃COO?
+    A: '+1'
+    B: −3
+    C: −1
+    D: −2
+    answer: C
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Acetate is CH₃COO⁻, from acetic acid, CH₃COOH.
+  56:
+    topic: p-charges
+    question: What is the charge of the hydrogen carbonate ion, HCO₃?
+    A: −1
+    B: −2
+    C: '+1'
+    D: −3
+    answer: A
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Hydrogen carbonate (bicarbonate) is HCO₃⁻.
+  57:
+    topic: p-charges
+    question: What is the charge of the hypochlorite ion, ClO?
+    A: −2
+    B: '+1'
+    C: −1
+    D: −3
+    answer: C
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: 'Hypochlorite is ClO⁻: one oxygen, charge −1.'
+  58:
+    topic: p-charges
+    question: What is the charge of the chlorite ion, ClO₂?
+    A: −3
+    B: '+1'
+    C: −2
+    D: −1
+    answer: D
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Chlorite is ClO₂⁻.
+  59:
+    topic: p-charges
+    question: What is the charge of the chlorate ion, ClO₃?
+    A: −1
+    B: −2
+    C: '+1'
+    D: −3
+    answer: A
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Chlorate is ClO₃⁻.
+  60:
+    topic: p-charges
+    question: What is the charge of the perchlorate ion, ClO₄?
+    A: −3
+    B: −1
+    C: '+1'
+    D: −2
+    answer: B
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Perchlorate is ClO₄⁻.
+  61:
+    topic: p-charges
+    question: What is the charge of the cyanide ion, CN?
+    A: −1
+    B: −2
+    C: '+1'
+    D: −3
+    answer: A
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Cyanide is CN⁻.
+  62:
+    topic: p-charges
+    question: What is the charge of the permanganate ion, MnO₄?
+    A: −2
+    B: '+1'
+    C: −3
+    D: −1
+    answer: D
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Permanganate is MnO₄⁻, a purple ion.
+  63:
+    topic: p-charges
+    question: What is the charge of the hydrogen sulfate ion, HSO₄?
+    A: '+1'
+    B: −1
+    C: −2
+    D: −3
+    answer: B
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Hydrogen sulfate is HSO₄⁻.
+  64:
+    topic: p-charges
+    question: What is the charge of the thiocyanate ion, SCN?
+    A: −2
+    B: '+1'
+    C: −1
+    D: −3
+    answer: C
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Thiocyanate is SCN⁻.
+  65:
+    topic: p-charges
+    question: What is the charge of the dihydrogen phosphate ion, H₂PO₄?
+    A: −3
+    B: −2
+    C: '+1'
+    D: −1
+    answer: D
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Dihydrogen phosphate is H₂PO₄⁻.
+  66:
+    topic: p-charges
+    question: What is the charge of the sulfate ion, SO₄?
+    A: −2
+    B: '+1'
+    C: −3
+    D: −1
+    answer: A
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Sulfate is SO₄²⁻ (sulfite is SO₃²⁻).
+  67:
+    topic: p-charges
+    question: What is the charge of the sulfite ion, SO₃?
+    A: −3
+    B: −2
+    C: −1
+    D: '+1'
+    answer: B
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Sulfite is SO₃²⁻ (sulfate is SO₄²⁻).
+  68:
+    topic: p-charges
+    question: What is the charge of the carbonate ion, CO₃?
+    A: −1
+    B: '+1'
+    C: −2
+    D: −3
+    answer: C
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Carbonate is CO₃²⁻.
+  69:
+    topic: p-charges
+    question: What is the charge of the chromate ion, CrO₄?
+    A: −1
+    B: '+1'
+    C: −3
+    D: −2
+    answer: D
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Chromate is CrO₄²⁻ (dichromate is Cr₂O₇²⁻).
+  70:
+    topic: p-charges
+    question: What is the charge of the dichromate ion, Cr₂O₇?
+    A: '+1'
+    B: −3
+    C: −2
+    D: −1
+    answer: C
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Dichromate is Cr₂O₇²⁻.
+  71:
+    topic: p-charges
+    question: What is the charge of the peroxide ion, O₂?
+    A: −2
+    B: −1
+    C: '+1'
+    D: −3
+    answer: A
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Peroxide is O₂²⁻; it is different from oxide, O²⁻.
+  72:
+    topic: p-charges
+    question: What is the charge of the oxalate ion, C₂O₄?
+    A: '+1'
+    B: −2
+    C: −1
+    D: −3
+    answer: B
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Oxalate is C₂O₄²⁻.
+  73:
+    topic: p-charges
+    question: What is the charge of the hydrogen phosphate ion, HPO₄?
+    A: −3
+    B: '+1'
+    C: −2
+    D: −1
+    answer: C
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Hydrogen phosphate is HPO₄²⁻.
+  74:
+    topic: p-charges
+    question: What is the charge of the phosphate ion, PO₄?
+    A: −2
+    B: −1
+    C: '+1'
+    D: −3
+    answer: D
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Phosphate is PO₄³⁻ (phosphite is PO₃³⁻).
+  75:
+    topic: p-charges
+    question: What is the charge of the phosphite ion, PO₃?
+    A: '+1'
+    B: −3
+    C: −1
+    D: −2
+    answer: B
+    hint: Recall the memorized table; compare it with its related -ate or -ite ion.
+    explanation: Phosphite is PO₃³⁻ (phosphate is PO₄³⁻).
+  76:
+    topic: p-patterns
+    question: How do the names of an -ate ion and the corresponding -ite ion differ in composition?
+    A: The -ite ion has one fewer oxygen atom than the -ate ion
+    B: The -ite ion has a different central element
+    C: The -ite ion has one more oxygen atom
+    D: The -ite ion has a positive charge
+    answer: A
+    hint: Compare sulfate and sulfite.
+    explanation: SO₄²⁻ (sulfate) has one more O than SO₃²⁻ (sulfite), and the charge stays the same.
+  77:
+    topic: p-patterns
+    question: Which is the correct order of the chlorine oxyanions from the fewest to the most oxygens?
+    A: Chlorate, hypochlorite, perchlorate, chlorite
+    B: Hypochlorite, chlorite, chlorate, perchlorate
+    C: Chlorite, hypochlorite, chlorate, perchlorate
+    D: Perchlorate, chlorate, chlorite, hypochlorite
+    answer: B
+    hint: Hypo- is the smallest and per- is the largest.
+    explanation: ClO⁻, ClO₂⁻, ClO₃⁻, ClO₄⁻.
+  78:
+    topic: p-patterns
+    question: If bromate is BrO₃⁻, what is the formula for hypobromite?
+    A: Br⁻
+    B: BrO₂⁻
+    C: BrO₄⁻
+    D: BrO⁻
+    answer: D
+    hint: Use the same pattern as the chlorine series.
+    explanation: Bromate (BrO₃⁻) → bromite (BrO₂⁻) → hypobromite (BrO⁻); perbromate is BrO₄⁻.
+  79:
+    topic: p-patterns
+    question: If iodate is IO₃⁻, what is the formula for periodate?
+    A: IO₄⁻
+    B: IO₂⁻
+    C: IO⁻
+    D: IO₃²⁻
+    answer: A
+    hint: Per- means one more oxygen than the -ate ion.
+    explanation: Per- adds one oxygen to the -ate ion, so IO₄⁻.
+  80:
+    topic: p-patterns
+    question: Which prefix means "one oxygen more than the -ate ion"?
+    A: Hypo-
+    B: Di-
+    C: Per-
+    D: Thio-
+    answer: C
+    hint: Perchlorate has four oxygens.
+    explanation: Per- is added to the -ate ion name for the ion with an extra oxygen.
+  81:
+    topic: p-patterns
+    question: Which prefix means "one oxygen fewer than the -ite ion"?
+    A: Hypo-
+    B: Bi-
+    C: Per-
+    D: Meta-
+    answer: A
+    hint: Hypochlorite has one oxygen.
+    explanation: Hypo- is added to the -ite ion name for the ion with one oxygen fewer.
+  82:
+    topic: p-patterns
+    question: What is the difference between the charges of nitrate and nitrite?
+    A: Nitrate is −2 and nitrite is −1
+    B: Nitrate is +1 and nitrite is −1
+    C: There is no difference; both are −1
+    D: Nitrate is −1 and nitrite is −2
+    answer: C
+    hint: Adding or removing an oxygen within an -ate/-ite pair does not change the charge.
+    explanation: NO₃⁻ and NO₂⁻ both have a charge of −1.
+  83:
+    topic: p-patterns
+    question: Which pair of ions has the SAME number of oxygens?
+    A: Chlorate and perchlorate
+    B: Sulfate (SO₄²⁻) and chromate (CrO₄²⁻)
+    C: Nitrate and nitrite
+    D: Sulfate and sulfite
+    answer: B
+    hint: Count the subscripts on O.
+    explanation: Both SO₄²⁻ and CrO₄²⁻ have four oxygens.
+  84:
+    topic: p-compounds
+    question: What is the formula for ammonium sulfate?
+    A: NH₄(SO₄)₂
+    B: NH₄SO₄
+    C: (NH₄)SO₄
+    D: (NH₄)₂SO₄
+    answer: D
+    hint: Balance +1 ammonium with −2 sulfate.
+    explanation: Two NH₄⁺ balance one SO₄²⁻.
+  85:
+    topic: p-compounds
+    question: What is the formula for calcium phosphate?
+    A: Ca₃(PO₄)₂
+    B: Ca(PO₄)₂
+    C: Ca₂(PO₄)₃
+    D: CaPO₄
+    answer: A
+    hint: 'Use the criss-cross of charges: +2 and −3.'
+    explanation: 3 Ca²⁺ (+6) balance 2 PO₄³⁻ (−6).
+  86:
+    topic: p-compounds
+    question: What is the formula for aluminum nitrate?
+    A: Al₃NO₃
+    B: Al(NO₃)₃
+    C: AlNO₃
+    D: Al₃(NO₃)
+    answer: B
+    hint: Al³⁺ with NO₃⁻.
+    explanation: Three nitrate ions balance one Al³⁺.
+  87:
+    topic: p-compounds
+    question: What is the formula for iron(III) sulfate?
+    A: Fe(SO₄)
+    B: Fe₃(SO₄)₂
+    C: FeSO₄
+    D: Fe₂(SO₄)₃
+    answer: D
+    hint: Fe³⁺ and SO₄²⁻.
+    explanation: 2 Fe³⁺ (+6) balance 3 SO₄²⁻ (−6).
+  88:
+    topic: p-compounds
+    question: What is the formula for sodium hydrogen carbonate (baking soda)?
+    A: Na₂CO₃
+    B: NaCO₃
+    C: NaHCO₃
+    D: Na(HCO₃)₂
+    answer: C
+    hint: Hydrogen carbonate has a −1 charge.
+    explanation: One Na⁺ balances one HCO₃⁻.
+  89:
+    topic: p-compounds
+    question: What is the formula for magnesium hydroxide?
+    A: Mg(OH)₂
+    B: Mg₂OH
+    C: MgOH₂
+    D: MgOH
+    answer: A
+    hint: Use parentheses around the polyatomic ion when you need more than one.
+    explanation: One Mg²⁺ needs two OH⁻.
+  90:
+    topic: p-compounds
+    question: What is the formula for potassium permanganate?
+    A: K(MnO₄)₂
+    B: KMnO₄
+    C: K₂MnO₄
+    D: KMn₄O
+    answer: B
+    hint: Permanganate is −1 and potassium is +1.
+    explanation: One K⁺ balances one MnO₄⁻.
+  91:
+    topic: p-compounds
+    question: What is the formula for sodium dichromate?
+    A: NaCr₂O₇
+    B: Na₂CrO₄
+    C: NaCrO₄
+    D: Na₂Cr₂O₇
+    answer: D
+    hint: Dichromate is −2.
+    explanation: Two Na⁺ balance one Cr₂O₇²⁻.
+  92:
+    topic: p-compounds
+    question: What is the name of Fe(NO₃)₂?
+    A: Iron nitrite
+    B: Iron dinitrate
+    C: Iron(II) nitrate
+    D: Iron(III) nitrate
+    answer: C
+    hint: Two nitrate ions give a total charge of −2.
+    explanation: Fe must be +2 to balance two NO₃⁻, so iron(II) nitrate.
+  93:
+    topic: p-compounds
+    question: What is the name of CuSO₄?
+    A: Copper sulfite
+    B: Copper(II) sulfate
+    C: Copper sulfide
+    D: Copper(I) sulfate
+    answer: B
+    hint: Sulfate is 2−.
+    explanation: Cu must be +2, so the name is copper(II) sulfate.
+  94:
+    topic: p-compounds
+    question: What is the name of (NH₄)₃PO₄?
+    A: Ammonium phosphite
+    B: Ammonium(III) phosphate
+    C: Ammonium phosphate
+    D: Triammonium phosphate
+    answer: C
+    hint: Ammonium has a fixed charge, so there is no Roman numeral and no prefixes.
+    explanation: Three NH₄⁺ balance one PO₄³⁻.
+  95:
+    topic: p-compounds
+    question: What is the name of Ca(ClO₃)₂?
+    A: Calcium perchlorate
+    B: Calcium chlorite
+    C: Calcium dichlorate
+    D: Calcium chlorate
+    answer: D
+    hint: ClO₃⁻ is chlorate.
+    explanation: Two ClO₃⁻ balance Ca²⁺.
+  96:
+    topic: p-compounds
+    question: What is the name of KClO?
+    A: Potassium hypochlorite
+    B: Potassium chlorite
+    C: Potassium perchlorate
+    D: Potassium chlorate
+    answer: A
+    hint: Count the oxygens in ClO⁻.
+    explanation: ClO⁻ is hypochlorite (one oxygen).
+  97:
+    topic: p-compounds
+    question: What is the name of Na₂O₂?
+    A: Sodium peroxide
+    B: Sodium dioxide
+    C: Disodium oxide
+    D: Sodium oxide
+    answer: A
+    hint: Peroxide is O₂²⁻.
+    explanation: Na₂O₂ contains the peroxide ion, whereas Na₂O contains the oxide ion.
+  98:
+    topic: p-oxyacids
+    question: What is the name of HNO₃(aq)?
+    A: Hydronitric acid
+    B: Nitric acid
+    C: Nitrate acid
+    D: Nitrous acid
+    answer: B
+    hint: Nitrate → -ic acid.
+    explanation: The -ate ions give -ic acids, so NO₃⁻ gives nitric acid.
+  99:
+    topic: p-oxyacids
+    question: What is the name of HNO₂(aq)?
+    A: Hydronitric acid
+    B: Nitrite acid
+    C: Nitrous acid
+    D: Nitric acid
+    answer: C
+    hint: Nitrite → -ous acid.
+    explanation: The -ite ions give -ous acids.
+  100:
+    topic: p-oxyacids
+    question: What is the name of H₂SO₄(aq)?
+    A: Hydrosulfuric acid
+    B: Sulfate acid
+    C: Sulfurous acid
+    D: Sulfuric acid
+    answer: D
+    hint: Sulfate → -ic acid.
+    explanation: SO₄²⁻ → sulfuric acid.
+  101:
+    topic: p-oxyacids
+    question: What is the name of H₂SO₃(aq)?
+    A: Sulfuric acid
+    B: Sulfurous acid
+    C: Hydrosulfuric acid
+    D: Sulfite acid
+    answer: B
+    hint: Sulfite → -ous acid.
+    explanation: SO₃²⁻ → sulfurous acid.
+  102:
+    topic: p-oxyacids
+    question: What is the name of HClO₄(aq)?
+    A: Perchloric acid
+    B: Hypochlorous acid
+    C: Hydrochloric acid
+    D: Chloric acid
+    answer: A
+    hint: Perchlorate → per-...-ic acid.
+    explanation: ClO₄⁻ (perchlorate) gives perchloric acid.
+  103:
+    topic: p-oxyacids
+    question: What is the name of HClO(aq)?
+    A: Chlorous acid
+    B: Hypochloric acid
+    C: Hypochlorous acid
+    D: Hydrochloric acid
+    answer: C
+    hint: Hypochlorite → hypo-...-ous acid.
+    explanation: ClO⁻ (hypochlorite) gives hypochlorous acid.
+  104:
+    topic: p-oxyacids
+    question: What is the name of HCl(aq)?
+    A: Chloric acid
+    B: Chlorous acid
+    C: Perchloric acid
+    D: Hydrochloric acid
+    answer: D
+    hint: Binary acids (-ide anions) use the hydro- prefix and -ic ending.
+    explanation: HCl(aq) is hydrochloric acid, from chloride.
+  105:
+    topic: p-oxyacids
+    question: What is the name of H₃PO₄?
+    A: Phosphite acid
+    B: Hydrophosphoric acid
+    C: Phosphoric acid
+    D: Phosphorous acid
+    answer: C
+    hint: Phosphate → -ic acid.
+    explanation: PO₄³⁻ gives phosphoric acid.
+  106:
+    topic: p-oxyacids
+    question: What is the name of CH₃COOH?
+    A: Carbonic acid
+    B: Acetous acid
+    C: Hydroacetic acid
+    D: Acetic acid
+    answer: D
+    hint: The acid in vinegar.
+    explanation: Acetate gives acetic acid.
+  107:
+    topic: p-oxyacids
+    question: What is the name of HF(aq)?
+    A: Fluoric acid
+    B: Hydrofluoric acid
+    C: Hypofluorous acid
+    D: Fluorous acid
+    answer: B
+    hint: Binary acid.
+    explanation: HF(aq) comes from fluoride (-ide), so hydrofluoric acid.
+  108:
+    topic: p-strongacids
+    question: Which of the following is a strong acid?
+    A: HNO₃
+    B: HNO₂
+    C: CH₃COOH
+    D: H₃PO₄
+    answer: A
+    hint: Nitric acid is on the strong list; nitrous acid is not.
+    explanation: The strong acids are HCl, HBr, HI, H₂SO₄, HNO₃, HClO₃ and HClO₄.
+  109:
+    topic: p-strongacids
+    question: Which of the following is a strong acid?
+    A: HClO₄
+    B: HClO₂
+    C: HClO
+    D: HF
+    answer: A
+    hint: Perchloric acid.
+    explanation: HClO₄ is strong; HClO and HClO₂ are weak.
+  110:
+    topic: p-strongacids
+    question: Which of the following is a weak acid?
+    A: HBr
+    B: HI
+    C: HCl
+    D: HF
+    answer: D
+    hint: HF is the exception among the hydrohalic acids.
+    explanation: HCl, HBr and HI are strong; HF is weak.
+  111:
+    topic: p-strongacids
+    question: Which of the following is a weak acid?
+    A: HNO₃
+    B: H₂CO₃
+    C: HClO₃
+    D: H₂SO₄
+    answer: B
+    hint: Carbonic acid.
+    explanation: H₂CO₃ is weak.
+  112:
+    topic: p-strongacids
+    question: Which of the following is a weak acid?
+    A: HI
+    B: HClO₃
+    C: HClO₂
+    D: HClO₄
+    answer: C
+    hint: Chlorous acid.
+    explanation: HClO₂ is weak; HClO₃ and HClO₄ are strong.
+  113:
+    topic: p-strongacids
+    question: Which of the following is a weak acid?
+    A: H₃PO₄
+    B: HBr
+    C: H₂SO₄
+    D: HClO₃
+    answer: A
+    hint: Phosphoric acid.
+    explanation: H₃PO₄ is weak.
+  114:
+    topic: p-strongacids
+    question: Which of the following is a weak acid?
+    A: HBr
+    B: H₂SO₃
+    C: H₂SO₄
+    D: HNO₃
+    answer: B
+    hint: Sulfurous acid.
+    explanation: H₂SO₃ (sulfurous acid) is weak, but H₂SO₄ (sulfuric acid) is strong in its first ionization.
+  115:
+    topic: p-strongacids
+    question: Which of the following is a weak acid?
+    A: HCl
+    B: HI
+    C: HNO₃
+    D: HCN
+    answer: D
+    hint: Hydrocyanic acid.
+    explanation: HCN is weak.
+  116:
+    topic: p-strongacids
+    question: 'How many of the following are strong acids: HCl, HF, HNO₃, CH₃COOH, HBr, H₃PO₄?'
+    A: '5'
+    B: '4'
+    C: '3'
+    D: '2'
+    answer: C
+    hint: Count HCl, HNO₃ and HBr.
+    explanation: HCl, HNO₃ and HBr are strong; HF, CH₃COOH and H₃PO₄ are weak.
+  117:
+    topic: p-strongacids
+    question: In an aqueous solution of the strong acid H₂SO₄, which ionization is considered essentially complete?
+    A: The first proton, forming HSO₄⁻
+    B: Neither
+    C: Both protons equally
+    D: The second proton, forming SO₄²⁻
+    answer: A
+    hint: HSO₄⁻ is a weak acid.
+    explanation: H₂SO₄ → H⁺ + HSO₄⁻ is essentially complete; HSO₄⁻ ⇌ H⁺ + SO₄²⁻ is partial.
+  118:
+    topic: p-strongacids
+    question: Why is the conjugate base of a strong acid, such as Cl⁻ or NO₃⁻, not considered basic?
+    A: It is a strong base
+    B: It is a metal
+    C: It is a very weak base and does not react with water to a significant extent
+    D: It has no charge
+    answer: C
+    hint: Stronger acid → weaker conjugate base.
+    explanation: Strong acids have extremely weak conjugate bases that do not change the pH.
+  119:
+    topic: p-strongacids
+    question: Which acid has a conjugate base that is basic in water?
+    A: HBr
+    B: HF
+    C: HNO₃
+    D: HCl
+    answer: B
+    hint: The conjugate base of a weak acid is a weak base.
+    explanation: F⁻ reacts with water to form HF and OH⁻.
+  120:
+    topic: p-strongbases
+    question: Which of the following is a strong base?
+    A: Mg(OH)₂
+    B: Al(OH)₃
+    C: NH₃
+    D: Ba(OH)₂
+    answer: D
+    hint: Group 1 hydroxides and heavier Group 2 hydroxides.
+    explanation: The strong bases are LiOH, NaOH, KOH, RbOH, CsOH, Ca(OH)₂, Sr(OH)₂ and Ba(OH)₂.
+  121:
+    topic: p-strongbases
+    question: Which of the following is a strong base?
+    A: CH₃NH₂
+    B: KOH
+    C: C₅H₅N (pyridine)
+    D: NH₃
+    answer: B
+    hint: Group 1 hydroxide.
+    explanation: KOH dissociates completely; amines and ammonia are weak bases.
+  122:
+    topic: p-strongbases
+    question: Which of the following is a weak base?
+    A: NH₃
+    B: NaOH
+    C: LiOH
+    D: Sr(OH)₂
+    answer: A
+    hint: Nitrogenous base.
+    explanation: Ammonia only partially reacts with water to form NH₄⁺ and OH⁻.
+  123:
+    topic: p-strongbases
+    question: Which of the following is a weak base?
+    A: Ba(OH)₂
+    B: NaOH
+    C: OH⁻
+    D: CH₃COO⁻
+    answer: D
+    hint: Conjugate base of a weak acid.
+    explanation: Acetate accepts protons from water only slightly.
+  124:
+    topic: p-strongbases
+    question: How many moles of OH⁻ are produced when 1.0 mol of Ca(OH)₂ dissociates completely?
+    A: 1.0 mol
+    B: 0.5 mol
+    C: 2.0 mol
+    D: 3.0 mol
+    answer: C
+    hint: Count the hydroxides in the formula.
+    explanation: Ca(OH)₂ → Ca²⁺ + 2OH⁻.
+  125:
+    topic: p-strongbases
+    question: What is [OH⁻] in 0.050 M NaOH?
+    A: 5.0 × 10⁻¹³ M
+    B: 0.10 M
+    C: 0.025 M
+    D: 0.050 M
+    answer: D
+    hint: Strong base, 1 OH⁻ per formula unit.
+    explanation: NaOH dissociates completely, giving [OH⁻] equal to its concentration.
+  126:
+    topic: p-strongbases
+    question: What is [OH⁻] in 0.050 M Ba(OH)₂?
+    A: 0.025 M
+    B: 0.10 M
+    C: 0.15 M
+    D: 0.050 M
+    answer: B
+    hint: Each formula unit releases two hydroxides.
+    explanation: 2 × 0.050 M = 0.10 M.
+  127:
+    topic: p-strongbases
+    question: Which statement about NH₃ is true?
+    A: It is a strong base
+    B: It is a salt
+    C: It is a weak base that partially ionizes to form NH₄⁺ and OH⁻
+    D: It is an acid
+    answer: C
+    hint: It contains no hydroxide.
+    explanation: NH₃ + H₂O ⇌ NH₄⁺ + OH⁻, with K_b = 1.8 × 10⁻⁵.
+  128:
+    topic: p-apply
+    question: How is HCl(aq) written in a complete ionic equation?
+    A: H⁺(aq) + Cl⁻(aq)
+    B: HCl(aq)
+    C: H₂(g) + Cl₂(g)
+    D: HCl(s)
+    answer: A
+    hint: Strong acids dissociate completely.
+    explanation: Strong acids are written as ions.
+  129:
+    topic: p-apply
+    question: How is CH₃COOH(aq) written in a net ionic equation?
+    A: H⁺(aq) + CH₃COO⁻(aq)
+    B: C(s) + H₂O(l)
+    C: CH₃COOH(s)
+    D: CH₃COOH(aq)
+    answer: D
+    hint: Weak acids stay molecular.
+    explanation: Weak acids ionize <1%, so they are written in molecular form.
+  130:
+    topic: p-apply
+    question: How is NaOH(aq) written in a complete ionic equation?
+    A: Na⁺(aq) + OH⁻(aq)
+    B: NaOH(s)
+    C: NaOH(aq)
+    D: Na(s) + OH(g)
+    answer: A
+    hint: Strong bases dissociate completely.
+    explanation: Strong bases are written as ions.
+  131:
+    topic: p-apply
+    question: How is NH₃(aq) written in a net ionic equation?
+    A: NH₄⁺(aq) + OH⁻(aq)
+    B: NH₃(aq)
+    C: N(s) + H₃(g)
+    D: NH₃(s)
+    answer: B
+    hint: Weak bases stay molecular.
+    explanation: NH₃ only slightly ionizes.
+  132:
+    topic: p-apply
+    question: What is the net ionic equation for HNO₃(aq) + KOH(aq) → KNO₃(aq) + H₂O(l)?
+    A: HNO₃(aq) + OH⁻(aq) → NO₃⁻(aq) + H₂O(l)
+    B: K⁺(aq) + NO₃⁻(aq) → KNO₃(s)
+    C: H⁺(aq) + OH⁻(aq) → H₂O(l)
+    D: H⁺(aq) + KOH(aq) → K⁺(aq) + H₂O(l)
+    answer: C
+    hint: Both reactants are strong. Cancel spectators.
+    explanation: Both HNO₃ and KOH are strong, so the net ionic equation is just H⁺ + OH⁻ → H₂O.
+  133:
+    topic: p-apply
+    question: What is the net ionic equation for HF(aq) + NaOH(aq) → NaF(aq) + H₂O(l)?
+    A: HF(aq) + OH⁻(aq) → F⁻(aq) + H₂O(l)
+    B: H⁺(aq) + F⁻(aq) → HF(aq)
+    C: HF(aq) + NaOH(aq) → NaF(aq) + H₂O(l)
+    D: H⁺(aq) + OH⁻(aq) → H₂O(l)
+    answer: A
+    hint: HF is weak and NaOH is strong.
+    explanation: HF stays in molecular form; Na⁺ is a spectator.
+  134:
+    topic: p-apply
+    question: What is the net ionic equation for NH₃(aq) + HCl(aq) → NH₄Cl(aq)?
+    A: NH₃(aq) + HCl(aq) → NH₄⁺(aq) + Cl⁻(aq)
+    B: NH₃(aq) + H⁺(aq) → NH₄⁺(aq)
+    C: NH₄⁺(aq) + Cl⁻(aq) → NH₄Cl(s)
+    D: H⁺(aq) + OH⁻(aq) → H₂O(l)
+    answer: B
+    hint: Weak base and strong acid.
+    explanation: HCl is written as ions, NH₃ stays molecular, and Cl⁻ is a spectator.
+  135:
+    topic: p-apply
+    question: What is the pH of 0.0010 M HNO₃?
+    A: '7.00'
+    B: '11.00'
+    C: '3.00'
+    D: '1.0'
+    answer: C
+    hint: 'Strong acid: [H⁺] = 0.0010 M.'
+    explanation: pH = −log(0.0010) = 3.00.
+  136:
+    topic: p-apply
+    question: What is the pH of 0.0010 M Ba(OH)₂ at 25 °C?
+    A: '11.00'
+    B: '3.00'
+    C: '2.70'
+    D: '11.30'
+    answer: D
+    hint: '[OH⁻] = 2 × 0.0010 M.'
+    explanation: pOH = −log(0.0020) = 2.70; pH = 11.30.
+  137:
+    topic: p-apply
+    question: Which solution would have the higher pH at the same concentration?
+    A: 0.10 M HCl
+    B: 0.10 M CH₃COOH
+    C: 0.10 M NH₃
+    D: 0.10 M NaOH
+    answer: D
+    hint: A strong base fully ionizes.
+    explanation: 0.10 M NaOH has pH 13, while 0.10 M NH₃ has pH about 11.1.
+  138:
+    topic: p-apply
+    question: Which solution would have the lower pH at the same concentration?
+    A: 0.10 M NH₃
+    B: 0.10 M NaCl
+    C: 0.10 M HCl
+    D: 0.10 M CH₃COOH
+    answer: C
+    hint: A strong acid fully ionizes.
+    explanation: 0.10 M HCl has pH 1.0, while 0.10 M acetic acid has pH of about 2.9.
+  139:
+    topic: p-apply
+    question: A solution of NaCH₃COO is basic. Which is the reason?
+    A: Na⁺ is a strong base
+    B: CH₃COO⁻ is the conjugate base of a weak acid and reacts with water to produce OH⁻
+    C: NaCH₃COO is a strong base
+    D: Acetate is an acid
+    answer: B
+    hint: Sodium ions are neutral.
+    explanation: CH₃COO⁻ + H₂O ⇌ CH₃COOH + OH⁻.
+  140:
+    topic: p-apply
+    question: A solution of NH₄Cl is acidic. Which is the reason?
+    A: NH₄⁺ is the conjugate acid of a weak base and donates a proton to water
+    B: NH₄Cl is a strong acid
+    C: NH₄⁺ is a strong base
+    D: Cl⁻ is a strong acid
+    answer: A
+    hint: Chloride is neutral.
+    explanation: NH₄⁺ + H₂O ⇌ NH₃ + H₃O⁺.
