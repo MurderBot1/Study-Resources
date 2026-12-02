@@ -1,0 +1,1051 @@
+# Unit 9: Applications of Thermodynamics
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 9: Applications of Thermodynamics'
+description: Entropy, Gibbs free energy and favorability, kinetic and thermodynamic control, free energy and equilibrium, dissolution, coupled reactions, galvanic and electrolytic cells, cell potential and Faraday's law.
+topics:
+  u9-1:
+    title: 9.1 Introduction to Entropy
+  u9-2:
+    title: 9.2 Absolute Entropy and Entropy Change
+  u9-3:
+    title: 9.3 Gibbs Free Energy and Thermodynamic Favorability
+  u9-4:
+    title: 9.4 Thermodynamic and Kinetic Control
+  u9-5:
+    title: 9.5 Free Energy and Equilibrium
+  u9-6:
+    title: 9.6 Free Energy of Dissolution
+  u9-7:
+    title: 9.7 Coupled Reactions
+  u9-8:
+    title: 9.8 Galvanic (Voltaic) and Electrolytic Cells
+  u9-9:
+    title: 9.9 Cell Potential and Free Energy
+  u9-10:
+    title: 9.10 Cell Potential Under Nonstandard Conditions
+  u9-11:
+    title: 9.11 Electrolysis and Faraday's Law
+questions:
+  1:
+    topic: u9-1
+    question: What does entropy measure?
+    A: How dispersed the matter and energy of a system are
+    B: The speed of a reaction
+    C: The heat absorbed at constant pressure
+    D: The total energy of a system
+    answer: A
+    hint: More spread out means higher entropy.
+    explanation: Entropy (S) is a measure of the dispersal of matter and energy; more dispersed means higher S.
+  2:
+    topic: u9-1
+    question: Which has the highest entropy?
+    A: H₂O(l)
+    B: They are equal
+    C: H₂O(g)
+    D: H₂O(s)
+    answer: C
+    hint: Compare the freedom of motion.
+    explanation: 'Gas particles are the most dispersed and free to move: S(g) > S(l) > S(s).'
+  3:
+    topic: u9-1
+    question: Which process results in a decrease in entropy?
+    A: Liquid water boiling
+    B: Water vapor condensing to liquid
+    C: Salt dissolving in water
+    D: Ice melting
+    answer: B
+    hint: Particles become more ordered.
+    explanation: Condensing reduces the freedom of motion of the particles.
+  4:
+    topic: u9-1
+    question: When helium gas is released from a balloon and expands into the room, what happens to the entropy of the helium?
+    A: It decreases because the gas occupies a larger volume
+    B: It decreases because the process occurs without energy input
+    C: It stays the same
+    D: It increases because the gas occupies a larger volume
+    answer: D
+    hint: Gas particles become more dispersed.
+    explanation: A larger volume provides more positions for the particles, so S increases.
+  5:
+    topic: u9-1
+    question: Which reaction has a positive ΔS?
+    A: 3Ca²⁺(aq) + 2PO₄³⁻(aq) → Ca₃(PO₄)₂(s)
+    B: N₂(g) + 3H₂(g) → 2NH₃(g)
+    C: H₂O(g) → H₂O(l)
+    D: 2O₃(g) → 3O₂(g)
+    answer: D
+    hint: Count the moles of gas.
+    explanation: The number of moles of gas increases from 2 to 3, so entropy increases.
+  6:
+    topic: u9-1
+    question: Which reaction has a negative ΔS?
+    A: CaCO₃(s) → CaO(s) + CO₂(g)
+    B: N₂(g) + 3H₂(g) → 2NH₃(g)
+    C: NaCl(s) → Na⁺(aq) + Cl⁻(aq)
+    D: 2H₂O₂(l) → 2H₂O(l) + O₂(g)
+    answer: B
+    hint: Look for fewer moles of gas.
+    explanation: Four moles of gas become two, so the system becomes more ordered.
+  7:
+    topic: u9-1
+    question: Solid KBr dissolves in water. Why does the entropy of the system increase?
+    A: Water molecules stop moving
+    B: The ions are more tightly packed
+    C: The number of particles increases and the ions move more freely
+    D: The mass decreases
+    answer: C
+    hint: One formula unit makes two ions.
+    explanation: Dissolution produces more independent particles that are freer to move.
+  8:
+    topic: u9-1
+    question: What happens to the entropy of a gas as its temperature increases?
+    A: It increases because the distribution of kinetic energy broadens
+    B: It stays the same
+    C: It becomes zero
+    D: It decreases
+    answer: A
+    hint: Think about the Maxwell-Boltzmann distribution.
+    explanation: Higher temperatures spread kinetic energies over a wider range of values.
+  9:
+    topic: u9-1
+    question: Which sample would have the greatest entropy?
+    A: 1 mol of CO₂(g) at 200 K
+    B: 1 mol of CO₂(g) at 400 K
+    C: 1 mol of CO₂(l) at 200 K
+    D: 1 mol of CO₂(s) at 200 K
+    answer: B
+    hint: Gas phase and higher temperature both increase S.
+    explanation: Gases have the highest entropy and entropy increases with temperature.
+  10:
+    topic: u9-1
+    question: Which is a decrease in entropy?
+    A: 2NH₃(g) → N₂(g) + 3H₂(g)
+    B: Ca₃(PO₄)₂(s) → 3Ca²⁺(aq) + 2PO₄³⁻(aq)
+    C: Solid iodine subliming
+    D: 3Ca²⁺(aq) + 2PO₄³⁻(aq) → Ca₃(PO₄)₂(s)
+    answer: D
+    hint: Five ions are forming one solid.
+    explanation: Precipitation takes dispersed ions into an ordered solid.
+  11:
+    topic: u9-2
+    question: What is the formula for the standard entropy change of a reaction?
+    A: ΔS° = ΣS°(products) − ΣS°(reactants)
+    B: ΔS° = ΣS°(reactants) − ΣS°(products)
+    C: ΔS° = ΔH°/T
+    D: ΔS° = ΣS°(products) + ΣS°(reactants)
+    answer: A
+    hint: Products minus reactants, weighted by coefficients.
+    explanation: Use the standard absolute entropies and multiply by the stoichiometric coefficients.
+  12:
+    topic: u9-2
+    question: Using S° values (CH₄(g) 186.3, O₂(g) 205.0, CO₂(g) 213.6, H₂O(g) 188.8 J/mol·K), what is ΔS° for CH₄ + 2O₂ → CO₂ + 2H₂O(g)?
+    A: About +205 J/mol·K
+    B: About +5 J/mol·K
+    C: About −5 J/mol·K
+    D: About −205 J/mol·K
+    answer: C
+    hint: Sum the products (213.6 + 2 × 188.8) and subtract the reactants (186.3 + 2 × 205.0).
+    explanation: Products 591.2; reactants 596.3; ΔS° = −5.1 J/mol·K.
+  13:
+    topic: u9-2
+    question: Why is the absolute entropy of a substance always greater than zero (except at 0 K)?
+    A: Because entropy cannot be calculated
+    B: Because of mass
+    C: Because at any temperature above 0 K particles have motion and energy distributed among states
+    D: Because all substances are gases
+    answer: C
+    hint: Absolute entropy is the entropy gained heating from 0 K.
+    explanation: Perfect order is possible only at 0 K, so S > 0 at any real temperature.
+  14:
+    topic: u9-2
+    question: A reaction has ΔS° > 0. What does this mean?
+    A: The reaction releases energy
+    B: The system becomes more disordered or dispersed
+    C: The reaction is thermodynamically favored
+    D: The reaction is fast
+    answer: B
+    hint: ΔS only tells about dispersal, not favorability by itself.
+    explanation: A positive ΔS° means entropy increases.
+  15:
+    topic: u9-2
+    question: 'Which gives a larger absolute entropy at 298 K: CH₃OH(l) or CH₃OH(g)?'
+    A: CH₃OH(l)
+    B: They are equal
+    C: Neither has entropy
+    D: CH₃OH(g)
+    answer: D
+    hint: Gas phase.
+    explanation: The gas phase is more disordered than the liquid.
+  16:
+    topic: u9-2
+    question: For which reaction is ΔS° most positive?
+    A: CaCO₃(s) → CaO(s) + CO₂(g)
+    B: 2NO₂(g) → N₂O₄(g)
+    C: H₂O(g) → H₂O(l)
+    D: CO₂(g) → CO₂(s)
+    answer: A
+    hint: Look for gas production.
+    explanation: A solid forms a solid plus a gas, an increase in the number of gas particles.
+  17:
+    topic: u9-3
+    question: What is the equation relating ΔG, ΔH and ΔS?
+    A: ΔG = TΔH − ΔS
+    B: ΔG = ΔH + TΔS
+    C: ΔG = ΔS − TΔH
+    D: ΔG = ΔH − TΔS
+    answer: D
+    hint: Temperature in kelvin multiplies the entropy term.
+    explanation: ΔG = ΔH − TΔS, with T in kelvin and units consistent (kJ with kJ).
+  18:
+    topic: u9-3
+    question: What does ΔG° < 0 mean?
+    A: The process is at equilibrium
+    B: The process is thermodynamically favored (spontaneous) under standard conditions
+    C: The process is impossible
+    D: The process is fast
+    answer: B
+    hint: '"Spontaneous" does not mean rapid.'
+    explanation: A negative ΔG° means the forward reaction is thermodynamically favored; it says nothing about the rate.
+  19:
+    topic: u9-3
+    question: A reaction has ΔH < 0 and ΔS > 0. What is true about thermodynamic favorability?
+    A: It is favored only at low temperatures
+    B: It is favored only at high temperatures
+    C: It is favored at all temperatures
+    D: It is never favored
+    answer: C
+    hint: Both terms push ΔG negative.
+    explanation: −TΔS is negative and ΔH is negative, so ΔG < 0 at every temperature.
+  20:
+    topic: u9-3
+    question: A reaction has ΔH > 0 and ΔS < 0. What is true about thermodynamic favorability?
+    A: It is not favored at any temperature
+    B: It is favored at low temperatures
+    C: It is favored at all temperatures
+    D: It is favored at high temperatures
+    answer: A
+    hint: Both terms push ΔG positive.
+    explanation: ΔH > 0 and −TΔS > 0, so ΔG > 0 at all temperatures.
+  21:
+    topic: u9-3
+    question: A reaction has ΔH < 0 and ΔS < 0. When is it favored?
+    A: At high temperatures
+    B: At no temperatures
+    C: At all temperatures
+    D: At low temperatures
+    answer: D
+    hint: The −TΔS term is positive and grows with T.
+    explanation: At low T the enthalpy term dominates, so ΔG is negative.
+  22:
+    topic: u9-3
+    question: A reaction has ΔH > 0 and ΔS > 0. When is it favored?
+    A: At all temperatures
+    B: At no temperatures
+    C: At high temperatures
+    D: At low temperatures
+    answer: C
+    hint: The −TΔS term becomes negative and larger at high T.
+    explanation: At high T the entropy term outweighs the positive ΔH.
+  23:
+    topic: u9-3
+    question: ΔH° = +40.0 kJ and ΔS° = +100 J/K for a process. Above what temperature is it favored?
+    A: About 0.4 K
+    B: About 400 K
+    C: About 4000 K
+    D: At all temperatures
+    answer: B
+    hint: Set ΔG = 0 to find the crossover temperature, T = ΔH/ΔS. Keep units consistent.
+    explanation: T = 40 000 J ÷ 100 J/K = 400 K.
+  24:
+    topic: u9-3
+    question: For NH₃(g) + HCl(g) → NH₄Cl(s), ΔH° = −175.91 kJ and ΔS° = −284.59 J/K. What is ΔG° at 298 K?
+    A: About −91.1 kJ
+    B: About +91.1 kJ
+    C: About −175.9 kJ
+    D: About −260.7 kJ
+    answer: A
+    hint: ΔG = ΔH − TΔS. Convert ΔS to kJ/K.
+    explanation: ΔG = −175.91 − (298)(−0.28459) = −175.91 + 84.81 = −91.1 kJ.
+  25:
+    topic: u9-3
+    question: The burning of sugar, C₁₂H₂₂O₁₁(s) + 12O₂(g) → 12CO₂(g) + 11H₂O(g), is exothermic and increases entropy. What is the sign of ΔG?
+    A: Negative at all temperatures
+    B: Negative only at low temperatures
+    C: Positive at all temperatures
+    D: Negative only at high temperatures
+    answer: A
+    hint: ΔH < 0 and ΔS > 0.
+    explanation: Both factors favor the reaction.
+  26:
+    topic: u9-3
+    question: The freezing of water has ΔH < 0 and ΔS < 0. At what temperatures is freezing thermodynamically favored?
+    A: No temperatures
+    B: High temperatures
+    C: All temperatures
+    D: Low temperatures
+    answer: D
+    hint: Below 0 °C, water freezes.
+    explanation: The enthalpy term dominates at low T, while at high T the entropy term makes ΔG positive.
+  27:
+    topic: u9-3
+    question: Dissolving NaNO₃ in water cools the solution (ΔH > 0) while ΔS > 0. When is the dissolution favored?
+    A: At low temperatures only
+    B: At sufficiently high temperatures
+    C: At all temperatures
+    D: Never
+    answer: B
+    hint: ΔH > 0, ΔS > 0.
+    explanation: The positive entropy change drives dissolution when T is large enough that TΔS > ΔH.
+  28:
+    topic: u9-3
+    question: 'When ΔG° = 0 for a reaction at a given temperature, the system is:'
+    A: Favored only in reverse
+    B: Fast
+    C: At equilibrium (standard-state Q = K)
+    D: Unfavorable only
+    answer: C
+    hint: Neither direction is favored.
+    explanation: ΔG = 0 means the forward and reverse reactions are balanced.
+  29:
+    topic: u9-3
+    question: How is ΔG°_rxn calculated from standard free energies of formation?
+    A: ΔG°_rxn = ΣΔG°_f(products) − ΣΔG°_f(reactants)
+    B: ΔG°_rxn = 0
+    C: ΔG°_rxn = ΣΔG°_f(reactants) − ΣΔG°_f(products)
+    D: ΔG°_rxn = ΣΔH°_f − TΣS°
+    answer: A
+    hint: Same pattern as ΔH°_rxn.
+    explanation: Use coefficients times the ΔG°_f values.
+  30:
+    topic: u9-3
+    question: For N₂(g) + 3H₂(g) → 2NH₃(g), ΔH° = −92 kJ and ΔS° = −199 J/K. At what temperature does the reaction stop being favored?
+    A: About 4600 K
+    B: It is always favored
+    C: About 460 K
+    D: About 0.46 K
+    answer: C
+    hint: T = ΔH/ΔS with consistent units.
+    explanation: T = (−92 000 J) ÷ (−199 J/K) ≈ 462 K; above that temperature ΔG > 0.
+  31:
+    topic: u9-4
+    question: 'A reaction has ΔG° < 0 but occurs at an unmeasurably slow rate. This reaction is:'
+    A: Under thermodynamic control
+    B: Under kinetic control
+    C: Nonspontaneous
+    D: At equilibrium
+    answer: B
+    hint: The barrier is high.
+    explanation: A high activation energy can prevent a favored reaction from proceeding at a measurable rate.
+  32:
+    topic: u9-4
+    question: Sugar and oxygen at room temperature do not visibly react even though ΔG is very negative. What is the best explanation?
+    A: The reaction is at equilibrium
+    B: Sugar is a catalyst
+    C: ΔG is wrong
+    D: The activation energy is high, so the rate is extremely slow
+    answer: D
+    hint: Thermodynamics tells whether, not how fast.
+    explanation: ΔG gives favorability, not rate.
+  33:
+    topic: u9-4
+    question: Does the sign or magnitude of ΔG tell you anything about the rate of reaction?
+    A: 'No'
+    B: Yes, only at high temperature
+    C: Yes, the more negative, the faster
+    D: Yes, the more positive, the faster
+    answer: A
+    hint: Think of diamond turning into graphite.
+    explanation: Rate depends on the activation energy and not on ΔG.
+  34:
+    topic: u9-4
+    question: If two products can form from the same reactants, which forms predominantly under kinetic control?
+    A: The one with the larger ΔG
+    B: The one with the larger molar mass
+    C: The one with the lower activation energy
+    D: The one with the lower energy
+    answer: C
+    hint: Kinetic = speed.
+    explanation: The faster-forming product, with the lower E_a, dominates.
+  35:
+    topic: u9-4
+    question: Which product predominates under thermodynamic control?
+    A: The product with the lowest activation energy
+    B: The most stable product
+    C: The heaviest product
+    D: The first formed product
+    answer: B
+    hint: Given enough energy and time, equilibrium favors stability.
+    explanation: At higher temperatures, the reactions are reversible and the most stable (lowest-energy) product predominates.
+  36:
+    topic: u9-4
+    question: Kinetic control is more likely at which temperature?
+    A: Higher temperatures
+    B: No temperature
+    C: Any temperature
+    D: Lower temperatures
+    answer: D
+    hint: Less energy means the activation barrier matters more.
+    explanation: At lower temperatures, only the lowest barrier is overcome and reactions are not reversible.
+  37:
+    topic: u9-4
+    question: If a process is thermodynamically favored but does not occur at a measurable rate, is the system at equilibrium?
+    A: 'Yes'
+    B: Only if K = 1
+    C: 'No'
+    D: Only in the gas phase
+    answer: C
+    hint: Equilibrium means rates are equal and nonzero.
+    explanation: The mixture is simply not reacting; it is not at equilibrium.
+  38:
+    topic: u9-5
+    question: What is the relationship between ΔG° and K?
+    A: ΔG° = −RT ln K
+    B: ΔG° = −K
+    C: ΔG° = K/RT
+    D: ΔG° = RT ln K
+    answer: A
+    hint: Large positive ΔG° gives a small K.
+    explanation: ΔG° = −RT ln K and K = e^(−ΔG°/RT).
+  39:
+    topic: u9-5
+    question: If ΔG° < 0, what is true about K?
+    A: K < 1
+    B: K = 1
+    C: K = 0
+    D: K > 1
+    answer: D
+    hint: Products are favored.
+    explanation: ln K is positive when ΔG° is negative.
+  40:
+    topic: u9-5
+    question: If ΔG° > 0, what is true about K?
+    A: K = 1
+    B: K < 1
+    C: K > 1
+    D: K is negative
+    answer: B
+    hint: Reactants are favored.
+    explanation: ln K is negative when ΔG° is positive.
+  41:
+    topic: u9-5
+    question: If ΔG° = 0, what is K?
+    A: Infinity
+    B: '10'
+    C: '1'
+    D: '0'
+    answer: C
+    hint: ln(1) = 0.
+    explanation: K = e⁰ = 1.
+  42:
+    topic: u9-5
+    question: Which ΔG° value corresponds to the largest K at 298 K?
+    A: −5 kJ/mol
+    B: −50 kJ/mol
+    C: +50 kJ/mol
+    D: +5 kJ/mol
+    answer: B
+    hint: The more negative, the larger the K.
+    explanation: K = e^(−ΔG°/RT); −50 kJ/mol gives a very large K.
+  43:
+    topic: u9-5
+    question: ΔG° is much larger than RT (positive). What does this indicate about K and equilibrium?
+    A: K = 1
+    B: K ≫ 1 and products are favored
+    C: The reaction is at equilibrium
+    D: K ≪ 1 and reactants are favored
+    answer: D
+    hint: Large positive ΔG°.
+    explanation: ΔG° ≫ RT gives a very small K.
+  44:
+    topic: u9-5
+    question: What does the equation ΔG = ΔG° + RT ln Q tell you?
+    A: ΔG at any composition depends on how far Q is from K
+    B: ΔG = K
+    C: ΔG is constant
+    D: ΔG is always positive
+    answer: A
+    hint: At equilibrium Q = K.
+    explanation: When Q = K, ΔG = 0, which is consistent with ΔG° = −RT ln K.
+  45:
+    topic: u9-5
+    question: When Q < K, what is the sign of ΔG for the forward reaction?
+    A: Zero
+    B: Undefined
+    C: Negative
+    D: Positive
+    answer: C
+    hint: The reaction proceeds forward.
+    explanation: ΔG = RT ln(Q/K), which is negative when Q < K.
+  46:
+    topic: u9-5
+    question: When Q > K, what is the sign of ΔG for the forward reaction?
+    A: Zero
+    B: Negative
+    C: Undefined
+    D: Positive
+    answer: D
+    hint: The reaction proceeds in reverse.
+    explanation: ΔG = RT ln(Q/K) is positive when Q > K.
+  47:
+    topic: u9-6
+    question: Which factors contribute to the free energy of dissolution of a salt?
+    A: Only the lattice energy
+    B: Breaking the lattice, reorganizing the solvent, and ion-solvent interactions
+    C: Only the solvent
+    D: Only the mass of the salt
+    answer: B
+    hint: The result involves several enthalpic and entropic terms.
+    explanation: These contributions often cancel, making total ΔG hard to predict.
+  48:
+    topic: u9-6
+    question: Why does the dissolution of many ionic salts show an increase in entropy?
+    A: The ions become dispersed in the solution
+    B: The mass decreases
+    C: The ions become more ordered
+    D: The water becomes ice
+    answer: A
+    hint: Particles are more spread out.
+    explanation: Dispersal of ions increases the entropy of the system.
+  49:
+    topic: u9-6
+    question: A salt dissolves with ΔH > 0 but the solution forms spontaneously. What must be true?
+    A: ΔS < 0
+    B: The entropy increase is large enough that TΔS > ΔH
+    C: ΔG > 0
+    D: The temperature is 0 K
+    answer: B
+    hint: ΔG = ΔH − TΔS.
+    explanation: A favorable ΔG with a positive ΔH requires a sufficiently large positive ΔS.
+  50:
+    topic: u9-6
+    question: 'For a system not at equilibrium, in the direction of net change toward equilibrium, ΔG is:'
+    A: Positive
+    B: Zero
+    C: Negative
+    D: Infinite
+    answer: C
+    hint: The system moves in a favorable direction.
+    explanation: The direction of the net reaction has ΔG < 0, while the reverse direction has ΔG > 0.
+  51:
+    topic: u9-6
+    question: At equilibrium, what is the value of ΔG?
+    A: Zero
+    B: Equal to ΔG°
+    C: Positive
+    D: Negative
+    answer: A
+    hint: Neither direction is favored.
+    explanation: At equilibrium, ΔG = 0 (and Q = K).
+  52:
+    topic: u9-6
+    question: Which of the following has the greatest entropy change when it dissolves in water (per mole of formula units)?
+    A: NaCl (2 ions)
+    B: MgCl₂ (3 ions)
+    C: C₆H₁₂O₆ (1 particle)
+    D: Al₂(SO₄)₃ (5 ions per formula unit)
+    answer: D
+    hint: More particles formed means more entropy gain.
+    explanation: One formula unit of Al₂(SO₄)₃ forms 5 ions, creating the greatest increase in the number of dispersed particles.
+  53:
+    topic: u9-7
+    question: What does it mean to couple two reactions?
+    A: To mix two unfavorable reactions
+    B: To increase the temperature
+    C: To use a favorable reaction to drive an unfavorable reaction that share a common intermediate
+    D: To change the pH
+    answer: C
+    hint: The overall ΔG° is what matters.
+    explanation: The sum of the two reactions has an overall ΔG° < 0.
+  54:
+    topic: u9-7
+    question: ATP → ADP + P_i has ΔG° = −57 kJ/mol and glucose + fructose → sucrose has ΔG° = +15 kJ/mol. What is ΔG° for the coupled reaction?
+    A: +42 kJ/mol
+    B: −42 kJ/mol
+    C: +72 kJ/mol
+    D: −72 kJ/mol
+    answer: B
+    hint: Add the two values.
+    explanation: −57 + 15 = −42 kJ/mol, so the coupled process is favored.
+  55:
+    topic: u9-7
+    question: Which can drive a thermodynamically unfavorable reaction?
+    A: A catalyst
+    B: Lower temperature only
+    C: Higher activation energy
+    D: Electrical energy, light, or coupling to a favorable reaction
+    answer: D
+    hint: Catalysts do not change ΔG.
+    explanation: Electrolysis, photosynthesis and ATP hydrolysis are examples.
+  56:
+    topic: u9-7
+    question: The decomposition of water, 2H₂O(l) → 2H₂(g) + O₂(g), has ΔG° = +474 kJ. How can this reaction be made to occur?
+    A: By supplying electrical energy (electrolysis)
+    B: By adding a catalyst only
+    C: By cooling
+    D: By removing nothing
+    answer: A
+    hint: A positive ΔG requires energy input.
+    explanation: A catalyst cannot change thermodynamic favorability, but an external energy source can drive the reaction.
+  57:
+    topic: u9-7
+    question: Photosynthesis converts CO₂ and H₂O into glucose and O₂ (ΔG° > 0). What drives it?
+    A: Light energy
+    B: Entropy of the products
+    C: A catalyst alone
+    D: The release of heat
+    answer: A
+    hint: An external energy source.
+    explanation: Light provides the energy needed to drive an unfavorable reaction.
+  58:
+    topic: u9-7
+    question: Two coupled reactions must share what?
+    A: The same temperature only
+    B: The same catalyst
+    C: A common intermediate
+    D: The same activation energy
+    answer: C
+    hint: One reaction's product is the other's reactant.
+    explanation: A shared species lets the energy transfer from one reaction to the other.
+  59:
+    topic: u9-8
+    question: At which electrode does oxidation occur in any electrochemical cell?
+    A: The cathode
+    B: The salt bridge
+    C: The wire
+    D: The anode
+    answer: D
+    hint: '"An ox" and "red cat".'
+    explanation: Oxidation occurs at the anode; reduction occurs at the cathode.
+  60:
+    topic: u9-8
+    question: At which electrode does reduction occur?
+    A: The salt bridge
+    B: The cathode
+    C: The electrolyte
+    D: The anode
+    answer: B
+    hint: Reduction at the cathode.
+    explanation: Cations are reduced at the cathode.
+  61:
+    topic: u9-8
+    question: What is a galvanic (voltaic) cell?
+    A: A cell that uses electricity to drive an unfavored reaction
+    B: A cell with a nonspontaneous reaction
+    C: A cell with no electrodes
+    D: A cell that uses a thermodynamically favored redox reaction to generate electrical energy
+    answer: D
+    hint: Think of a battery.
+    explanation: A galvanic cell converts chemical energy into electrical energy.
+  62:
+    topic: u9-8
+    question: What is an electrolytic cell?
+    A: A cell where no redox occurs
+    B: A cell without electrodes
+    C: A cell that uses an external power source to drive a thermodynamically unfavored reaction
+    D: A cell that generates electricity spontaneously
+    answer: C
+    hint: Think of charging or electroplating.
+    explanation: An external voltage forces a nonspontaneous redox reaction.
+  63:
+    topic: u9-8
+    question: In a galvanic cell, in which direction do electrons flow in the external wire?
+    A: Through the salt bridge
+    B: From the anode to the cathode
+    C: They do not flow
+    D: From the cathode to the anode
+    answer: B
+    hint: They come from oxidation.
+    explanation: Electrons released at the anode travel through the wire to the cathode.
+  64:
+    topic: u9-8
+    question: What is the function of a salt bridge?
+    A: It completes the circuit and keeps the solutions electrically neutral by allowing ion flow
+    B: It transfers electrons
+    C: It stores energy
+    D: It increases the voltage only
+    answer: A
+    hint: Ions move, electrons don't, through the bridge.
+    explanation: Anions migrate toward the anode and cations toward the cathode, balancing charge buildup.
+  65:
+    topic: u9-8
+    question: In a Zn–Cu galvanic cell (Zn²⁺/Zn and Cu²⁺/Cu), which statement is true?
+    A: Zn is oxidized at the anode and the Zn electrode loses mass
+    B: Both electrodes gain mass
+    C: Cu is oxidized at the anode
+    D: Zn is reduced at the cathode
+    answer: A
+    hint: Zn is the more active metal.
+    explanation: Zn → Zn²⁺ + 2e⁻ at the anode, and Cu²⁺ + 2e⁻ → Cu at the cathode, which gains mass.
+  66:
+    topic: u9-8
+    question: In the Zn–Cu galvanic cell, what happens to the Cu electrode?
+    A: Its mass decreases
+    B: It dissolves
+    C: Its mass increases as Cu²⁺ is reduced to Cu
+    D: It stays the same
+    answer: C
+    hint: Copper ions in solution deposit.
+    explanation: The cathode gains mass from the deposited metal.
+  67:
+    topic: u9-8
+    question: In which direction do anions flow through the salt bridge in a galvanic cell?
+    A: Toward the cathode
+    B: They don't flow
+    C: Out of the cell
+    D: Toward the anode
+    answer: D
+    hint: The anode region builds up positive charge.
+    explanation: Anions flow toward the anode (and cations toward the cathode) to maintain neutrality.
+  68:
+    topic: u9-8
+    question: Which cell requires an external power supply?
+    A: A concentration cell
+    B: An electrolytic cell
+    C: A galvanic cell
+    D: A battery in use
+    answer: B
+    hint: The reaction is not spontaneous.
+    explanation: Electrolytic cells use electricity to drive nonspontaneous reactions.
+  69:
+    topic: u9-8
+    question: What is the sign of E°_cell for an electrolytic reaction (before applying external voltage)?
+    A: Positive
+    B: Infinite
+    C: Zero
+    D: Negative
+    answer: D
+    hint: ΔG° > 0.
+    explanation: A negative E°_cell corresponds to a thermodynamically unfavored reaction.
+  70:
+    topic: u9-9
+    question: How do you calculate E°_cell from standard reduction potentials?
+    A: E°_cell = E°_red(cathode) + E°_red(anode)
+    B: E°_cell = E°_red(anode) − E°_red(cathode)
+    C: E°_cell = E°_red(cathode) − E°_red(anode)
+    D: E°_cell = E°_red(cathode) × E°_red(anode)
+    answer: C
+    hint: Equivalent to adding E°_red and E°_ox.
+    explanation: E°_ox = −E°_red, so the cell potential is the cathode value minus the anode value.
+  71:
+    topic: u9-9
+    question: 'Using E°_red: Zn²⁺/Zn = −0.76 V and Cu²⁺/Cu = +0.34 V, what is E°_cell for the Zn–Cu galvanic cell?'
+    A: −1.10 V
+    B: +1.10 V
+    C: −0.42 V
+    D: +0.42 V
+    answer: B
+    hint: Cu is the cathode and Zn is the anode.
+    explanation: 0.34 − (−0.76) = +1.10 V.
+  72:
+    topic: u9-9
+    question: 'Using E°_red: Ag⁺/Ag = +0.80 V and Cu²⁺/Cu = +0.34 V, what is E°_cell for the cell 2Ag⁺ + Cu → 2Ag + Cu²⁺?'
+    A: +0.46 V
+    B: +1.14 V
+    C: +0.92 V
+    D: −0.46 V
+    answer: A
+    hint: Ag⁺ is reduced (cathode) and Cu is oxidized (anode). Do not double the potential.
+    explanation: 0.80 − 0.34 = +0.46 V; potentials are not multiplied by coefficients.
+  73:
+    topic: u9-9
+    question: 'Using E°_red: Mg²⁺/Mg = −2.37 V and Cu²⁺/Cu = +0.34 V, what is E°_cell for the Mg–Cu cell?'
+    A: +2.71 V
+    B: +2.03 V
+    C: −2.03 V
+    D: −2.71 V
+    answer: A
+    hint: Cu cathode, Mg anode.
+    explanation: 0.34 − (−2.37) = +2.71 V.
+  74:
+    topic: u9-9
+    question: 'Using E°_red: Zn²⁺/Zn = −0.76 V and Fe²⁺/Fe = −0.44 V, which metal is the anode in a galvanic cell?'
+    A: Both
+    B: Neither
+    C: Fe
+    D: Zn
+    answer: D
+    hint: The anode is the half-reaction with the more negative reduction potential.
+    explanation: Zn is more easily oxidized, so it is the anode; E°_cell = −0.44 − (−0.76) = +0.32 V.
+  75:
+    topic: u9-9
+    question: What is the relationship between ΔG° and E°_cell?
+    A: ΔG° = −E°/nF
+    B: ΔG° = −nFE°
+    C: ΔG° = nFE°
+    D: ΔG° = −nE°/F
+    answer: B
+    hint: Positive E° means favorable.
+    explanation: ΔG° = −nFE° with F = 96 485 C/mol e⁻.
+  76:
+    topic: u9-9
+    question: What is ΔG° for the Zn–Cu cell (E° = +1.10 V, n = 2)?
+    A: About +212 kJ
+    B: About −106 kJ
+    C: About −212 kJ per mole of reaction
+    D: About −2.2 kJ
+    answer: C
+    hint: ΔG = −(2)(96 485)(1.10) in joules.
+    explanation: ΔG° = −2 × 96 485 × 1.10 = −2.12 × 10⁵ J = −212 kJ.
+  77:
+    topic: u9-9
+    question: What is ΔG° for 2Ag⁺ + Cu → 2Ag + Cu²⁺ with E° = +0.46 V?
+    A: About −88.8 kJ
+    B: About −44.4 kJ
+    C: About +88.8 kJ
+    D: About −177 kJ
+    answer: A
+    hint: n = 2 electrons are transferred.
+    explanation: ΔG° = −(2)(96 485)(0.46) = −8.9 × 10⁴ J.
+  78:
+    topic: u9-9
+    question: Does E°_cell change if the balanced half-reaction is multiplied by 2?
+    A: Yes, it halves
+    B: Yes, it doubles
+    C: No, E° does not depend on coefficients
+    D: Yes, it squares
+    answer: C
+    hint: E° is intensive.
+    explanation: Cell potential is independent of the amounts, but n (and therefore ΔG°) scales with coefficients.
+  79:
+    topic: u9-9
+    question: What is the value of n for the reaction Zn + Cu²⁺ → Zn²⁺ + Cu?
+    A: '1'
+    B: '2'
+    C: '4'
+    D: '0'
+    answer: B
+    hint: Count the electrons transferred in the balanced equation.
+    explanation: Each Zn gives up two electrons.
+  80:
+    topic: u9-9
+    question: 'Balance in acidic solution: HOCl + NO → Cl₂ + NO₃⁻. What is the balanced equation?'
+    A: 3HOCl + NO → Cl₂ + NO₃⁻ + H⁺
+    B: HOCl + NO → Cl₂ + NO₃⁻
+    C: 2HOCl + NO → Cl₂ + NO₃⁻ + H₂O
+    D: 6HOCl + 2NO → 3Cl₂ + 2NO₃⁻ + 2H₂O + 2H⁺
+    answer: D
+    hint: 'Reduction: 2HOCl + 2H⁺ + 2e⁻ → Cl₂ + 2H₂O. Oxidation: NO + 2H₂O → NO₃⁻ + 4H⁺ + 3e⁻.'
+    explanation: Multiply the reduction by 3 and the oxidation by 2 to equalize the 6 electrons, then add and cancel.
+  81:
+    topic: u9-9
+    question: In the half-reaction method for acidic solutions, what is the order of steps?
+    A: Balance charge with e⁻ first
+    B: Add OH⁻ first
+    C: Balance H first, then O
+    D: Balance atoms other than H and O; balance O with H₂O; balance H with H⁺; balance charge with e⁻
+    answer: D
+    hint: The sequence in the slide.
+    explanation: This sequence ensures all atoms and charges balance.
+  82:
+    topic: u9-9
+    question: In electrolysis of water, 2H₂O(l) + 2e⁻ → H₂(g) + 2OH⁻(aq) has E°_red = −0.83 V. At which electrode does this occur?
+    A: Neither
+    B: The salt bridge
+    C: The cathode
+    D: The anode
+    answer: C
+    hint: It is a reduction.
+    explanation: H₂ gas forms at the cathode.
+  83:
+    topic: u9-9
+    question: In the electrolysis of water, O₂ forms at which electrode?
+    A: The anode
+    B: Neither
+    C: Both
+    D: The cathode
+    answer: A
+    hint: Oxidation of water.
+    explanation: 2H₂O → O₂ + 4H⁺ + 4e⁻ happens at the anode.
+  84:
+    topic: u9-10
+    question: Which describes the cell potential under standard conditions?
+    A: Q = K and E = 0
+    B: Q = 1 (1 M solutions and 1 atm gases) and E = E°
+    C: E is always zero
+    D: Q = 0
+    answer: B
+    hint: Standard concentrations.
+    explanation: Standard conditions correspond to Q = 1 where ln Q = 0, so E = E°.
+  85:
+    topic: u9-10
+    question: What happens to E_cell as a galvanic cell runs?
+    A: It becomes negative immediately
+    B: It stays constant
+    C: It increases
+    D: It decreases toward zero
+    answer: D
+    hint: The reaction approaches equilibrium.
+    explanation: Q increases toward K, and the driving force falls.
+  86:
+    topic: u9-10
+    question: What is E_cell when a galvanic cell has reached equilibrium?
+    A: Infinity
+    B: E°
+    C: 0 V
+    D: Negative
+    answer: C
+    hint: ΔG = 0.
+    explanation: At equilibrium, ΔG = 0, so E = 0 (a "dead battery").
+  87:
+    topic: u9-10
+    question: For Zn + Cu²⁺ → Zn²⁺ + Cu, [Zn²⁺] = 1.5 M and [Cu²⁺] = 1.0 M. How does E compare with E°?
+    A: E < E°
+    B: E > E°
+    C: E = 0
+    D: E = E°
+    answer: A
+    hint: Q = [Zn²⁺]/[Cu²⁺] = 1.5.
+    explanation: Q > 1 means the cell is closer to equilibrium than at standard conditions, so E decreases.
+  88:
+    topic: u9-10
+    question: For Zn + Cu²⁺ → Zn²⁺ + Cu, [Zn²⁺] = 1.0 M and [Cu²⁺] = 1.5 M. How does E compare with E°?
+    A: E = E°
+    B: E > E°
+    C: E = 0
+    D: E < E°
+    answer: B
+    hint: Q = 1.0/1.5 < 1.
+    explanation: Q < 1 means the cell is farther from equilibrium than standard conditions, so E increases.
+  89:
+    topic: u9-10
+    question: Which form of the Nernst equation is correct?
+    A: E = E° − (RT/nF) ln Q
+    B: E = E° + (RT/nF) ln Q
+    C: E = E° × ln Q
+    D: E = E° − ln K
+    answer: A
+    hint: When Q > 1, E decreases.
+    explanation: ln Q is positive when Q > 1, which lowers E.
+  90:
+    topic: u9-10
+    question: In a concentration cell with the same metal and different ion concentrations, in which direction do electrons flow spontaneously?
+    A: From the more concentrated half-cell to the dilute one
+    B: From the more dilute half-cell toward the more concentrated half-cell
+    C: Both directions
+    D: No electrons flow
+    answer: B
+    hint: 'The cell moves toward equal concentrations: the dilute side must increase its ion concentration.'
+    explanation: Oxidation (anode) occurs in the dilute half-cell, increasing its ion concentration; reduction in the concentrated half-cell decreases its concentration.
+  91:
+    topic: u9-10
+    question: What is the value of Q for a galvanic cell at equilibrium?
+    A: Q = E°
+    B: Q = 1
+    C: Q = K
+    D: Q = 0
+    answer: C
+    hint: At equilibrium the system's composition is stable.
+    explanation: At equilibrium Q = K and E = 0.
+  92:
+    topic: u9-10
+    question: Which condition makes the magnitude of E_cell larger than E°?
+    A: Q > 1
+    B: Q = 1
+    C: Q = K
+    D: Q < 1
+    answer: D
+    hint: The cell is farther from equilibrium.
+    explanation: Q < 1 means ln Q < 0, so E = E° − (RT/nF) ln Q > E°.
+  93:
+    topic: u9-11
+    question: What does Faraday's constant represent?
+    A: The charge of one electron
+    B: 96 485 C per mole of electrons
+    C: 96 485 J per mole of electrons
+    D: 1 volt per coulomb
+    answer: B
+    hint: Charge per mole.
+    explanation: F = 96 485 C/mol e⁻.
+  94:
+    topic: u9-11
+    question: What is the relationship between current, charge and time?
+    A: I = q/t
+    B: I = qt
+    C: I = t/q
+    D: I = q/F
+    answer: A
+    hint: Amperes are coulombs per second.
+    explanation: Current (A) = charge (C) ÷ time (s).
+  95:
+    topic: u9-11
+    question: How many coulombs flow when a current of 2.00 A passes for 30.0 min?
+    A: 120 C
+    B: 60.0 C
+    C: 1.00 C
+    D: 3600 C
+    answer: D
+    hint: Convert minutes to seconds.
+    explanation: q = It = (2.00 A)(1800 s) = 3600 C.
+  96:
+    topic: u9-11
+    question: How many moles of electrons are transferred by 3600 C?
+    A: About 347 000 mol
+    B: About 0.373 mol
+    C: About 0.0373 mol
+    D: About 3.73 mol
+    answer: C
+    hint: Divide by Faraday's constant.
+    explanation: 3600 ÷ 96 485 = 0.0373 mol e⁻.
+  97:
+    topic: u9-11
+    question: What mass of silver (107.9 g/mol) is deposited by a current of 2.00 A in 30.0 min from AgNO₃ solution? (Ag⁺ + e⁻ → Ag)
+    A: About 2.01 g
+    B: About 0.0373 g
+    C: About 8.04 g
+    D: About 4.02 g
+    answer: D
+    hint: One electron per Ag⁺.
+    explanation: 0.0373 mol e⁻ = 0.0373 mol Ag × 107.9 g/mol = 4.02 g.
+  98:
+    topic: u9-11
+    question: What mass of copper (63.55 g/mol) is deposited by a current of 200. mA for 1.00 h from a Cu²⁺ solution?
+    A: About 237 g
+    B: About 0.237 g
+    C: About 0.474 g
+    D: About 0.118 g
+    answer: B
+    hint: Convert mA to A. Cu²⁺ + 2e⁻ → Cu.
+    explanation: q = (0.200 A)(3600 s) = 720 C; moles e⁻ = 7.46 × 10⁻³; moles Cu = 3.73 × 10⁻³; mass = 0.237 g.
+  99:
+    topic: u9-11
+    question: In the electroplating of copper, which half-reaction occurs at the cathode (the object being plated)?
+    A: Cu²⁺ + 2e⁻ → Cu
+    B: Cu⁺ → Cu²⁺ + e⁻
+    C: Cu → Cu²⁺ + 2e⁻
+    D: 2H⁺ + 2e⁻ → H₂ only
+    answer: A
+    hint: The metal ions are reduced and deposited.
+    explanation: Reduction occurs at the cathode, where copper metal deposits.
+  100:
+    topic: u9-11
+    question: If the current is doubled while the time is kept constant, how does the mass of metal deposited change?
+    A: It quadruples
+    B: It halves
+    C: It doubles
+    D: It is unchanged
+    answer: C
+    hint: q = It.
+    explanation: Mass is proportional to charge, which is proportional to current.
+  101:
+    topic: u9-11
+    question: To deposit twice as much metal at the same current, what must be done?
+    A: Use a lower voltage only
+    B: Use half the current
+    C: Run for half as long
+    D: Run for twice as long
+    answer: D
+    hint: q = It.
+    explanation: Doubling time doubles the charge, and therefore the mass.
+  102:
+    topic: u9-11
+    question: 'Which metal requires more charge to deposit 1 mole: Ag⁺ → Ag or Al³⁺ → Al?'
+    A: Al, because 3 moles of electrons are needed
+    B: Ag, because it is heavier
+    C: Ag, because it is a monatomic ion
+    D: They require the same
+    answer: A
+    hint: Count the electrons per ion.
+    explanation: Al³⁺ needs 3 mol e⁻ per mole of Al, compared with 1 mol e⁻ for Ag.

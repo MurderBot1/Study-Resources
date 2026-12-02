@@ -201,6 +201,12 @@ window.CATALOG = {
           description: "pH and pOH, strong and weak acid and base equilibria, acid-base reactions and buffers, titration curves, molecular structure and acid strength, pH and pKa, buffers, and pH and solubility.",
           meta: "99 questions · hints",
           quiz: "unit-8"
+        },
+        {
+          title: "Unit 9: Applications of Thermodynamics",
+          description: "Entropy, Gibbs free energy and thermodynamic favorability, kinetic control, free energy and equilibrium, dissolution, coupled reactions, galvanic and electrolytic cells, cell potential, and Faraday's law.",
+          meta: "102 questions · hints",
+          quiz: "unit-9"
         }
       ],
       flashcards: [
@@ -251,6 +257,12 @@ window.CATALOG = {
           description: "Key terms, equations and rules from Unit 8 (Topics 8.1–8.11)",
           meta: "56 cards",
           href: "flashcards/unit-8/"
+        },
+        {
+          title: "Unit 9 flashcards: Applications of Thermodynamics",
+          description: "Key terms, equations and rules from Unit 9 (Topics 9.1–9.11)",
+          meta: "60 cards",
+          href: "flashcards/unit-9/"
         }
       ]
     }
