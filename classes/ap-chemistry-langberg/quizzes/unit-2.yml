@@ -1,0 +1,963 @@
+# Unit 2: Molecular and Ionic Compound Structure and Properties
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 2: Molecular and Ionic Compound Structure and Properties'
+description: Types of bonds, potential energy and bond length, ionic solids, metals and alloys, Lewis diagrams, resonance and formal charge, VSEPR and hybridization.
+topics:
+  u2-1:
+    title: 2.1 Types of Chemical Bonds
+  u2-2:
+    title: 2.2 Intramolecular Force and Potential Energy
+  u2-3:
+    title: 2.3 Structure of Ionic Solids
+  u2-4:
+    title: 2.4 Structure of Metals and Alloys
+  u2-5:
+    title: 2.5 Lewis Diagrams
+  u2-6:
+    title: 2.6 Resonance and Formal Charge
+  u2-7:
+    title: 2.7 VSEPR and Bond Hybridization
+questions:
+  1:
+    topic: u2-1
+    question: In the molecule HF, which statement is correct?
+    A: H carries a partial negative charge and F carries a partial positive charge
+    B: F carries a partial negative charge and H carries a partial positive charge
+    C: Neither atom has a partial charge because the bond is covalent
+    D: Neither atom has a partial charge because the bond is ionic
+    answer: B
+    hint: Compare the electronegativities of H and F.
+    explanation: F is far more electronegative than H, so shared electrons are pulled toward F (δ⁻) and away from H (δ⁺).
+  2:
+    topic: u2-1
+    question: Which element is most likely to form an ionic compound with a halogen?
+    A: O
+    B: Br
+    C: Ca
+    D: H
+    answer: C
+    hint: Ionic bonds usually form between a metal and a nonmetal.
+    explanation: Ca is a metal that readily loses two electrons. Br, H and O are nonmetals and would bond covalently with a halogen.
+  3:
+    topic: u2-1
+    question: Which is true of all homonuclear diatomic molecules (such as H₂, N₂ and Cl₂)?
+    A: The molecule has a slightly positive end and a slightly negative end
+    B: The molecule is a solid at room temperature
+    C: The bond is a double bond
+    D: The bond is nonpolar covalent
+    answer: D
+    hint: Both atoms in the bond are identical.
+    explanation: Identical atoms have equal electronegativity (ΔEN = 0), so the electrons are shared equally and the bond is nonpolar covalent.
+  4:
+    topic: u2-1
+    question: Using electronegativities H = 2.20, C = 2.55, O = 3.44, Cl = 3.16, which bond is the most polar?
+    A: O–H
+    B: C–Cl
+    C: C–O
+    D: C–H
+    answer: A
+    hint: Calculate the difference in electronegativity (ΔEN) for each pair.
+    explanation: 'O–H: 1.24; C–O: 0.89; C–Cl: 0.61; C–H: 0.35. The largest ΔEN gives the most polar bond.'
+  5:
+    topic: u2-1
+    question: 'A bond with a ΔEN of 0.35, such as C–H, is best described as:'
+    A: Polar covalent
+    B: Ionic
+    C: Nonpolar covalent
+    D: Metallic
+    answer: C
+    hint: Nonpolar covalent bonds typically have ΔEN below about 0.4.
+    explanation: ΔEN < 0.4 means electrons are shared nearly equally. Polar covalent is about 0.4–1.7; larger differences are ionic.
+  6:
+    topic: u2-1
+    question: Which pair of atoms would most likely form a polar covalent bond?
+    A: Cl and Cl
+    B: H and Cl
+    C: Na and Cl
+    D: Cu and Zn
+    answer: B
+    hint: Look for two nonmetals with different electronegativities.
+    explanation: H–Cl is between two nonmetals with a ΔEN of about 0.96. Na–Cl is ionic, Cl–Cl is nonpolar covalent, and Cu–Zn is metallic.
+  7:
+    topic: u2-1
+    question: Which of the following is characteristic of ionic compounds?
+    A: They have low melting points
+    B: They are made of discrete molecules
+    C: They conduct electricity as solids
+    D: They conduct electricity when molten or dissolved but not as solids
+    answer: D
+    hint: Conduction requires charged particles that can move.
+    explanation: In solid ionic compounds the ions are locked in a lattice. When molten or dissolved, the ions are free to move and carry current.
+  8:
+    topic: u2-1
+    question: How many electrons are shared in a double bond?
+    A: '4'
+    B: '3'
+    C: '6'
+    D: '2'
+    answer: A
+    hint: Each shared pair is 2 electrons.
+    explanation: One line in a Lewis diagram = 2 shared electrons, so a double bond is 4 shared electrons and a triple bond is 6.
+  9:
+    topic: u2-1
+    question: What is a "complete octet" in terms of the valence subshells?
+    A: s² d¹⁰ in the valence shell
+    B: s² p⁶ in the valence shell
+    C: p⁶ d¹⁰ in the valence shell
+    D: s² p² in the valence shell
+    answer: B
+    hint: The valence shell consists of s and p subshells only.
+    explanation: Eight valence electrons (ns² np⁶) fill the valence shell. Hydrogen needs only two (a duet).
+  10:
+    topic: u2-1
+    question: Which statement best describes bonding in a metal?
+    A: Metal atoms transfer electrons to each other
+    B: Metals share electrons in fixed pairs between atoms
+    C: Metal atoms are held together by hydrogen bonds
+    D: Valence electrons are delocalized and not associated with any one atom
+    answer: D
+    hint: Think "sea of electrons".
+    explanation: Metallic bonding involves positive metal cores surrounded by mobile, delocalized valence electrons.
+  11:
+    topic: u2-1
+    question: Which statement about bond types is most accurate?
+    A: All polar bonds have some ionic character; ionic and covalent bonding form a continuum
+    B: Bonds are either 100% ionic or 100% covalent
+    C: Electronegativity difference has no relationship to bond type
+    D: Ionic bonds only occur between two nonmetals
+    answer: A
+    hint: The classification is a model, not a strict division.
+    explanation: As ΔEN increases, the bond has more ionic character; the difference between ionic and covalent is a continuum.
+  12:
+    topic: u2-1
+    question: 'Atoms in an ionic bond form from the interaction between:'
+    A: Two nonmetals that share a pair of electrons
+    B: Two neutral atoms with equal electronegativity
+    C: Oppositely charged ions
+    D: A shared sea of electrons
+    answer: C
+    hint: Ionic bonding is electrostatic.
+    explanation: Ionic bonds result from the electrostatic attraction between cations and anions.
+  13:
+    topic: u2-1
+    question: In a polar covalent bond between H and Cl, where do the shared electrons spend more time?
+    A: Closer to Cl
+    B: Equally between the two atoms
+    C: Closer to H
+    D: Only on H
+    answer: A
+    hint: Which atom has the higher electronegativity?
+    explanation: Cl (3.16) attracts the shared pair more strongly than H (2.20), so the electrons are physically closer to Cl, which gets δ⁻.
+  14:
+    topic: u2-2
+    question: On a graph of potential energy versus distance between two bonded atoms, what does the minimum of the curve represent?
+    A: The distance at which the atoms repel most strongly
+    B: The equilibrium bond length
+    C: The bond energy
+    D: The distance at which the atoms are completely separated
+    answer: B
+    hint: The most stable arrangement has the lowest energy.
+    explanation: 'The lowest point of the curve is the distance at which the bonded atoms are most stable: the equilibrium bond length.'
+  15:
+    topic: u2-2
+    question: What does the depth of the well on a potential energy curve correspond to?
+    A: The electronegativity difference
+    B: The ionization energy of each atom
+    C: The bond energy (energy required to separate the atoms)
+    D: The bond length
+    answer: C
+    hint: How much energy would you add to climb from the bottom of the well to zero?
+    explanation: The energy difference between the minimum and the separated-atoms level (E = 0) is the bond energy.
+  16:
+    topic: u2-2
+    question: Why does the potential energy rise sharply at very short distances between two atoms?
+    A: The atoms become ions
+    B: Electrons are lost from the atoms
+    C: Attraction between the nuclei increases without limit
+    D: Repulsion between the two nuclei and between electron clouds
+    answer: D
+    hint: Think about Coulomb's law for like charges.
+    explanation: At very small separations, nucleus–nucleus and electron–electron repulsions dominate and potential energy increases steeply.
+  17:
+    topic: u2-2
+    question: How would the potential energy curve of P₂ (P≡P) compare to that of S₂ (S=S)?
+    A: P≡P has a shorter bond length and a shallower well
+    B: P≡P has a longer bond length and a deeper well
+    C: P≡P has a shorter bond length and a deeper well (greater bond energy)
+    D: P≡P has a longer bond length and a shallower well
+    answer: C
+    hint: Higher bond order means a stronger and shorter bond.
+    explanation: A triple bond has a higher bond order than a double bond, so the bond is shorter and its bond energy is greater.
+  18:
+    topic: u2-2
+    question: How would the potential energy curve of Cl₂ (Cl–Cl) compare to that of S₂ (S=S)?
+    A: Cl–Cl has a shorter bond length and a deeper well
+    B: Cl–Cl has a longer bond length and a deeper well
+    C: Cl–Cl has the same bond length and a deeper well
+    D: Cl–Cl has a longer bond length and a shallower well
+    answer: D
+    hint: Compare the bond orders. The atoms are similar in size.
+    explanation: Cl–Cl is a single bond (bond order 1) versus S=S (bond order 2), so it is longer and weaker.
+  19:
+    topic: u2-2
+    question: Which factors determine bond length in a covalent bond?
+    A: The color of the compounds
+    B: The sizes of the atoms and the bond order
+    C: Only the electronegativity of the atoms
+    D: Only the number of lone pairs
+    answer: B
+    hint: Think about core size and the number of shared pairs.
+    explanation: Larger atoms and lower bond order give longer bonds. Smaller atoms and higher bond order give shorter bonds.
+  20:
+    topic: u2-2
+    question: Which bond is the longest?
+    A: H–I
+    B: H–Br
+    C: H–F
+    D: H–Cl
+    answer: A
+    hint: Compare the sizes of the halogen atoms.
+    explanation: Iodine has the largest core, so H–I has the longest bond length (and the lowest bond energy of these).
+  21:
+    topic: u2-2
+    question: Which ionic compound would be expected to have the strongest ionic bonding?
+    A: KCl
+    B: NaF
+    C: NaCl
+    D: MgO
+    answer: D
+    hint: 'Use Coulomb''s law: charge matters more than a modest change in size.'
+    explanation: Mg²⁺ and O²⁻ have larger charges and are small, so the force of attraction is much greater than for ions with ±1 charge.
+  22:
+    topic: u2-2
+    question: What happens to the strength of attraction between two oppositely charged ions when the distance between their centers decreases?
+    A: It becomes repulsive
+    B: It decreases
+    C: It increases
+    D: It stays the same
+    answer: C
+    hint: 'Coulomb''s law: F ∝ q₁q₂ / r².'
+    explanation: Smaller r gives a larger force, so smaller ions can pack closer and attract more strongly.
+  23:
+    topic: u2-3
+    question: Why does solid KCl not conduct electricity while molten KCl does?
+    A: In the liquid the electrons are delocalized
+    B: In the liquid the ions are free to move
+    C: Liquids have more kinetic energy than solids
+    D: The ions only form in the liquid
+    answer: B
+    hint: What carries charge in an ionic substance?
+    explanation: Ions in the solid lattice are fixed in place. When melted, they can flow through the liquid and carry current.
+  24:
+    topic: u2-3
+    question: NaCl (2.16 g/mL) is denser than KCl (1.98 g/mL). What is the best explanation?
+    A: Na⁺ is smaller than K⁺, so the ions pack more closely
+    B: NaCl is molecular, while KCl is ionic
+    C: Na⁺ is larger than K⁺, so the ions pack more closely
+    D: NaCl has a higher molar mass than KCl
+    answer: A
+    hint: KCl actually has the higher molar mass. What else affects density?
+    explanation: Because Na⁺ has a smaller radius, the ion centers are closer together and the crystal is more compact, giving a higher density despite NaCl's lower molar mass.
+  25:
+    topic: u2-3
+    question: Rank NaCl, KCl, MgCl₂ and CaCl₂ in order of increasing lattice energy.
+    A: KCl < NaCl < MgCl₂ < CaCl₂
+    B: MgCl₂ < CaCl₂ < NaCl < KCl
+    C: NaCl < KCl < CaCl₂ < MgCl₂
+    D: KCl < NaCl < CaCl₂ < MgCl₂
+    answer: D
+    hint: Higher charges strengthen attraction a lot; smaller size strengthens it too.
+    explanation: Mg²⁺ and Ca²⁺ have a +2 charge so their chlorides have higher lattice energies than the +1 compounds. Within each pair, the smaller cation (Na⁺ over K⁺, Mg²⁺ over Ca²⁺) gives the larger lattice energy.
+  26:
+    topic: u2-3
+    question: Which has the greatest lattice energy?
+    A: MgO
+    B: Al₂O₃
+    C: LiF
+    D: NaCl
+    answer: B
+    hint: Check the charges on the ions.
+    explanation: Al³⁺ and O²⁻ have the highest charges here, giving the highest lattice energy (15 916 kJ/mol, versus 3795 for MgO).
+  27:
+    topic: u2-3
+    question: Rank LiF, NaF and KF from the highest to the lowest lattice energy.
+    A: All three are equal
+    B: NaF > LiF > KF
+    C: LiF > NaF > KF
+    D: KF > NaF > LiF
+    answer: C
+    hint: The anion is the same. What differs about the cations?
+    explanation: Li⁺ is the smallest cation, so the ions in LiF are closest, giving the strongest attraction and the greatest lattice energy.
+  28:
+    topic: u2-3
+    question: Which best describes the arrangement of ions in an ionic crystal?
+    A: A symmetric, three-dimensional array that maximizes attractions and minimizes repulsions
+    B: Alternating layers of cations only and anions only
+    C: Isolated pairs of cations and anions
+    D: Randomly arranged ions with no pattern
+    answer: A
+    hint: Think "lattice".
+    explanation: Each ion is surrounded by ions of opposite charge in a repeating, ordered 3D structure.
+  29:
+    topic: u2-3
+    question: Why are ionic solids brittle?
+    A: The ions are molecules held by weak forces
+    B: The electrons are delocalized
+    C: A shift in the lattice lines up like charges, causing repulsion that breaks the crystal
+    D: The ions are not held together by strong forces
+    answer: C
+    hint: What happens if one layer slides by one ion position?
+    explanation: Shifting a layer places cations next to cations and anions next to anions; the repulsion splits the crystal.
+  30:
+    topic: u2-3
+    question: Why do ionic compounds generally have high melting points?
+    A: They have strong hydrogen bonds
+    B: Strong electrostatic attractions between ions must be overcome
+    C: The molecules are large
+    D: The atoms are nonmetals
+    answer: B
+    hint: Think about the strength of Coulombic attractions.
+    explanation: Melting requires enough energy to loosen the ions from the lattice, which requires overcoming strong forces between oppositely charged ions.
+  31:
+    topic: u2-3
+    question: 'Which would be expected to have the higher melting point: CaO or KCl?'
+    A: They are the same
+    B: KCl, because its ions are bigger
+    C: KCl, because it is lighter
+    D: CaO, because its ions have larger charges
+    answer: D
+    hint: Compare charges and sizes of the ions.
+    explanation: Ca²⁺ and O²⁻ have higher charges, giving greater lattice energy and a much higher melting point than K⁺ and Cl⁻.
+  32:
+    topic: u2-4
+    question: Which model best describes metallic bonding?
+    A: Positive metal ions surrounded by a sea of delocalized valence electrons
+    B: Pairs of electrons shared between two atoms
+    C: Molecules held together by intermolecular forces
+    D: Cations and anions in a repeating lattice
+    answer: A
+    hint: Valence electrons in metals are mobile.
+    explanation: Metals form a lattice of positive cores in a sea of delocalized valence electrons.
+  33:
+    topic: u2-4
+    question: Why are metals good conductors of electricity?
+    A: They contain mobile ions in the solid state
+    B: They have strong covalent bonds
+    C: They have high ionization energies
+    D: They contain delocalized, mobile electrons
+    answer: D
+    hint: What charged particles can move through a solid metal?
+    explanation: The delocalized electrons can flow through the metal when voltage is applied.
+  34:
+    topic: u2-4
+    question: Why are metals malleable and ductile?
+    A: The bonds are rigid and directional
+    B: The cations repel each other
+    C: Metallic bonds are nondirectional, so layers can slide without breaking the bonding
+    D: They contain weak intermolecular forces
+    answer: C
+    hint: Compare with brittle ionic solids.
+    explanation: The sea of electrons holds the cations together in all directions, so the atoms can slide past each other and the metal bends instead of fracturing.
+  35:
+    topic: u2-4
+    question: In steel, small carbon atoms occupy spaces between larger iron atoms. What type of alloy is this?
+    A: Ionic alloy
+    B: Interstitial alloy
+    C: Molecular alloy
+    D: Substitutional alloy
+    answer: B
+    hint: The added atoms fit in the gaps between the host atoms.
+    explanation: 'Interstitial alloys form when atoms of very different sizes combine: the small atoms fill the interstices between the larger ones.'
+  36:
+    topic: u2-4
+    question: In brass, some copper atoms are replaced by zinc atoms. What type of alloy is this?
+    A: Substitutional alloy
+    B: Network alloy
+    C: Covalent alloy
+    D: Interstitial alloy
+    answer: A
+    hint: The two atoms are about the same size.
+    explanation: Atoms of comparable radius can replace each other in the lattice, forming a substitutional alloy.
+  37:
+    topic: u2-4
+    question: Which condition favors the formation of a substitutional alloy rather than an interstitial alloy?
+    A: The atoms are from different groups
+    B: One element is a gas
+    C: The atoms have comparable radii
+    D: One atom is much smaller than the other
+    answer: C
+    hint: Think about which atoms can swap places in the lattice.
+    explanation: Substitutional alloys require similar atomic radii. Interstitial alloys form when the added atom is small enough to fit in gaps.
+  38:
+    topic: u2-4
+    question: Which of these is an alloy?
+    A: Sodium chloride
+    B: Steel
+    C: Diamond
+    D: Pure copper
+    answer: B
+    hint: An alloy is a mixture of a metal with other elements.
+    explanation: Steel is iron mixed with carbon, making it an interstitial alloy.
+  39:
+    topic: u2-4
+    question: Why is an interstitial alloy often harder than the pure metal?
+    A: The added atoms in the gaps make it harder for layers of metal atoms to slide past each other
+    B: The metal atoms are more massive
+    C: The alloy has fewer electrons
+    D: The alloy has ionic bonds
+    answer: A
+    hint: Compare this to pure metal where layers glide easily.
+    explanation: Atoms trapped in the interstices block the movement of layers, so the material resists deformation.
+  40:
+    topic: u2-5
+    question: How many valence electrons must be drawn in the Lewis structure of H₂O?
+    A: '10'
+    B: '6'
+    C: '2'
+    D: '8'
+    answer: D
+    hint: Add up each atom's valence electrons.
+    explanation: 'O has 6 and each H has 1: 6 + 1 + 1 = 8 electrons.'
+  41:
+    topic: u2-5
+    question: How many valence electrons are shown in the Lewis structure of CO₃²⁻?
+    A: '18'
+    B: '22'
+    C: '26'
+    D: '24'
+    answer: D
+    hint: C = 4, O = 6 each. Anions have extra electrons.
+    explanation: 4 + 3(6) = 22, plus 2 for the 2− charge = 24.
+  42:
+    topic: u2-5
+    question: How many valence electrons should appear in the Lewis structure of NH₄⁺?
+    A: '10'
+    B: '9'
+    C: '8'
+    D: '5'
+    answer: C
+    hint: Cations have lost electrons.
+    explanation: 'N = 5 plus 4 H = 4, total 9. Subtract 1 for the + charge: 8.'
+  43:
+    topic: u2-5
+    question: How many valence electrons are in CH₂CHOH (C₂H₄O)?
+    A: '18'
+    B: '12'
+    C: '16'
+    D: '20'
+    answer: A
+    hint: C = 4 each, H = 1 each, O = 6.
+    explanation: 2(4) + 4(1) + 6 = 18.
+  44:
+    topic: u2-5
+    question: In a Lewis structure, which atom is usually the central atom?
+    A: The most electronegative atom
+    B: The least electronegative atom (but never H)
+    C: Whichever atom is written first, always
+    D: Hydrogen
+    answer: B
+    hint: Hydrogen can form only one bond.
+    explanation: The central atom is typically the least electronegative atom. H and (usually) halogens are terminal atoms.
+  45:
+    topic: u2-5
+    question: Which is the correct Lewis structure for CO₂?
+    A: C=O=C with two lone pairs on each carbon
+    B: O=C=O with two lone pairs on each oxygen
+    C: O=C=O with three lone pairs on each oxygen
+    D: O–C–O with three lone pairs on each oxygen
+    answer: B
+    hint: Count 16 total valence electrons, and every atom should have a complete octet.
+    explanation: Each C=O double bond uses 4 electrons (8 total); two lone pairs on each O (8 electrons) are added, giving 16 electrons and full octets.
+  46:
+    topic: u2-5
+    question: How many lone pairs are on the central atom of NH₃?
+    A: '0'
+    B: '3'
+    C: '1'
+    D: '2'
+    answer: C
+    hint: N has 5 valence electrons; 3 are used in bonds.
+    explanation: N shares one electron with each of three H atoms; the remaining 2 electrons form one lone pair.
+  47:
+    topic: u2-5
+    question: How many lone pairs are on the oxygen atom in H₂O?
+    A: '1'
+    B: '0'
+    C: '3'
+    D: '2'
+    answer: D
+    hint: O has 6 valence electrons; 2 are used in bonds.
+    explanation: Four nonbonding electrons form two lone pairs.
+  48:
+    topic: u2-5
+    question: What is the correct Lewis structure for N₂?
+    A: A triple bond with one lone pair on each N
+    B: A single bond with three lone pairs on each N
+    C: A double bond with two lone pairs on each N
+    D: A triple bond with no lone pairs
+    answer: A
+    hint: There are 10 valence electrons and each N needs an octet.
+    explanation: N≡N uses 6 electrons; the other 4 are one lone pair on each N, giving each atom 8 electrons.
+  49:
+    topic: u2-5
+    question: In the Lewis structure of HCN, which is correct?
+    A: H–C=N with two lone pairs on N
+    B: H–C≡N with one lone pair on N
+    C: C–H–N with a triple bond
+    D: H–N≡C with one lone pair on C
+    answer: B
+    hint: 'C is the central atom. Total valence electrons: 1 + 4 + 5 = 10.'
+    explanation: H–C≡N uses 2 + 6 = 8 electrons; the last 2 form a lone pair on N, giving all atoms a full valence shell (H has a duet).
+  50:
+    topic: u2-5
+    question: Which statement about drawing Lewis structures for polyatomic ions is true?
+    A: Always give the ion exactly 8 electrons in total
+    B: Ignore the charge when counting electrons
+    C: Subtract electrons for negative charges
+    D: Add electrons for negative charges and subtract electrons for positive charges
+    answer: D
+    hint: Compare NH₄⁺ and CO₃²⁻.
+    explanation: Anions have gained electrons and cations have lost electrons, so adjust the total valence electron count accordingly.
+  51:
+    topic: u2-5
+    question: What is the first step when drawing a Lewis structure?
+    A: Add lone pairs to the central atom
+    B: Count the number of protons
+    C: Draw the symbols of the atoms and decide which is central
+    D: Make a double bond
+    answer: C
+    hint: You need a skeleton before you add electrons.
+    explanation: 'Order: place the atoms, count valence electrons, draw single bonds, complete octets for outer atoms, put remaining electrons on the central atom, and form multiple bonds if the central atom lacks an octet.'
+  52:
+    topic: u2-6
+    question: In the carbonate ion, CO₃²⁻, what is the C–O bond order?
+    A: '1.33'
+    B: '3'
+    C: '1'
+    D: '2'
+    answer: A
+    hint: 'Two electrons are delocalized across three equivalent bonds: one double bond is shared among three C–O bonds.'
+    explanation: 'There are 4 bonding pairs shared over 3 bonds: 4 ÷ 3 = 1.33.'
+  53:
+    topic: u2-6
+    question: What does the existence of resonance structures mean for the actual structure of the carbonate ion?
+    A: The ion has three double bonds
+    B: One C–O bond is double and the other two are single
+    C: All C–O bonds are identical and intermediate between single and double bonds
+    D: The ion flips rapidly between three different structures
+    answer: C
+    hint: The real structure is a blend.
+    explanation: 'The true structure is a resonance hybrid: three equal C–O bonds, each with bond order 1.33.'
+  54:
+    topic: u2-6
+    question: Which of the following species exhibit resonance? O₂, O₃, NO₂⁻, NO₃⁻
+    A: O₂ and O₃
+    B: O₃, NO₂⁻ and NO₃⁻
+    C: O₂, O₃ and NO₃⁻
+    D: NO₂⁻ only
+    answer: B
+    hint: Resonance requires more than one valid arrangement of double and single bonds.
+    explanation: O₂ has just one double bond and one structure. O₃, NO₂⁻ and NO₃⁻ each have equivalent Lewis structures that differ in the location of the double bond.
+  55:
+    topic: u2-6
+    question: What is the formula for formal charge?
+    A: Formal charge = L − V − B/2
+    B: Formal charge = V − B
+    C: Formal charge = V + L + B
+    D: Formal charge = V − L − B/2
+    answer: D
+    hint: V = valence electrons; L = lone-pair electrons; B = bonding electrons.
+    explanation: Formal charge = valence electrons − nonbonding electrons − half the bonding electrons.
+  56:
+    topic: u2-6
+    question: What is the formal charge of the nitrogen atom in NH₄⁺?
+    A: '+1'
+    B: −1
+    C: '+4'
+    D: '0'
+    answer: A
+    hint: N has 5 valence electrons, 0 lone-pair electrons and 4 bonds.
+    explanation: FC = 5 − 0 − 8/2 = +1.
+  57:
+    topic: u2-6
+    question: What is the formal charge of oxygen in the hydroxide ion, OH⁻?
+    A: −1
+    B: −2
+    C: '+1'
+    D: '0'
+    answer: A
+    hint: O has 6 valence electrons, 3 lone pairs and one bond.
+    explanation: FC = 6 − 6 − 2/2 = −1.
+  58:
+    topic: u2-6
+    question: Which is the best Lewis structure when several valid structures exist for a molecule?
+    A: The one with the most lone pairs on the central atom
+    B: The one in which the formal charges are closest to zero, with negative charge on the more electronegative atoms
+    C: The one with the most charge separation
+    D: The one with a positive formal charge on the most electronegative atom
+    answer: B
+    hint: Formal charge is a measure of stability.
+    explanation: Structures with formal charges of 0 (or closest to 0) are most stable. If a charge must exist, the negative sign should be on the more electronegative atom.
+  59:
+    topic: u2-6
+    question: 'The sum of the formal charges of all atoms in a species must equal:'
+    A: The number of bonds
+    B: Zero, always
+    C: The number of valence electrons
+    D: The overall charge of the molecule or ion
+    answer: D
+    hint: Consider CO₃²⁻.
+    explanation: 'Formal charges add to the total charge: zero for a neutral molecule and the ionic charge for an ion.'
+  60:
+    topic: u2-6
+    question: Which of the following can have an expanded octet?
+    A: N
+    B: F
+    C: P
+    D: O
+    answer: C
+    hint: Elements in period 3 or below have d orbitals available.
+    explanation: Expanded octets are possible for nonmetals in period 3 and beyond, such as P and S (as in PCl₅ and SF₆). Period 2 elements are limited to 8.
+  61:
+    topic: u2-6
+    question: Which of the following molecules has an incomplete octet on the central atom?
+    A: NH₃
+    B: H₂O
+    C: BF₃
+    D: CF₄
+    answer: C
+    hint: Boron has 3 valence electrons.
+    explanation: In BF₃, boron forms three bonds and has only 6 electrons. BeCl₂ is another example (4 electrons).
+  62:
+    topic: u2-6
+    question: Why is resonance stabilizing?
+    A: It increases the formal charge on each atom
+    B: Delocalizing electrons over more atoms lowers electron repulsion
+    C: It increases the number of lone pairs
+    D: It adds extra electrons to the molecule
+    answer: B
+    hint: Think about spreading out charge.
+    explanation: Delocalized electrons are spread over a larger region, reducing repulsion and lowering the energy of the molecule.
+  63:
+    topic: u2-6
+    question: Which statement about the six carbon atoms of a benzene-type ring (as in the amino acid tyrosine) is correct?
+    A: All C–C bonds in the ring have the same bond order and all ring carbons lie in one plane
+    B: The carbon atoms are sp³ hybridized
+    C: C–C bonds alternate between single and double bonds of different lengths
+    D: The ring is puckered like cyclohexane
+    answer: A
+    hint: The ring is a resonance structure with delocalized electrons.
+    explanation: In an aromatic ring, resonance makes all C–C bonds equal (bond order 1.5); the carbons are sp² hybridized, so the ring is flat.
+  64:
+    topic: u2-6
+    question: A molecule with an odd number of valence electrons, such as NO, shows what limitation of the Lewis model?
+    A: It must have a double bond
+    B: It has no resonance
+    C: It always has a zero dipole moment
+    D: It cannot give every atom a complete octet
+    answer: D
+    hint: An odd number of electrons cannot be fully paired.
+    explanation: With an odd number of electrons, at least one atom is left with an unpaired electron and cannot satisfy the octet rule.
+  65:
+    topic: u2-6
+    question: Which statement about CO₃²⁻ is correct?
+    A: The ion is polar
+    B: All O–C–O bond angles are 120°
+    C: Each C–O bond has a bond order of 2
+    D: The two extra electrons are located on only one oxygen
+    answer: B
+    hint: Three electron groups around the central carbon.
+    explanation: Carbon has three electron groups and no lone pair, giving trigonal planar geometry with 120° angles; resonance spreads the 2− charge evenly.
+  66:
+    topic: u2-7
+    question: What is the molecular geometry and hybridization of CO₂?
+    A: Bent, sp
+    B: Bent, sp²
+    C: Linear, sp²
+    D: Linear, sp
+    answer: D
+    hint: Two electron groups and no lone pairs on carbon.
+    explanation: Two electron groups give a linear arrangement with 180° bond angles and sp hybridization.
+  67:
+    topic: u2-7
+    question: What are the molecular geometry and bond angle of BF₃?
+    A: Trigonal planar, 120°
+    B: Bent, 120°
+    C: Trigonal pyramidal, 107°
+    D: Tetrahedral, 109.5°
+    answer: A
+    hint: Three bonding groups and no lone pairs.
+    explanation: With three bonding groups around B, the molecule is flat with 120° angles (sp²).
+  68:
+    topic: u2-7
+    question: What is the molecular geometry of CH₄ and its bond angle?
+    A: Trigonal pyramidal, 107°
+    B: Square planar, 90°
+    C: Tetrahedral, 109.5°
+    D: Linear, 180°
+    answer: C
+    hint: Four bonding groups and no lone pairs.
+    explanation: Four electron groups arrange themselves tetrahedrally (sp³) with 109.5° angles.
+  69:
+    topic: u2-7
+    question: What is the molecular geometry of NH₃?
+    A: Bent
+    B: Tetrahedral
+    C: Trigonal pyramidal
+    D: Trigonal planar
+    answer: C
+    hint: Four electron groups with one of them a lone pair.
+    explanation: The electron domain geometry is tetrahedral, but with one lone pair the molecular geometry is trigonal pyramidal (~107°).
+  70:
+    topic: u2-7
+    question: What is the molecular geometry and approximate bond angle of H₂O?
+    A: Tetrahedral, 109.5°
+    B: Bent, 120°
+    C: Linear, 180°
+    D: Bent, ~104.5°
+    answer: D
+    hint: Four electron groups, two of which are lone pairs.
+    explanation: Two lone pairs squeeze the H–O–H angle to about 104.5°.
+  71:
+    topic: u2-7
+    question: What is the molecular geometry of SO₂?
+    A: Trigonal planar, 120°
+    B: Bent, with an angle slightly less than 120°
+    C: Bent, 109.5°
+    D: Linear, 180°
+    answer: B
+    hint: S has two bonding groups and one lone pair.
+    explanation: Three electron groups gives trigonal planar electron geometry and sp² hybridization; the lone pair makes the shape bent (~119°).
+  72:
+    topic: u2-7
+    question: Why are bond angles in NH₃ (~107°) smaller than the ideal tetrahedral angle?
+    A: The lone pair repels bonding groups more strongly than bonding groups repel each other
+    B: N–H bonds are double bonds
+    C: The nitrogen atom is sp hybridized
+    D: Nitrogen is larger than carbon
+    answer: A
+    hint: Lone pairs are held closer to the central atom.
+    explanation: A lone pair occupies more space than a bonding pair, compressing the bond angles.
+  73:
+    topic: u2-7
+    question: What is the molecular geometry of PCl₅?
+    A: Octahedral
+    B: Tetrahedral
+    C: Trigonal bipyramidal
+    D: Seesaw
+    answer: C
+    hint: Five bonding groups and no lone pairs.
+    explanation: Five electron groups arrange as a trigonal bipyramid with 90° and 120° bond angles.
+  74:
+    topic: u2-7
+    question: What is the molecular geometry of SF₄ (4 bonding groups, 1 lone pair)?
+    A: Tetrahedral
+    B: Seesaw
+    C: T-shaped
+    D: Square planar
+    answer: B
+    hint: Five electron groups; the lone pair sits in an equatorial position.
+    explanation: Five groups with one lone pair give a seesaw molecular geometry.
+  75:
+    topic: u2-7
+    question: What is the molecular geometry of XeF₂ (2 bonding groups, 3 lone pairs)?
+    A: Linear
+    B: Trigonal planar
+    C: Bent
+    D: T-shaped
+    answer: A
+    hint: In a trigonal bipyramid, lone pairs occupy equatorial positions.
+    explanation: 'The three equatorial lone pairs leave two bonding groups on opposite sides: linear, 180°.'
+  76:
+    topic: u2-7
+    question: What is the molecular geometry of SF₆?
+    A: Trigonal bipyramidal
+    B: Seesaw
+    C: Square planar
+    D: Octahedral
+    answer: D
+    hint: Six bonding groups and no lone pairs.
+    explanation: Six electron groups arrange as an octahedron with 90° angles.
+  77:
+    topic: u2-7
+    question: XeF₄ has 4 bonding groups and 2 lone pairs. What is its molecular geometry?
+    A: Seesaw
+    B: Tetrahedral
+    C: Octahedral
+    D: Square planar
+    answer: D
+    hint: Six electron groups; the lone pairs are placed opposite each other.
+    explanation: With lone pairs 180° apart in an octahedral arrangement, the four bonding groups form a flat square.
+  78:
+    topic: u2-7
+    question: What is the hybridization of the carbon atoms in ethene (C₂H₄)?
+    A: sp
+    B: sp³
+    C: sp²
+    D: sp³d
+    answer: C
+    hint: Each carbon has three electron groups.
+    explanation: 'Each C in C₂H₄ has two C–H bonds and one C=C, which counts as one electron group each: 3 groups → sp².'
+  79:
+    topic: u2-7
+    question: What is the hybridization of the carbon atoms in ethyne (C₂H₂)?
+    A: sp²
+    B: sp
+    C: sp³
+    D: sp³d
+    answer: B
+    hint: 'Each carbon has two electron groups: one C–H and one C≡C.'
+    explanation: Two electron groups give sp hybridization and a linear shape.
+  80:
+    topic: u2-7
+    question: What is the hybridization of the nitrogen in the nitrate ion, NO₃⁻?
+    A: sp²
+    B: sp
+    C: sp³d
+    D: sp³
+    answer: A
+    hint: How many electron groups are on the central nitrogen?
+    explanation: N has three bonding groups and no lone pairs → trigonal planar, sp², 120°.
+  81:
+    topic: u2-7
+    question: What is the hybridization of the oxygen atom in H₂O?
+    A: sp³
+    B: sp
+    C: sp²
+    D: sp³d
+    answer: A
+    hint: Count the electron groups, including lone pairs.
+    explanation: 'Two bonds and two lone pairs make four electron groups: sp³.'
+  82:
+    topic: u2-7
+    question: How many sigma (σ) and pi (π) bonds are in a molecule of ethene, C₂H₄?
+    A: 3 σ and 3 π
+    B: 6 σ and 0 π
+    C: 5 σ and 1 π
+    D: 4 σ and 2 π
+    answer: C
+    hint: Every single bond is one σ; a double bond is one σ plus one π.
+    explanation: Four C–H bonds + one C–C σ bond = 5 σ; the double bond adds one π.
+  83:
+    topic: u2-7
+    question: How many σ and π bonds are in a molecule of ethyne, C₂H₂?
+    A: 2 σ and 3 π
+    B: 3 σ and 2 π
+    C: 3 σ and 1 π
+    D: 5 σ and 1 π
+    answer: B
+    hint: A triple bond is 1 σ and 2 π.
+    explanation: Two C–H σ bonds plus one C–C σ bond make 3 σ bonds; the triple bond contributes 2 π bonds.
+  84:
+    topic: u2-7
+    question: How do the σ and π bonds differ?
+    A: π bonds always form first
+    B: σ bonds do not exist in double bonds
+    C: σ bonds are weaker than π bonds
+    D: σ bonds form from head-on orbital overlap and are stronger; π bonds form from sideways overlap
+    answer: D
+    hint: The first bond between two atoms is always the same kind.
+    explanation: Head-on overlap (σ) is greater than lateral overlap (π). A π bond also prevents rotation about the bond.
+  85:
+    topic: u2-7
+    question: Which is correct for the carbon–oxygen bonds C–O, C=O and C≡O?
+    A: Bond length and bond energy are unaffected by bond order
+    B: Bond length decreases and bond energy increases from single to triple
+    C: Bond length decreases and bond energy decreases from single to triple
+    D: Bond length increases and bond energy increases from single to triple
+    answer: B
+    hint: Compare 143 pm / 380 kJ/mol, 123 pm / 740 kJ/mol and 112 pm / 1072 kJ/mol.
+    explanation: A higher bond order draws atoms closer together, making the bond shorter and stronger.
+  86:
+    topic: u2-7
+    question: Which molecule has polar bonds but is a nonpolar molecule?
+    A: CF₄
+    B: NH₃
+    C: CH₂F₂
+    D: CH₃F
+    answer: A
+    hint: Look for a symmetric shape that cancels the bond dipoles.
+    explanation: The four C–F dipoles in tetrahedral CF₄ cancel exactly, giving no net dipole.
+  87:
+    topic: u2-7
+    question: Which molecule is nonpolar?
+    A: SO₂
+    B: NH₃
+    C: CO₂
+    D: H₂O
+    answer: C
+    hint: Linear CO₂ has two bond dipoles pointing in opposite directions.
+    explanation: The C=O dipoles cancel in the linear structure. H₂O, NH₃ and SO₂ have lone pairs that give a net dipole.
+  88:
+    topic: u2-7
+    question: Which is polar?
+    A: CCl₄
+    B: BF₃
+    C: SF₆
+    D: NH₃
+    answer: D
+    hint: Does the shape allow the bond dipoles to cancel?
+    explanation: NH₃ is trigonal pyramidal; the lone pair makes the dipoles not cancel. BF₃, CCl₄ and SF₆ are symmetric.
+  89:
+    topic: u2-7
+    question: Which of the following is polar?
+    A: CO₂
+    B: C₂H₆
+    C: CH₃COOH
+    D: CH₃CH₃
+    answer: C
+    hint: C–O bonds are polar; C–H bonds are only slightly polar.
+    explanation: Acetic acid has polar C=O and O–H bonds arranged asymmetrically, so it has a dipole. Ethane is nonpolar.
+  90:
+    topic: u2-7
+    question: Which statement about electron groups is correct?
+    A: Single bonds repel more than lone pairs
+    B: Lone pairs repel more than bonding groups, and multiple bonds repel slightly more than single bonds
+    C: Lone pairs repel less than bonding groups
+    D: All electron groups repel exactly the same
+    answer: B
+    hint: Lone pairs are held closer to the central atom.
+    explanation: 'Repulsion order: lone pair–lone pair > lone pair–bond > bond–bond, and double/triple bonds repel slightly more than single bonds.'
+  91:
+    topic: u2-7
+    question: In which of the molecules do all atoms lie in the same plane?
+    A: NH₃
+    B: C₂H₆
+    C: CH₄
+    D: C₂H₄
+    answer: D
+    hint: This requires every central atom to be sp² (or sp).
+    explanation: Ethene is flat with sp² carbons; the others have sp³ centers.
+  92:
+    topic: u2-7
+    question: In which molecule are all the carbon atoms sp³ hybridized?
+    A: C₂H₆
+    B: CH₃CHO
+    C: C₂H₂
+    D: C₂H₄
+    answer: A
+    hint: Look for molecules with only single bonds.
+    explanation: 'Ethane has four single bonds to each carbon: tetrahedral, sp³.'
+  93:
+    topic: u2-7
+    question: Which are the electron domain geometry and molecular geometry of NH₃?
+    A: Tetrahedral and trigonal pyramidal
+    B: Trigonal pyramidal and tetrahedral
+    C: Tetrahedral and tetrahedral
+    D: Trigonal planar and bent
+    answer: A
+    hint: Electron domain geometry counts lone pairs; molecular geometry does not.
+    explanation: Four electron groups give a tetrahedral electron domain geometry; one lone pair makes the atoms form a trigonal pyramid.
+  94:
+    topic: u2-7
+    question: In the nitrite ion, NO₂⁻, how does the O–N–O bond angle compare to the angle in nitrate, NO₃⁻?
+    A: 109.5° in nitrite, 120° in nitrate
+    B: Slightly less than 120° in nitrite, 120° in nitrate
+    C: 180° in nitrite, 120° in nitrate
+    D: 120° in both
+    answer: B
+    hint: Nitrite has a lone pair on N.
+    explanation: Both nitrogens have three electron groups (sp²). The lone pair in nitrite squeezes the angle slightly below 120°.

@@ -159,6 +159,12 @@ window.CATALOG = {
           description: "Moles and molar mass, mass spectra, composition and naming of pure substances, mixtures, electron configuration, PES, periodic trends, and ionic compounds.",
           meta: "92 questions · hints",
           quiz: "unit-1"
+        },
+        {
+          title: "Unit 2: Molecular and Ionic Compound Structure and Properties",
+          description: "Types of bonds, potential energy and bond length, ionic solids, metals and alloys, Lewis diagrams, resonance and formal charge, and VSEPR and hybridization.",
+          meta: "94 questions · hints",
+          quiz: "unit-2"
         }
       ],
       flashcards: [
@@ -167,6 +173,12 @@ window.CATALOG = {
           description: "Key terms, formulas and rules from Unit 1 (Topics 1.1–1.8)",
           meta: "86 cards",
           href: "flashcards/unit-1/"
+        },
+        {
+          title: "Unit 2 flashcards: Molecular and Ionic Compound Structure and Properties",
+          description: "Key terms, rules and shapes from Unit 2 (Topics 2.1–2.7)",
+          meta: "67 cards",
+          href: "flashcards/unit-2/"
         }
       ]
     }
