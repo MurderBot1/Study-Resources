@@ -177,6 +177,12 @@ window.CATALOG = {
           description: "Evidence of reactions, balancing and net ionic equations, physical and chemical changes, stoichiometry, titration, types of reactions, acid-base reactions, and redox.",
           meta: "90 questions · hints",
           quiz: "unit-4"
+        },
+        {
+          title: "Unit 5: Kinetics",
+          description: "Reaction rates, rate laws and reaction order, integrated rate laws and half-life, elementary reactions, the collision model, energy profiles, mechanisms, and catalysis.",
+          meta: "87 questions · hints",
+          quiz: "unit-5"
         }
       ],
       flashcards: [
@@ -203,6 +209,12 @@ window.CATALOG = {
           description: "Key terms, rules and reaction types from Unit 4 (Topics 4.1–4.9)",
           meta: "62 cards",
           href: "flashcards/unit-4/"
+        },
+        {
+          title: "Unit 5 flashcards: Kinetics",
+          description: "Key terms, equations and concepts from Unit 5 (Topics 5.1–5.11)",
+          meta: "50 cards",
+          href: "flashcards/unit-5/"
         }
       ]
     }

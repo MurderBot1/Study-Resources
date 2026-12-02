@@ -1,0 +1,901 @@
+# Unit 5: Kinetics
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 5: Kinetics'
+description: Reaction rates, rate laws and their order, integrated rate laws and half-life, elementary reactions, the collision model, energy profiles, mechanisms and catalysis.
+topics:
+  u5-1:
+    title: 5.1 Reaction Rates
+  u5-2:
+    title: 5.2 Introduction to Rate Law
+  u5-3:
+    title: 5.3 Concentration Changes Over Time
+  u5-4:
+    title: 5.4 Elementary Reactions
+  u5-5:
+    title: 5.5 Collision Model
+  u5-6:
+    title: 5.6 Reaction Energy Profile
+  u5-7:
+    title: 5.7 Introduction to Reaction Mechanisms
+  u5-8:
+    title: 5.8 Reaction Mechanisms and Rate Law
+  u5-9:
+    title: 5.9 Pre-Equilibrium Approximation
+  u5-10:
+    title: 5.10 Multistep Reaction Energy Profile
+  u5-11:
+    title: 5.11 Catalysis
+questions:
+  1:
+    topic: u5-1
+    question: How is the rate of a chemical reaction usually measured?
+    A: The temperature change per mole
+    B: The number of products formed regardless of time
+    C: The total mass of reactants
+    D: The change in concentration of a reactant or product per unit time
+    answer: D
+    hint: Rate means "how fast".
+    explanation: Rate = Δ[concentration] ÷ Δtime, in units such as M/s.
+  2:
+    topic: u5-1
+    question: How does increasing the concentration of reactants usually affect the rate of reaction?
+    A: It increases the rate because there are more collisions per second
+    B: It decreases the rate because there is less space
+    C: It decreases the activation energy
+    D: It has no effect on the rate
+    answer: A
+    hint: More particles in the same volume.
+    explanation: Higher concentration leads to a higher frequency of collisions, so more successful collisions occur per second.
+  3:
+    topic: u5-1
+    question: How does increasing the temperature affect reaction rate?
+    A: The reaction rate decreases
+    B: Only the number of collisions increases
+    C: More collisions per second and a larger fraction of collisions with enough energy, so the rate increases
+    D: The activation energy decreases
+    answer: C
+    hint: Think about the Maxwell-Boltzmann distribution.
+    explanation: Higher T raises the average KE; a larger fraction of molecules exceed the activation energy, and collisions are more frequent.
+  4:
+    topic: u5-1
+    question: Why do powdered solid reactants react faster than large chunks?
+    A: Powders have a lower activation energy
+    B: Greater surface area exposes more particles to collisions
+    C: Powders have a higher temperature
+    D: Powders have more mass
+    answer: B
+    hint: Only particles at the surface can collide with another reactant.
+    explanation: Increasing surface area increases the frequency of collisions between reactants.
+  5:
+    topic: u5-1
+    question: 'A catalyst increases the rate of a reaction by:'
+    A: Providing an alternative pathway with a lower activation energy
+    B: Increasing the energy of the products
+    C: Increasing the temperature
+    D: Being consumed in the reaction
+    answer: A
+    hint: Catalysts are not consumed.
+    explanation: A catalyst lowers the energy needed for a successful collision.
+  6:
+    topic: u5-1
+    question: Which of the following is generally true of reaction rates over the course of a reaction?
+    A: They oscillate
+    B: They decrease over time as reactants are consumed
+    C: They stay constant
+    D: They increase over time
+    answer: B
+    hint: Concentrations of reactants fall as the reaction proceeds.
+    explanation: Lower reactant concentrations lead to fewer collisions per second, so the rate falls (except for zero-order reactions).
+  7:
+    topic: u5-1
+    question: Which factor is "factored into" the rate constant k rather than appearing as a concentration term in the rate law?
+    A: '[A]'
+    B: '[B]'
+    C: The volume of the container only
+    D: Temperature
+    answer: D
+    hint: The rate constant is temperature dependent.
+    explanation: Temperature, physical state/surface area and catalysts are built into k.
+  8:
+    topic: u5-1
+    question: What is a "successful collision"?
+    A: A collision that happens in the gas phase only
+    B: Any collision between two particles
+    C: A collision with enough energy and the correct orientation to cause a reaction
+    D: A collision with a catalyst
+    answer: C
+    hint: Two requirements.
+    explanation: Reactants must collide with at least the activation energy and in an orientation that allows bonds to break and form.
+  9:
+    topic: u5-2
+    question: How must the rate law of a reaction be determined?
+    A: From the molar masses
+    B: From the coefficients in the balanced equation
+    C: From the states of matter
+    D: Experimentally
+    answer: D
+    hint: Coefficients do not tell you how concentrations affect the rate for multistep reactions.
+    explanation: Rate laws come from experiments (initial rates), except for elementary steps, where the coefficients give the orders.
+  10:
+    topic: u5-2
+    question: For 2A + B + 4C → D, doubling [A] doubles the rate, doubling [B] has no effect, and doubling [C] quadruples the rate. What is the rate law?
+    A: Rate = k[A][B][C]
+    B: Rate = k[A][C]²
+    C: Rate = k[A]²[C]
+    D: Rate = k[A]²[B][C]⁴
+    answer: B
+    hint: 'The order is the exponent: 2× → 2× means first order; 2× → 1× means zero order; 2× → 4× means second order.'
+    explanation: First order in A, zero order in B (it does not appear) and second order in C.
+  11:
+    topic: u5-2
+    question: For the rate law Rate = k[A][C]², what is the overall reaction order?
+    A: '1'
+    B: '6'
+    C: '3'
+    D: '2'
+    answer: C
+    hint: Add the exponents.
+    explanation: 1 + 2 = 3, so the reaction is third order overall.
+  12:
+    topic: u5-2
+    question: 'The following initial-rate data are for A + B → C: [A] = 0.10 M, [B] = 0.10 M gives 0.04 M/s; [A] = 0.10, [B] = 0.20 gives 0.08 M/s; [A] = 0.20, [B] = 0.20 gives 0.32 M/s. What is the rate law?'
+    A: Rate = k[A]²[B]
+    B: Rate = k[A]²[B]²
+    C: Rate = k[A][B]
+    D: Rate = k[A][B]²
+    answer: A
+    hint: Compare experiments in which only one concentration changes.
+    explanation: Doubling [B] doubles the rate (first order). Doubling [A] (with [B] fixed) quadruples the rate (second order).
+  13:
+    topic: u5-2
+    question: What is the value and the units of k for the rate law Rate = k[A]²[B], using rate data of 0.04 M/s at [A] = [B] = 0.10 M?
+    A: k = 40 M⁻² s⁻¹
+    B: k = 4.0 M⁻¹ s⁻¹
+    C: k = 40 M s⁻¹
+    D: k = 0.4 s⁻¹
+    answer: A
+    hint: k = rate ÷ ([A]²[B]). Check that the units cancel to M/s.
+    explanation: 0.04 M/s ÷ (0.10)²(0.10) M³ = 40 M⁻² s⁻¹.
+  14:
+    topic: u5-2
+    question: What are the units of k for a first-order reaction (rate in M/s)?
+    A: M⁻² s⁻¹
+    B: M s⁻¹
+    C: M⁻¹ s⁻¹
+    D: s⁻¹
+    answer: D
+    hint: M/s = k × M.
+    explanation: 'First order: k = rate/[A], so the units are s⁻¹.'
+  15:
+    topic: u5-2
+    question: What are the units of k for a second-order reaction?
+    A: M⁻² s⁻¹
+    B: M⁻¹ s⁻¹
+    C: s⁻¹
+    D: M/s
+    answer: B
+    hint: M/s = k × M².
+    explanation: k = (M/s) ÷ M² = M⁻¹ s⁻¹.
+  16:
+    topic: u5-2
+    question: What are the units of k for a zero-order reaction?
+    A: M⁻¹ s⁻¹
+    B: M² s⁻¹
+    C: M/s
+    D: s⁻¹
+    answer: C
+    hint: Rate = k.
+    explanation: In a zero-order reaction, the rate equals the rate constant, so k has units of rate.
+  17:
+    topic: u5-2
+    question: If a reaction is second order in A (Rate = k[A]²) and [A] is tripled, by what factor does the rate change?
+    A: '1'
+    B: '3'
+    C: '6'
+    D: '9'
+    answer: D
+    hint: 3 raised to the order.
+    explanation: Rate ∝ [A]², so tripling gives 3² = 9 times the rate.
+  18:
+    topic: u5-2
+    question: If the reaction is zero order in A, what happens to the rate when [A] is doubled?
+    A: The rate doubles
+    B: The rate halves
+    C: 'Nothing: the rate is unchanged'
+    D: The rate quadruples
+    answer: C
+    hint: '[A]⁰ = 1.'
+    explanation: A zero-order reactant does not affect the rate.
+  19:
+    topic: u5-2
+    question: For the reaction 3H₂ + N₂ → 2NH₃, H₂ disappears at 3.0 M/s. At what rate does N₂ disappear?
+    A: 1.0 M/s
+    B: 2.0 M/s
+    C: 3.0 M/s
+    D: 9.0 M/s
+    answer: A
+    hint: Use the coefficient ratio.
+    explanation: 'N₂ disappears 3 times more slowly than H₂ (1:3): 3.0 ÷ 3 = 1.0 M/s.'
+  20:
+    topic: u5-2
+    question: For 3H₂ + N₂ → 2NH₃, H₂ disappears at 3.0 M/s. At what rate does NH₃ appear?
+    A: 3.0 M/s
+    B: 2.0 M/s
+    C: 1.0 M/s
+    D: 4.5 M/s
+    answer: B
+    hint: '3 H₂ : 2 NH₃.'
+    explanation: 3.0 M/s × (2/3) = 2.0 M/s.
+  21:
+    topic: u5-2
+    question: For 3H₂ + N₂ → 2NH₃, NH₃ appears at 2.6 M/s. How fast does H₂ disappear?
+    A: 3.9 M/s
+    B: 1.7 M/s
+    C: 2.6 M/s
+    D: 5.2 M/s
+    answer: A
+    hint: '3 H₂ : 2 NH₃.'
+    explanation: 2.6 × (3/2) = 3.9 M/s.
+  22:
+    topic: u5-2
+    question: What does a larger rate constant indicate for a reaction at a given temperature?
+    A: A lower initial concentration
+    B: A higher activation energy
+    C: A faster reaction (more successful collisions per second)
+    D: A slower reaction
+    answer: C
+    hint: Rate = k[...].
+    explanation: A larger k gives a larger rate at the same concentrations.
+  23:
+    topic: u5-3
+    question: A plot of ln[A] versus time is a straight line. What is the order of the reaction in A?
+    A: Zero order
+    B: First order
+    C: Second order
+    D: Third order
+    answer: B
+    hint: Each order has its own linearizing plot.
+    explanation: 'First order: ln[A]_t = ln[A]₀ − kt.'
+  24:
+    topic: u5-3
+    question: A plot of 1/[A] versus time is a straight line. What is the order of the reaction in A?
+    A: Third order
+    B: First order
+    C: Zero order
+    D: Second order
+    answer: D
+    hint: Reciprocal concentration.
+    explanation: 'Second order: 1/[A]_t = 1/[A]₀ + kt.'
+  25:
+    topic: u5-3
+    question: A plot of [A] versus time is a straight line with a negative slope. What is the order?
+    A: Cannot be determined
+    B: First order
+    C: Second order
+    D: Zero order
+    answer: D
+    hint: No transformation is needed.
+    explanation: 'Zero order: [A]_t = [A]₀ − kt, so the slope is −k.'
+  26:
+    topic: u5-3
+    question: For a first-order reaction, what does the slope of a ln[A] vs. time graph equal?
+    A: k
+    B: −k
+    C: ln k
+    D: 1/k
+    answer: B
+    hint: ln[A]_t = −kt + ln[A]₀.
+    explanation: The slope of the line is −k.
+  27:
+    topic: u5-3
+    question: For a second-order reaction, what does the slope of a 1/[A] vs. time graph equal?
+    A: −k
+    B: 1/k
+    C: +k
+    D: '0'
+    answer: C
+    hint: 1/[A]_t = kt + 1/[A]₀.
+    explanation: The slope is positive k.
+  28:
+    topic: u5-3
+    question: A first-order reaction has k = 0.10 s⁻¹ and an initial [A] of 0.80 M. How long does it take [A] to fall to 0.20 M?
+    A: About 14 s
+    B: About 8.0 s
+    C: About 7.0 s
+    D: About 20 s
+    answer: A
+    hint: 0.80 → 0.20 is two half-lives. Or use ln([A]₀/[A]_t) = kt.
+    explanation: t = ln(0.80/0.20) ÷ 0.10 = 1.386 ÷ 0.10 = 13.9 s.
+  29:
+    topic: u5-3
+    question: A zero-order reaction has k = 0.020 M/s and an initial concentration of 1.00 M. What is [A] after 20 s?
+    A: 0.98 M
+    B: 0.60 M
+    C: 0.40 M
+    D: 0.020 M
+    answer: B
+    hint: '[A]_t = [A]₀ − kt.'
+    explanation: 1.00 − (0.020)(20) = 0.60 M.
+  30:
+    topic: u5-3
+    question: A second-order reaction has k = 0.10 M⁻¹ s⁻¹ and [A]₀ = 0.50 M. What is [A] after 40 s?
+    A: 0.25 M
+    B: 0.10 M
+    C: 0.17 M
+    D: 0.50 M
+    answer: C
+    hint: 1/[A]_t = 1/[A]₀ + kt.
+    explanation: 1/[A] = 2.0 + (0.10)(40) = 6.0 → [A] = 0.167 M.
+  31:
+    topic: u5-3
+    question: What is the relationship between half-life and the rate constant for a first-order reaction?
+    A: t₁/2 = 0.693 / k
+    B: t₁/2 = k / 0.693
+    C: t₁/2 = k[A]₀
+    D: t₁/2 = 1 / (k[A]₀)
+    answer: A
+    hint: It involves ln 2.
+    explanation: For a first-order reaction t₁/2 = ln 2 ÷ k = 0.693/k, which does not depend on the initial concentration.
+  32:
+    topic: u5-3
+    question: The half-life of lead in bone tissue is about 25 years. What is the first-order rate constant?
+    A: 0.69 yr⁻¹
+    B: 17 yr⁻¹
+    C: 36 yr⁻¹
+    D: 0.028 yr⁻¹
+    answer: D
+    hint: k = 0.693 ÷ t₁/2.
+    explanation: k = 0.693 ÷ 25 yr = 0.028 yr⁻¹.
+  33:
+    topic: u5-3
+    question: Ethanol decays in the body with a rate constant of 0.154 hr⁻¹ (first order). What is the half-life?
+    A: 4.50 hr
+    B: 9.00 hr
+    C: 0.107 hr
+    D: 2.25 hr
+    answer: A
+    hint: t₁/2 = ln 2 ÷ k.
+    explanation: 0.693 ÷ 0.154 = 4.50 hr.
+  34:
+    topic: u5-3
+    question: A radioactive sample has only 6.25% of its original activity after 32.0 days. What is the decay constant?
+    A: 0.125 day⁻¹
+    B: 0.0433 day⁻¹
+    C: 8.00 day⁻¹
+    D: 0.0866 day⁻¹
+    answer: D
+    hint: 6.25% is 1/16 of the original; count the number of half-lives.
+    explanation: 1/16 = (1/2)⁴, so 4 half-lives = 32.0 days → t₁/2 = 8.0 d → k = 0.693 ÷ 8.0 = 0.0866 day⁻¹.
+  35:
+    topic: u5-3
+    question: What fraction of a radioactive sample remains after three half-lives?
+    A: 1/6
+    B: 1/4
+    C: 1/8 (12.5%)
+    D: 1/3
+    answer: C
+    hint: Halve the amount three times.
+    explanation: (1/2)³ = 1/8 = 12.5%.
+  36:
+    topic: u5-3
+    question: Radioactive decay is an example of what order of reaction?
+    A: Second order
+    B: First order
+    C: Third order
+    D: Zero order
+    answer: B
+    hint: The half-life is constant.
+    explanation: Decay rate is proportional to the number of radioactive nuclei present, giving first-order kinetics.
+  37:
+    topic: u5-3
+    question: How does the half-life of a first-order reaction change as the reaction proceeds?
+    A: It stays constant
+    B: It increases
+    C: It becomes zero
+    D: It decreases
+    answer: A
+    hint: Look at t₁/2 = 0.693/k.
+    explanation: The half-life depends only on k, so it is the same at any concentration.
+  38:
+    topic: u5-4
+    question: What is an elementary reaction?
+    A: A reaction that occurs at the lowest temperature
+    B: A reaction with only one reactant
+    C: A single-step reaction that occurs in one collision event
+    D: A reaction that has no activation energy
+    answer: C
+    hint: It cannot be broken down further.
+    explanation: An elementary reaction is one step in a mechanism, and its rate law can be written directly from its stoichiometry.
+  39:
+    topic: u5-4
+    question: For the elementary reaction C₄H₆ + C₂H₄ → C₆H₁₀, what is the rate law?
+    A: Rate = k
+    B: Rate = k[C₄H₆][C₂H₄]
+    C: Rate = k[C₄H₆]²[C₂H₄]²
+    D: Rate = k[C₆H₁₀]
+    answer: B
+    hint: For an elementary step, the exponents are the coefficients.
+    explanation: One of each reactant collides, so the rate is first order in each.
+  40:
+    topic: u5-4
+    question: For the elementary step 2NO₂ → NO₃ + NO, what is the rate law?
+    A: Rate = k[NO₃][NO]
+    B: Rate = k[NO₂]
+    C: Rate = k[NO₂]³
+    D: Rate = k[NO₂]²
+    answer: D
+    hint: Two NO₂ molecules must collide.
+    explanation: The coefficient of NO₂ is the exponent for an elementary reaction.
+  41:
+    topic: u5-4
+    question: The rate law of a reaction is Rate = k[AB]²[B₂] and the reaction occurs in a single elementary step. Which equation could be the reaction?
+    A: A + B₂ → AB₂
+    B: A₂ + 2B₂ → 2AB₂
+    C: 2AB + B₂ → 2AB₂
+    D: A + B + B → AB₂
+    answer: C
+    hint: The exponents give the number of particles of each reactant.
+    explanation: The elementary step must involve 2 AB and 1 B₂ colliding; the products are balanced as 2AB₂.
+  42:
+    topic: u5-4
+    question: Why are elementary steps involving three or more simultaneous collisions rare?
+    A: Three particles cannot have enough energy
+    B: Three-body reactions require a catalyst
+    C: Gases cannot collide in groups
+    D: The chance of three particles colliding at the same time with the right orientation is very small
+    answer: D
+    hint: Consider probabilities.
+    explanation: Termolecular steps are very unlikely compared with unimolecular and bimolecular steps.
+  43:
+    topic: u5-4
+    question: What is the molecularity of the elementary step A + A → A₂?
+    A: Unimolecular
+    B: Bimolecular
+    C: Termolecular
+    D: Zero
+    answer: B
+    hint: Count the reacting particles.
+    explanation: Two particles collide, so the step is bimolecular.
+  44:
+    topic: u5-4
+    question: For a complex (multistep) reaction, how is the rate law determined?
+    A: From experimental data (or the slow step of a mechanism), not from the overall equation's coefficients
+    B: From the product concentrations only
+    C: From the molar masses
+    D: From the overall equation's coefficients
+    answer: A
+    hint: Overall coefficients do not correspond to a single collision.
+    explanation: The rate law reflects the mechanism's rate-determining step.
+  45:
+    topic: u5-5
+    question: According to the collision model, what must be true for a reaction to occur between two colliding molecules?
+    A: They must be at a high concentration
+    B: They must collide at a 90° angle
+    C: They must collide with sufficient energy and the proper orientation
+    D: They must be the same size
+    answer: C
+    hint: Two requirements.
+    explanation: Both energy ≥ E_a and favorable orientation are needed for bonds to break and form.
+  46:
+    topic: u5-5
+    question: What is the steric factor?
+    A: The fraction of collisions with enough energy
+    B: The rate constant
+    C: The number of collisions per second
+    D: The fraction of collisions that have the correct orientation
+    answer: D
+    hint: Think about geometry.
+    explanation: Orientation matters; larger, more complex molecules generally have a lower steric factor.
+  47:
+    topic: u5-5
+    question: As the temperature of a gas mixture is raised, what happens to the fraction of molecules with energy greater than the activation energy?
+    A: It increases
+    B: It becomes zero
+    C: It stays the same
+    D: It decreases
+    answer: A
+    hint: Look at the Maxwell-Boltzmann distribution.
+    explanation: The distribution shifts to higher energies, so the area under the curve past E_a increases.
+  48:
+    topic: u5-5
+    question: On a Maxwell-Boltzmann distribution, what does the area to the right of the activation energy represent?
+    A: The fraction of molecules with the correct orientation
+    B: The fraction of molecules with enough energy to react
+    C: The rate constant
+    D: The total number of molecules
+    answer: B
+    hint: Energy on the x-axis.
+    explanation: Those molecules have energy greater than E_a and can potentially react.
+  49:
+    topic: u5-5
+    question: Which reaction would likely have the highest percentage of collisions in the proper orientation?
+    A: The reaction between two large organic molecules
+    B: The reaction of a protein with a protein
+    C: The reaction between two polymers
+    D: The reaction between two atoms
+    answer: D
+    hint: Simpler particles have fewer ways to collide wrongly.
+    explanation: Atoms are spherical and any collision is effectively properly oriented.
+  50:
+    topic: u5-5
+    question: Which change would increase the frequency of collisions but not the energy of each collision?
+    A: Adding a catalyst
+    B: Increasing the temperature
+    C: Increasing the concentration of reactants
+    D: Decreasing the activation energy
+    answer: C
+    hint: Collisions per second versus energy per collision.
+    explanation: More particles per volume means more collisions but the same average KE.
+  51:
+    topic: u5-6
+    question: On an energy profile, what is the activation energy of the forward reaction?
+    A: The energy of the products
+    B: The energy difference between the reactants and the transition state
+    C: The energy difference between the reactants and the products
+    D: The energy of the transition state
+    answer: B
+    hint: Climb from the reactants to the peak.
+    explanation: E_a(forward) = E(TS) − E(reactants).
+  52:
+    topic: u5-6
+    question: On an energy profile, what is ΔE of the reaction?
+    A: The energy of the products minus the energy of the reactants
+    B: The energy of the transition state minus that of the reactants
+    C: The energy of the reactants
+    D: The energy of the products only
+    answer: A
+    hint: Final minus initial.
+    explanation: ΔE = E(products) − E(reactants); negative means exothermic.
+  53:
+    topic: u5-6
+    question: 'If the products are at a lower energy than the reactants, the reaction is:'
+    A: Exothermic
+    B: A catalysis
+    C: Endothermic
+    D: Neutral
+    answer: A
+    hint: The system loses energy.
+    explanation: Products lower than reactants means energy is released.
+  54:
+    topic: u5-6
+    question: What is the x-axis of an energy profile called?
+    A: Time
+    B: Concentration
+    C: The reaction coordinate
+    D: Temperature
+    answer: C
+    hint: It tracks progress from reactants to products.
+    explanation: The reaction coordinate shows the progress of the reaction.
+  55:
+    topic: u5-6
+    question: 'The energy of the transition state compared to the reactants and products is:'
+    A: Equal to the products
+    B: The lowest point
+    C: Equal to the reactants
+    D: The highest point on the energy profile
+    answer: D
+    hint: It is at the top of the energy barrier.
+    explanation: The transition state is an unstable arrangement at the peak.
+  56:
+    topic: u5-6
+    question: How are the activation energies of the forward and reverse reactions related for an exothermic reaction?
+    A: They are always equal
+    B: The reverse reaction has a higher activation energy
+    C: The reverse reaction has no activation energy
+    D: The forward reaction has a higher activation energy
+    answer: B
+    hint: The reverse climb starts from lower energy products.
+    explanation: For an exothermic reaction, E_a(reverse) = E_a(forward) + |ΔE|.
+  57:
+    topic: u5-7
+    question: What is a reaction mechanism?
+    A: The energy profile only
+    B: The overall balanced equation
+    C: A sequence of elementary steps that add up to the overall reaction
+    D: The rate constant
+    answer: C
+    hint: Steps in order.
+    explanation: A mechanism describes how a reaction happens, step by step.
+  58:
+    topic: u5-7
+    question: What is a reaction intermediate?
+    A: The product
+    B: A species produced in one step and consumed in a later step
+    C: A species that is present at the start and end
+    D: A catalyst
+    answer: B
+    hint: It does not appear in the overall equation.
+    explanation: Intermediates exist only while the reaction is occurring.
+  59:
+    topic: u5-7
+    question: In the mechanism O₃ + O₃ → O₃ + O₂ + O (step 1) and O + O₃ → 2O₂ (step 2), what is the intermediate?
+    A: O₃
+    B: O₂
+    C: None
+    D: O
+    answer: D
+    hint: Which species is produced in step 1 and consumed in step 2?
+    explanation: Atomic oxygen is formed in step 1 and consumed in step 2.
+  60:
+    topic: u5-7
+    question: 'What is the overall reaction for the mechanism: step 1: O₃ + O₃ → O₃ + O₂ + O; step 2: O + O₃ → 2O₂?'
+    A: 2O₃ → 3O₂
+    B: 3O₂ → 2O₃
+    C: O₃ → O₂ + O
+    D: O₃ + O → 2O₂
+    answer: A
+    hint: Add the steps and cancel species that appear on both sides.
+    explanation: 'Sum: 3O₃ + O → O₃ + O₂ + O + 2O₂ → after cancelling O₃ and O: 2O₃ → 3O₂.'
+  61:
+    topic: u5-7
+    question: Which step in a multistep mechanism determines the overall rate?
+    A: The last step
+    B: The fastest step
+    C: The slowest step (rate-determining step)
+    D: The first step
+    answer: C
+    hint: A bottleneck.
+    explanation: The rate-determining step has the highest activation energy and controls the rate.
+  62:
+    topic: u5-7
+    question: How can you identify the rate-determining step on an energy profile?
+    A: It is the step with the highest activation energy
+    B: It is the step leading to the lowest energy
+    C: It is the first step
+    D: It is the step with the lowest peak
+    answer: A
+    hint: Look at the tallest barrier.
+    explanation: The step with the highest barrier is the slowest.
+  63:
+    topic: u5-7
+    question: On a multistep energy profile with two steps, what do the valleys between peaks represent?
+    A: Products
+    B: Intermediates
+    C: Transition states
+    D: Catalysts
+    answer: B
+    hint: The peaks are transition states.
+    explanation: A valley between two peaks is a species that is formed then consumed, an intermediate.
+  64:
+    topic: u5-7
+    question: How many transition states appear on the energy profile of a two-step mechanism?
+    A: '3'
+    B: '1'
+    C: '4'
+    D: '2'
+    answer: D
+    hint: Each elementary step has one peak.
+    explanation: One transition state per elementary step.
+  65:
+    topic: u5-8
+    question: For a mechanism in which the first step is slow and rate-determining, how is the rate law written?
+    A: Using the products
+    B: Using the reactants of the slow step, with exponents equal to their coefficients
+    C: Using the overall reaction coefficients
+    D: Using all steps
+    answer: B
+    hint: The slow step is an elementary reaction.
+    explanation: The rate law of the overall reaction equals the rate law of the slowest elementary step.
+  66:
+    topic: u5-8
+    question: 'A mechanism: Step 1 (slow): Cl + O₃ → ClO + O₂; Step 2 (fast): ClO + O₃ → Cl + 2O₂. What is the rate law?'
+    A: Rate = k[Cl][ClO]
+    B: Rate = k[ClO][O₃]
+    C: Rate = k[O₃]²
+    D: Rate = k[Cl][O₃]
+    answer: D
+    hint: Use the slow step.
+    explanation: The slow step involves Cl and O₃ colliding.
+  67:
+    topic: u5-8
+    question: 'In the mechanism Step 1 (slow): Cl + O₃ → ClO + O₂; Step 2 (fast): ClO + O₃ → Cl + 2O₂, which species is the catalyst and which is the intermediate?'
+    A: Cl is the catalyst and ClO is the intermediate
+    B: ClO is the catalyst and Cl is the intermediate
+    C: There is no catalyst or intermediate
+    D: O₂ is the catalyst and O₃ is the intermediate
+    answer: A
+    hint: The catalyst is consumed then regenerated; the intermediate is formed then consumed.
+    explanation: Cl is used in step 1 and regenerated in step 2 (catalyst), while ClO is formed in step 1 and consumed in step 2.
+  68:
+    topic: u5-8
+    question: 'A mechanism: Step 1: AB + C₂ → AC₂B; Step 2: AC₂B + AB → 2ACB; Step 3: 2ACB → A₂C₂ + B₂. If step 1 is the rate-determining step, what is the rate law?'
+    A: Rate = k[ACB]²
+    B: Rate = k[AB]²[C₂]
+    C: Rate = k[AB][C₂]
+    D: Rate = k[AC₂B][AB]
+    answer: C
+    hint: Use the reactants of the slow step.
+    explanation: Step 1 is bimolecular in AB and C₂.
+  69:
+    topic: u5-8
+    question: A rate law for a reaction involves a species that is an intermediate. What must be done?
+    A: Treat it as the catalyst
+    B: Leave it in the rate law
+    C: Ignore the rate law
+    D: Replace it with reactants using the fast earlier steps
+    answer: D
+    hint: Intermediates are not measurable at the start of a reaction.
+    explanation: The intermediate's concentration is expressed in terms of reactant concentrations from earlier fast steps.
+  70:
+    topic: u5-8
+    question: Why does the rate law of a mechanism not necessarily match the overall balanced equation?
+    A: Rate laws always have exponent 1
+    B: The balanced equation is wrong
+    C: Only the slow step affects the rate
+    D: Catalysts change the stoichiometry
+    answer: C
+    hint: Fast steps do not control the rate.
+    explanation: The overall coefficients show stoichiometry, while the rate law reflects the slow step.
+  71:
+    topic: u5-9
+    question: In the mechanism 2BC ⇌ B₂C₂ (fast equilibrium); B₂C₂ + A₂ → B₂C + A₂C (slow); B₂C + A₂ → B₂ + A₂C (fast), what is the rate law?
+    A: Rate = k[A₂][BC]²
+    B: Rate = k[A₂][BC]
+    C: Rate = k[B₂C][A₂]
+    D: Rate = k[B₂C₂][A₂]
+    answer: A
+    hint: The slow step involves an intermediate (B₂C₂) formed in a fast equilibrium with BC.
+    explanation: 'Slow step: rate = k₂[B₂C₂][A₂]. From the fast equilibrium, [B₂C₂] ∝ [BC]², so rate = k[A₂][BC]².'
+  72:
+    topic: u5-9
+    question: When the first step is a fast equilibrium and step 2 is slow, how do you remove the intermediate from the rate law?
+    A: Set the intermediate's concentration to zero
+    B: Use the equilibrium relationship between the first-step reactants and the intermediate
+    C: Replace it with a catalyst
+    D: Ignore it
+    answer: B
+    hint: The first step reaches equilibrium rapidly.
+    explanation: In the pre-equilibrium approximation the intermediate's concentration is determined by the fast reversible step.
+  73:
+    topic: u5-9
+    question: A mechanism has 2A ⇌ A₂ (fast) and A₂ + B → C (slow). What is the rate law?
+    A: Rate = k[C]
+    B: Rate = k[A₂][B]
+    C: Rate = k[A]²[B]
+    D: Rate = k[A][B]
+    answer: C
+    hint: Substitute [A₂] ∝ [A]².
+    explanation: The slow step gives k[A₂][B], and the fast equilibrium makes [A₂] proportional to [A]².
+  74:
+    topic: u5-9
+    question: If the first step in a mechanism is not rate-limiting, what must be done to obtain the rate law?
+    A: Use an approximation such as pre-equilibrium or steady state
+    B: Use the last step's rate law
+    C: Use the overall coefficients
+    D: Use the first step's rate law directly
+    answer: A
+    hint: The rate-determining step is later.
+    explanation: The rate law depends on the slow step but must be written in terms of reactants.
+  75:
+    topic: u5-10
+    question: How many peaks appear in the energy profile of a three-step mechanism?
+    A: '4'
+    B: '3'
+    C: '2'
+    D: '1'
+    answer: B
+    hint: One peak per step.
+    explanation: Each elementary step has a transition state, shown as a peak.
+  76:
+    topic: u5-10
+    question: How many intermediates does a three-step mechanism have?
+    A: '0'
+    B: '1'
+    C: '3'
+    D: '2'
+    answer: D
+    hint: Intermediates sit between steps.
+    explanation: The valleys between three peaks number two.
+  77:
+    topic: u5-10
+    question: On a two-step energy profile, step 1 has a larger activation energy than step 2. Which step is the rate-determining step?
+    A: Neither
+    B: Step 1
+    C: Both equally
+    D: Step 2
+    answer: B
+    hint: The tallest barrier is slowest.
+    explanation: The step with the highest activation energy is the slowest.
+  78:
+    topic: u5-10
+    question: On a multistep energy profile, what is the overall ΔE?
+    A: The energy of the highest peak
+    B: The sum of all activation energies
+    C: Energy of final products minus energy of initial reactants
+    D: The energy of the intermediate
+    answer: C
+    hint: Overall means from start to finish.
+    explanation: Intermediates do not change the overall energy difference.
+  79:
+    topic: u5-10
+    question: Which feature of a multistep energy profile is the highest-energy point?
+    A: The final products
+    B: The intermediates
+    C: The reactants
+    D: The transition state of the rate-determining step (usually)
+    answer: D
+    hint: The tallest barrier.
+    explanation: Typically the highest peak corresponds to the rate-determining step.
+  80:
+    topic: u5-11
+    question: What effect does a catalyst have on the activation energy and on ΔE of a reaction?
+    A: It lowers the activation energy and does not change ΔE
+    B: It changes both E_a and ΔE
+    C: It lowers ΔE only
+    D: It raises the activation energy
+    answer: A
+    hint: The reactants and products are the same.
+    explanation: The catalyst provides a new pathway with a lower barrier, but the energies of reactants and products stay the same.
+  81:
+    topic: u5-11
+    question: Is a catalyst consumed in the overall reaction?
+    A: Yes, always
+    B: Yes, in the first step only
+    C: No, it is regenerated
+    D: It becomes a product
+    answer: C
+    hint: Catalysts are in the mechanism but not in the overall equation.
+    explanation: A catalyst may be consumed in one step but is regenerated in a later step.
+  82:
+    topic: u5-11
+    question: How does a catalyst affect the Maxwell-Boltzmann diagram for a reaction?
+    A: More molecules have energy above the lower activation energy
+    B: The curve shifts to higher energies
+    C: The curve disappears
+    D: The curve shifts to lower energies
+    answer: A
+    hint: The distribution of energy stays the same; the threshold changes.
+    explanation: Lowering E_a moves the threshold left, so a greater fraction of collisions are energetic enough.
+  83:
+    topic: u5-11
+    question: In the mechanism Cl + O₃ → ClO + O₂ (slow); ClO + O₃ → Cl + 2O₂ (fast), the catalyst appears in the rate law. Why?
+    A: It is a product
+    B: It is the intermediate
+    C: Catalysts always appear in rate laws
+    D: It is involved in the rate-determining step
+    answer: D
+    hint: Look at the slow step.
+    explanation: A catalyst can appear in the rate law if it takes part in the slow step.
+  84:
+    topic: u5-11
+    question: An enzyme increases the rate of a reaction by a factor of 10¹⁷. What explains this?
+    A: The enzyme increases the activation energy
+    B: The enzyme binds the reactants and provides a lower-energy reaction pathway
+    C: The enzyme is consumed
+    D: The enzyme increases the temperature
+    answer: B
+    hint: Enzymes are biological catalysts.
+    explanation: Enzymes bind reactants (the substrate) in a favorable orientation and stabilize the transition state.
+  85:
+    topic: u5-11
+    question: In a catalytic converter, reactant gases bind to a metal surface where they react. What type of catalysis is this?
+    A: Enzyme catalysis
+    B: Acid-base catalysis
+    C: Homogeneous catalysis by a gas
+    D: Surface catalysis
+    answer: D
+    hint: Reactants adsorb on a solid.
+    explanation: Surface catalysts bind reactants or intermediates, introducing new bound intermediates.
+  86:
+    topic: u5-11
+    question: In acid-base catalysis, how does the catalyst change the mechanism?
+    A: It makes the reaction nonspontaneous
+    B: A reactant or intermediate gains or loses a proton, creating new intermediates and steps
+    C: It changes the stoichiometry
+    D: It increases the temperature
+    answer: B
+    hint: Think about proton transfer.
+    explanation: Acid-base catalysts provide a new route involving protonation or deprotonation.
+  87:
+    topic: u5-11
+    question: Which statement about catalysts is correct?
+    A: They increase the rate of both the forward and reverse reactions
+    B: They are products of the reaction
+    C: They change the equilibrium composition
+    D: They increase only the forward rate
+    answer: A
+    hint: Lowering the barrier helps both directions.
+    explanation: A catalyst lowers the activation energy for both directions and does not change equilibrium composition.
