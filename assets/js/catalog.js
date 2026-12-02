@@ -189,6 +189,12 @@ window.CATALOG = {
           description: "Endothermic and exothermic processes, energy diagrams, heat transfer and calorimetry, phase changes, enthalpy of reaction, bond enthalpies, enthalpy of formation, and Hess's law.",
           meta: "67 questions · hints",
           quiz: "unit-6"
+        },
+        {
+          title: "Unit 7: Equilibrium",
+          description: "Dynamic equilibrium, reaction quotients and equilibrium constants, ICE-table calculations, Le Chatelier's principle, solubility product, and the common-ion effect.",
+          meta: "90 questions · hints",
+          quiz: "unit-7"
         }
       ],
       flashcards: [
@@ -227,6 +233,12 @@ window.CATALOG = {
           description: "Key terms, equations and values from Unit 6 (Topics 6.1–6.9)",
           meta: "43 cards",
           href: "flashcards/unit-6/"
+        },
+        {
+          title: "Unit 7 flashcards: Equilibrium",
+          description: "Key terms, expressions and rules from Unit 7 (Topics 7.1–7.12)",
+          meta: "48 cards",
+          href: "flashcards/unit-7/"
         }
       ]
     }

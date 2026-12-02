@@ -1,0 +1,933 @@
+# Unit 7: Equilibrium
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 7: Equilibrium'
+description: Dynamic equilibrium, reaction quotient and equilibrium constants, K calculations and ICE tables, Le Chatelier's principle, solubility product and the common-ion effect.
+topics:
+  u7-1:
+    title: 7.1 Introduction to Equilibrium
+  u7-2:
+    title: 7.2 Direction of Reversible Reactions
+  u7-3:
+    title: 7.3 Reaction Quotient and Equilibrium Constant
+  u7-4:
+    title: 7.4 Calculating the Equilibrium Constant
+  u7-5:
+    title: 7.5 Magnitude of the Equilibrium Constant
+  u7-6:
+    title: 7.6 Properties of the Equilibrium Constant
+  u7-7:
+    title: 7.7 Calculating Equilibrium Concentrations
+  u7-8:
+    title: 7.8 Representations of Equilibrium
+  u7-9:
+    title: 7.9 Introduction to Le Chatelier's Principle
+  u7-10:
+    title: 7.10 Reaction Quotient and Le Chatelier's Principle
+  u7-11:
+    title: 7.11 Introduction to Solubility Equilibria
+  u7-12:
+    title: 7.12 Common-Ion Effect
+questions:
+  1:
+    topic: u7-1
+    question: What is true of a system at chemical equilibrium?
+    A: The concentrations of reactants and products are equal
+    B: Only the forward reaction is occurring
+    C: The forward and reverse reaction rates are equal and the concentrations are constant
+    D: All reactions have stopped
+    answer: C
+    hint: '"Dynamic" means both reactions continue.'
+    explanation: At equilibrium both reactions continue at equal rates, so there is no net change in concentrations.
+  2:
+    topic: u7-1
+    question: Which of the following is an example of a reversible process commonly written with a double arrow?
+    A: Burning of wood
+    B: Decomposition of a nuclear isotope
+    C: Combustion of methane
+    D: CH₃COOH(aq) ⇌ CH₃COO⁻(aq) + H⁺(aq)
+    answer: D
+    hint: The reverse reaction must be significant.
+    explanation: Weak acid ionization, phase changes, gas absorption and salt dissolution are common reversible processes.
+  3:
+    topic: u7-1
+    question: In the data below for A ⇌ B + 2C, [A] is 0.50 M at 0 s, 0.60 at 10 s, 0.64 at 20 s, 0.66 at 30 s, and 0.67 M at 40, 50 and 60 s. Between which two times did the system most likely reach equilibrium?
+    A: Between 30 s and 40 s
+    B: Between 10 s and 20 s
+    C: Between 0 s and 10 s
+    D: After 60 s
+    answer: A
+    hint: Find where the concentrations stop changing.
+    explanation: '[A] stops changing after 40 s (0.67 M, 0.67 M, 0.67 M).'
+  4:
+    topic: u7-1
+    question: In the data above (at equilibrium [A] = 0.67 M, [B] = 0.33 M, [C] = 0.16 M), what is K_c for A ⇌ B + 2C?
+    A: About 0.33
+    B: About 0.0126
+    C: About 0.080
+    D: About 12.6
+    answer: B
+    hint: K_c = [B][C]² / [A].
+    explanation: K_c = (0.33)(0.16)² ÷ 0.67 = 0.0126.
+  5:
+    topic: u7-1
+    question: Which graph feature indicates equilibrium on a concentration versus time graph?
+    A: The concentrations oscillate
+    B: The product concentration is equal to the reactant concentration
+    C: The concentration curves become horizontal
+    D: The reactant concentration reaches zero
+    answer: C
+    hint: No net change.
+    explanation: Constant concentrations (flat lines) mean the forward and reverse rates are equal.
+  6:
+    topic: u7-1
+    question: What does "dynamic equilibrium" mean?
+    A: Reactions have stopped
+    B: Reactions continue in both directions at equal rates
+    C: Only the forward reaction continues
+    D: The concentrations constantly change
+    answer: B
+    hint: Think of a person walking up an escalator that is moving down at the same speed.
+    explanation: Particles are still reacting, but the net change is zero.
+  7:
+    topic: u7-1
+    question: Which is true of a system at equilibrium when the temperature is held constant?
+    A: The color changes continuously
+    B: The pressure keeps rising
+    C: The rate of the reverse reaction is zero
+    D: Observable properties such as color and pressure stay constant
+    answer: D
+    hint: No net macroscopic change.
+    explanation: Macroscopic properties are constant at equilibrium even though the molecules are still reacting.
+  8:
+    topic: u7-2
+    question: If the rate of the forward reaction is greater than the rate of the reverse reaction, what happens?
+    A: There is a net conversion of reactants to products
+    B: There is a net conversion of products to reactants
+    C: The reaction stops
+    D: The system is at equilibrium
+    answer: A
+    hint: Compare the rates.
+    explanation: A faster forward reaction produces more product than is consumed.
+  9:
+    topic: u7-2
+    question: If the reverse rate is greater than the forward rate, what is occurring?
+    A: Equilibrium
+    B: Net conversion of products to reactants
+    C: Net conversion of reactants to products
+    D: A catalyst is acting
+    answer: B
+    hint: The reverse reaction dominates.
+    explanation: More products are consumed than formed.
+  10:
+    topic: u7-2
+    question: At time 0 for X ⇌ Y starting with only X, which rate is faster?
+    A: They are equal
+    B: Neither reaction occurs
+    C: The forward rate, because only reactant is present
+    D: The reverse rate, because the products are not present
+    answer: C
+    hint: What does the reverse reaction need to proceed?
+    explanation: Without any Y there is no reverse reaction, so the forward rate is greater.
+  11:
+    topic: u7-2
+    question: In a particulate diagram of X ⇌ Y, the number of X and Y particles is the same in diagrams t₂ and t₃ (and t₄). What can be concluded?
+    A: Equilibrium was reached by the time of the first diagram where the numbers stop changing
+    B: The reaction has not started
+    C: The reaction has no products
+    D: Equilibrium is never reached
+    answer: A
+    hint: Constant composition indicates equilibrium.
+    explanation: When the particle counts no longer change, forward and reverse rates are equal.
+  12:
+    topic: u7-2
+    question: As the system approaches equilibrium from reactants only, how do the forward and reverse rates change?
+    A: Both rates decrease
+    B: The forward rate increases and the reverse rate decreases
+    C: Both rates increase
+    D: The forward rate decreases and the reverse rate increases until they are equal
+    answer: D
+    hint: Reactants are consumed while products accumulate.
+    explanation: Falling [reactants] slow the forward reaction; rising [products] speed up the reverse reaction.
+  13:
+    topic: u7-3
+    question: What is the expression for K_c for N₂O₄(g) ⇌ 2NO₂(g)?
+    A: K_c = [NO₂] / [N₂O₄]
+    B: K_c = [N₂O₄] / [NO₂]²
+    C: K_c = 2[NO₂] / [N₂O₄]
+    D: K_c = [NO₂]² / [N₂O₄]
+    answer: D
+    hint: Products over reactants, each raised to its coefficient.
+    explanation: K_c = [products]^coefficients ÷ [reactants]^coefficients.
+  14:
+    topic: u7-3
+    question: What is the expression for K_p for N₂O₄(g) ⇌ 2NO₂(g)?
+    A: K_p = (P_NO2)² / P_N2O4
+    B: K_p = P_NO2 / P_N2O4
+    C: K_p = (P_NO2)² × P_N2O4
+    D: K_p = P_N2O4 / (P_NO2)²
+    answer: A
+    hint: Partial pressures replace concentrations.
+    explanation: K_p uses the partial pressures of gases with the same form as K_c.
+  15:
+    topic: u7-3
+    question: What is the K_c expression for AgCl(s) ⇌ Ag⁺(aq) + Cl⁻(aq)?
+    A: K_c = [Ag⁺][Cl⁻] / [AgCl]
+    B: K_c = [Ag⁺][Cl⁻]
+    C: K_c = [Ag⁺] + [Cl⁻]
+    D: K_c = [AgCl] / ([Ag⁺][Cl⁻])
+    answer: B
+    hint: Pure solids and liquids are left out.
+    explanation: The concentration of a solid is constant and is not included in K.
+  16:
+    topic: u7-3
+    question: What is the K_p expression for CaCO₃(s) ⇌ CaO(s) + CO₂(g)?
+    A: K_p = 1 / P_CO2
+    B: K_p = P_CO2²
+    C: K_p = P_CO2
+    D: K_p = P_CO2 × [CaO] / [CaCO₃]
+    answer: C
+    hint: Only the gas appears.
+    explanation: Solids are excluded, leaving only the CO₂ partial pressure.
+  17:
+    topic: u7-3
+    question: What is the K_c expression for 2SO₂(g) + O₂(g) ⇌ 2SO₃(g)?
+    A: K_c = 2[SO₃] / (2[SO₂] + [O₂])
+    B: K_c = ([SO₂]²[O₂]) / [SO₃]²
+    C: K_c = [SO₃] / ([SO₂][O₂])
+    D: K_c = [SO₃]² / ([SO₂]²[O₂])
+    answer: D
+    hint: Coefficients become exponents.
+    explanation: Products over reactants, with exponents equal to coefficients.
+  18:
+    topic: u7-3
+    question: What is the K_c expression for Zn(s) + Cu²⁺(aq) ⇌ Zn²⁺(aq) + Cu(s)?
+    A: K_c = [Cu²⁺] / [Zn²⁺]
+    B: K_c = 1
+    C: K_c = [Zn²⁺] / [Cu²⁺]
+    D: K_c = [Zn²⁺][Cu] / ([Zn][Cu²⁺])
+    answer: C
+    hint: Exclude solids.
+    explanation: Only aqueous species appear.
+  19:
+    topic: u7-3
+    question: What is the difference between Q and K?
+    A: They are always equal
+    B: Q can be calculated at any time; K applies only at equilibrium
+    C: Q uses pressures; K uses concentrations
+    D: K can be calculated at any time; Q only at equilibrium
+    answer: B
+    hint: Both have the same form.
+    explanation: Q is the same ratio calculated for any set of concentrations, while K is the value of Q at equilibrium.
+  20:
+    topic: u7-3
+    question: Which species are NOT included in the equilibrium expression?
+    A: Pure solids and pure liquids
+    B: Gases
+    C: Aqueous ions
+    D: Products
+    answer: A
+    hint: Their concentration does not change with amount.
+    explanation: The activity of a pure solid or liquid is constant.
+  21:
+    topic: u7-4
+    question: For A(g) + 2B(g) → 2C(g), all gases start at 1.00 atm and reach equilibrium at P_A = 1.20 atm, P_B = 1.40 atm and P_C = 0.600 atm. What is K_p?
+    A: '0.214'
+    B: '6.53'
+    C: '0.153'
+    D: '0.600'
+    answer: C
+    hint: K_p = (P_C)² / (P_A (P_B)²).
+    explanation: K_p = (0.600)² ÷ [(1.20)(1.40)²] = 0.360 ÷ 2.352 = 0.153.
+  22:
+    topic: u7-4
+    question: For 2HI(g) ⇌ H₂(g) + I₂(g) at equilibrium, [HI] = 3.53 × 10⁻³ M and [H₂] = 4.79 × 10⁻⁴ M (only HI decomposed). What is K_c?
+    A: '0.0184'
+    B: '0.136'
+    C: 3.67 × 10⁻³
+    D: '5.43'
+    answer: A
+    hint: '[I₂] = [H₂] since they form in equal amounts.'
+    explanation: K_c = (4.79 × 10⁻⁴)² ÷ (3.53 × 10⁻³)² = 0.0184.
+  23:
+    topic: u7-4
+    question: For N₂ + 3H₂ ⇌ 2NH₃, 0.40 mol N₂ and 0.96 mol H₂ are placed in a 2.0 L container. At equilibrium [NH₃] = 0.14 M. What is K_c?
+    A: '0.13'
+    B: '28'
+    C: '3.1'
+    D: '7.7'
+    answer: D
+    hint: Build an ICE table. NH₃ formed 0.14 M means N₂ decreased 0.07 M and H₂ decreased 0.21 M.
+    explanation: '[N₂] = 0.20 − 0.07 = 0.13; [H₂] = 0.48 − 0.21 = 0.27; K_c = (0.14)² ÷ [(0.13)(0.27)³] = 7.7.'
+  24:
+    topic: u7-4
+    question: 'A mixture of 0.100 mol NO, 0.050 mol H₂ and 0.100 mol H₂O is placed in a 1.00 L vessel: 2NO + 2H₂ ⇌ N₂ + 2H₂O. At equilibrium [NO] = 0.062 M. What is [N₂] at equilibrium?'
+    A: 0.062 M
+    B: 0.019 M
+    C: 0.038 M
+    D: 0.012 M
+    answer: B
+    hint: NO decreased by 0.038 M = 2x. N₂ forms x.
+    explanation: 0.100 − 2x = 0.062, so x = 0.019 M and [N₂] = x = 0.019 M.
+  25:
+    topic: u7-4
+    question: For the same system (2NO + 2H₂ ⇌ N₂ + 2H₂O, [NO] = 0.062 M at equilibrium), what is [H₂O] at equilibrium?
+    A: 0.138 M
+    B: 0.100 M
+    C: 0.062 M
+    D: 0.019 M
+    answer: A
+    hint: H₂O increases by 2x.
+    explanation: 0.100 + 2(0.019) = 0.138 M.
+  26:
+    topic: u7-4
+    question: In an ICE table, what does "C" stand for?
+    A: Constant
+    B: Change
+    C: Concentration
+    D: Catalyst
+    answer: B
+    hint: I = initial, C = ?, E = equilibrium.
+    explanation: C is the change in concentration as the system moves to equilibrium, typically written in terms of x.
+  27:
+    topic: u7-4
+    question: At 25 °C a reaction A + 2B → 2C is repeated at a lower temperature, where K_c is smaller. What happens to the concentrations at the new equilibrium?
+    A: Nothing changes
+    B: '[C] increases and [A] and [B] decrease'
+    C: All concentrations increase
+    D: '[C] decreases and [A] and [B] increase'
+    answer: D
+    hint: A smaller K means a smaller product-to-reactant ratio.
+    explanation: A smaller K_c means less product at equilibrium and more reactant.
+  28:
+    topic: u7-4
+    question: In a K_p calculation, which units should be used for each gas?
+    A: Moles
+    B: Grams
+    C: Partial pressures in consistent units, such as atm
+    D: Molarity
+    answer: C
+    hint: K_p uses pressure.
+    explanation: K_p is computed from partial pressures.
+  29:
+    topic: u7-4
+    question: For H₂(g) + I₂(g) ⇌ 2HI(g), K_p = 55.3 at 700 K. In a 2.00 L flask at equilibrium there are 1.37 g H₂ and 2.36 g I₂ (2.016 and 253.8 g/mol). What mass of HI (127.99 g/mol) is present?
+    A: About 1.2 g
+    B: About 37.9 g
+    C: About 75.7 g
+    D: About 151 g
+    answer: C
+    hint: K_p = K_c here because Δn = 0. Convert both masses to concentrations first, then solve for [HI].
+    explanation: '[H₂] = 0.680 mol ÷ 2.00 L = 0.340 M; [I₂] = 0.00930 mol ÷ 2.00 L = 0.00465 M. [HI]² = 55.3 × 0.340 × 0.00465 = 0.0874 → [HI] = 0.296 M → 0.591 mol × 127.99 = 75.7 g.'
+  30:
+    topic: u7-4
+    question: At 80 °C, K_c = 1.87 × 10⁻³ for PH₃BCl₃(s) ⇌ PH₃(g) + BCl₃(g). If a solid sample decomposes in a closed vessel until equilibrium, what are the equilibrium concentrations of PH₃ and BCl₃?
+    A: Each is about 0.936 × 10⁻³ M
+    B: Each is about 0.0432 M
+    C: Each is about 1.87 × 10⁻³ M
+    D: 1.87 × 10⁻³ M and 0 M
+    answer: B
+    hint: K_c = [PH₃][BCl₃] = x².
+    explanation: x = √(1.87 × 10⁻³) = 0.0432 M for each gas.
+  31:
+    topic: u7-4
+    question: In the same decomposition (K_c = 1.87 × 10⁻³) in a 0.500 L flask, what is the minimum mass of PH₃BCl₃ (151.16 g/mol) that must be added to reach equilibrium?
+    A: About 3.27 g
+    B: About 6.54 g
+    C: About 0.0216 g
+    D: About 151 g
+    answer: A
+    hint: Moles of gas formed = x × volume = moles of solid that decomposed.
+    explanation: 0.0432 M × 0.500 L = 0.0216 mol × 151.16 g/mol = 3.27 g.
+  32:
+    topic: u7-5
+    question: What does a very large K indicate about a reaction at equilibrium?
+    A: The mixture is mostly reactants
+    B: No reaction occurs
+    C: Equal amounts of reactants and products
+    D: The mixture is mostly products
+    answer: D
+    hint: K is the ratio of products to reactants.
+    explanation: A very large K (≫ 1) means products are strongly favored.
+  33:
+    topic: u7-5
+    question: What does a very small K indicate?
+    A: The mixture is mostly reactants
+    B: The mixture is mostly products
+    C: Equal amounts of reactants and products
+    D: The reaction is fast
+    answer: A
+    hint: K ≪ 1.
+    explanation: A very small K means the reaction barely proceeds.
+  34:
+    topic: u7-5
+    question: For N₂O₄(g) ⇌ 2NO₂(g), K_p = 0.316 at 300 K. What does this suggest?
+    A: The reaction is complete
+    B: Only reactants are present
+    C: Only products are present
+    D: Significant amounts of both reactants and products are present
+    answer: D
+    hint: K is close to 1 (within a few orders of magnitude).
+    explanation: A K near 1 means neither side is strongly favored.
+  35:
+    topic: u7-5
+    question: For N₂ + 3H₂ ⇌ 2NH₃, K_p = 2.25 × 10⁻⁶ at 600 K. Which statement is correct?
+    A: The reaction cannot occur
+    B: The reaction goes to completion
+    C: The equilibrium mixture contains mostly N₂ and H₂
+    D: The equilibrium mixture contains mostly NH₃
+    answer: C
+    hint: K is very small.
+    explanation: A very small K means reactants dominate at equilibrium.
+  36:
+    topic: u7-5
+    question: Does the magnitude of K tell you how fast a reaction reaches equilibrium?
+    A: Yes, a larger K means a faster reaction
+    B: No, K gives the extent of reaction, not the rate
+    C: Yes, a smaller K means a faster reaction
+    D: K determines activation energy
+    answer: B
+    hint: Thermodynamics vs. kinetics.
+    explanation: K describes the position of the equilibrium, whereas the rate depends on activation energy.
+  37:
+    topic: u7-6
+    question: What happens to K when a reaction is reversed?
+    A: K changes sign
+    B: K is squared
+    C: K stays the same
+    D: K becomes 1/K
+    answer: D
+    hint: Products and reactants swap places.
+    explanation: The new expression is the reciprocal of the original.
+  38:
+    topic: u7-6
+    question: If K_p = 4.2 × 10¹³ for 2NO + O₂ ⇌ 2NO₂, what is K_p for 2NO₂ ⇌ 2NO + O₂?
+    A: 4.2 × 10¹³
+    B: -4.2 × 10¹³
+    C: 2.4 × 10⁻¹⁴
+    D: 8.4 × 10¹³
+    answer: C
+    hint: Take the reciprocal.
+    explanation: 1 ÷ (4.2 × 10¹³) = 2.4 × 10⁻¹⁴.
+  39:
+    topic: u7-6
+    question: If you multiply all coefficients of a balanced equation by 2, what happens to K?
+    A: K is squared
+    B: K is halved
+    C: K is doubled
+    D: K is unchanged
+    answer: A
+    hint: Think about the exponents in the K expression.
+    explanation: Multiplying coefficients by n raises K to the nth power.
+  40:
+    topic: u7-6
+    question: If K_p = 4.2 × 10¹³ for 2NO + O₂ ⇌ 2NO₂, what is K_p for NO + 1/2 O₂ ⇌ NO₂?
+    A: About 1.8 × 10²⁷
+    B: About 6.5 × 10⁶
+    C: About 4.2 × 10¹³
+    D: About 2.1 × 10¹³
+    answer: B
+    hint: The coefficients are multiplied by 1/2, so take the square root.
+    explanation: (4.2 × 10¹³)^(1/2) = 6.5 × 10⁶.
+  41:
+    topic: u7-6
+    question: When two reactions are added to give an overall reaction, how is K for the overall reaction found?
+    A: Multiply the K values
+    B: Divide the K values
+    C: Add the K values
+    D: Subtract the K values
+    answer: A
+    hint: This is the equilibrium analogue of adding ΔH values.
+    explanation: K_overall = K₁ × K₂.
+  42:
+    topic: u7-6
+    question: Given 2NO + O₂ ⇌ 2NO₂ (K = 4.2 × 10¹³) and 2SO₃ ⇌ 2SO₂ + O₂ (K = 2.5 × 10⁻²¹), what is K for 2NO + 2SO₃ ⇌ 2NO₂ + 2SO₂?
+    A: About 1.7 × 10³⁴
+    B: About 6.0 × 10⁻³⁵
+    C: About 1.1 × 10⁻⁷
+    D: About 4.2 × 10³⁴
+    answer: C
+    hint: Add the reactions and multiply the K values.
+    explanation: 'Summing the equations cancels O₂: K = (4.2 × 10¹³)(2.5 × 10⁻²¹) = 1.05 × 10⁻⁷.'
+  43:
+    topic: u7-6
+    question: Given K = 1.1 × 10⁻⁷ for 2NO + 2SO₃ ⇌ 2NO₂ + 2SO₂, what is K for NO + SO₃ ⇌ NO₂ + SO₂?
+    A: About 9.1 × 10⁶
+    B: About 3.3 × 10⁻⁴
+    C: About 1.2 × 10⁻¹⁴
+    D: About 5.5 × 10⁻⁸
+    answer: B
+    hint: The coefficients are halved.
+    explanation: K = (1.1 × 10⁻⁷)^(1/2) = 3.3 × 10⁻⁴.
+  44:
+    topic: u7-6
+    question: A reaction has K = 25 at some temperature. What is K for the reverse reaction at the same temperature?
+    A: '25'
+    B: '625'
+    C: '5'
+    D: '0.040'
+    answer: D
+    hint: Reciprocal.
+    explanation: 1/25 = 0.040.
+  45:
+    topic: u7-7
+    question: For A(g) ⇌ B(g) with K_c = 4.0, 1.0 M of A is placed in a vessel with no B. What is [B] at equilibrium?
+    A: 4.0 M
+    B: 0.20 M
+    C: 0.50 M
+    D: 0.80 M
+    answer: D
+    hint: '[B] = x and [A] = 1.0 − x.'
+    explanation: 4.0 = x/(1.0 − x) → x = 0.80 M.
+  46:
+    topic: u7-7
+    question: For A ⇌ B with K_c = 1.0 and 2.0 M A initially, what is [A] at equilibrium?
+    A: 0.50 M
+    B: 1.0 M
+    C: 2.0 M
+    D: 0 M
+    answer: B
+    hint: K = 1 and equal concentrations.
+    explanation: 1 = x/(2.0 − x) → x = 1.0, so [A] = [B] = 1.0 M.
+  47:
+    topic: u7-7
+    question: For 2A ⇌ B with K_c = 8.0, initial [A] = 0 and [B] = 2.0 M. Which direction will the reaction proceed to reach equilibrium?
+    A: Toward reactants (A)
+    B: It is already at equilibrium
+    C: It cannot be determined
+    D: Toward products (B)
+    answer: A
+    hint: 'Compute Q: [B]/[A]² with [A] = 0.'
+    explanation: Q is infinite, which is greater than K, so the reaction shifts toward reactants.
+  48:
+    topic: u7-7
+    question: In an ICE table for N₂ + 3H₂ ⇌ 2NH₃, the change in [N₂] is −x. What is the change in [NH₃]?
+    A: +3x
+    B: −2x
+    C: +2x
+    D: +x
+    answer: C
+    hint: Use the coefficient ratio.
+    explanation: For each N₂ consumed, two NH₃ form.
+  49:
+    topic: u7-7
+    question: Which assumption is often valid when K is very small and the initial concentration is large?
+    A: x is small compared to the initial concentration
+    B: x equals the initial concentration
+    C: x is greater than the initial concentration
+    D: K equals x
+    answer: A
+    hint: Very little reacts.
+    explanation: When K ≪ 1, only a tiny amount reacts and the initial concentration minus x ≈ initial concentration.
+  50:
+    topic: u7-8
+    question: In a particulate diagram of A₂ + 3B₂ ⇌ 2AB₃ at equilibrium, which is true?
+    A: All the A₂ has been consumed
+    B: All the B₂ is consumed
+    C: The numbers of each type of particle no longer change
+    D: Only AB₃ is present
+    answer: C
+    hint: Both reactants and products are present.
+    explanation: At equilibrium, reactants and products coexist in constant amounts.
+  51:
+    topic: u7-8
+    question: A particle diagram shows 4 A and 4 B particles initially, and at equilibrium 2 A, 2 B and 2 AB (A + B ⇌ AB, constant volume V). What is K_c in terms of particle counts divided by V?
+    A: K = 4
+    B: K = 2
+    C: K = 1
+    D: K = (2/V) ÷ [(2/V)(2/V)] = V/2
+    answer: D
+    hint: K = [AB]/([A][B]).
+    explanation: '[AB] = 2/V, [A] = [B] = 2/V; K = (2/V) ÷ (4/V²) = V/2.'
+  52:
+    topic: u7-8
+    question: In a diagram showing reactant and product particle counts over time, which feature shows equilibrium?
+    A: The product count is zero
+    B: The counts stop changing
+    C: The reactant count is zero
+    D: Both counts are equal
+    answer: B
+    hint: Constant amounts.
+    explanation: Equilibrium is reached when the composition stops changing, not when the counts are equal.
+  53:
+    topic: u7-8
+    question: Which graph correctly shows how rates of forward and reverse reactions change to reach equilibrium from reactants only?
+    A: The forward rate increases and the reverse rate decreases
+    B: The forward rate decreases and the reverse rate increases until they meet and remain constant
+    C: Both rates stay constant
+    D: Both rates increase until they meet
+    answer: B
+    hint: Think of the concentrations.
+    explanation: As reactants are consumed the forward rate falls; as products form the reverse rate rises until they are equal.
+  54:
+    topic: u7-9
+    question: What does Le Châtelier's principle state?
+    A: A system at equilibrium shifts to relieve a stress applied to it
+    B: A system at equilibrium never changes
+    C: The value of K changes with every stress
+    D: Equilibria always shift toward products
+    answer: A
+    hint: The system opposes the change.
+    explanation: When a stress is applied, the system shifts in the direction that reduces the stress.
+  55:
+    topic: u7-9
+    question: N₂ + 3H₂ ⇌ 2NH₃ (ΔH = −92.4 kJ) is at equilibrium. NH₃ is added. Which way does the equilibrium shift?
+    A: No shift
+    B: Right (toward products)
+    C: Left (toward reactants)
+    D: It cannot be determined
+    answer: C
+    hint: The system consumes the added substance.
+    explanation: Adding product increases Q above K, so the reaction shifts left.
+  56:
+    topic: u7-9
+    question: N₂ + 3H₂ ⇌ 2NH₃ (ΔH = −92.4 kJ) is at equilibrium. The volume of the container is decreased. Which way does the equilibrium shift?
+    A: No shift
+    B: Left (toward more moles of gas)
+    C: It cannot be determined
+    D: Right (toward fewer moles of gas)
+    answer: D
+    hint: 'Compare moles of gas on each side: 4 vs. 2.'
+    explanation: Higher pressure favors the side with fewer gas moles, the product side.
+  57:
+    topic: u7-9
+    question: N₂ + 3H₂ ⇌ 2NH₃ (ΔH = −92.4 kJ) is at equilibrium. H₂ is removed. Which way does the equilibrium shift?
+    A: No shift
+    B: Right (toward products)
+    C: Left (toward reactants)
+    D: It cannot be determined
+    answer: C
+    hint: The system replaces what is removed.
+    explanation: Removing a reactant lowers its concentration, shifting the equilibrium to the left to replace it.
+  58:
+    topic: u7-9
+    question: N₂ + 3H₂ ⇌ 2NH₃ (ΔH = −92.4 kJ) is at equilibrium. The temperature is increased. What happens?
+    A: The equilibrium shifts left and K increases
+    B: The equilibrium shifts left and K decreases
+    C: The equilibrium shifts right and K increases
+    D: The equilibrium shifts right and K decreases
+    answer: B
+    hint: Treat heat as a product of an exothermic reaction.
+    explanation: Increasing temperature favors the endothermic direction (reverse), and K decreases for an exothermic forward reaction.
+  59:
+    topic: u7-9
+    question: A catalyst is added to a system at equilibrium. What happens?
+    A: There is no shift in the equilibrium position
+    B: K increases
+    C: The equilibrium shifts right
+    D: The equilibrium shifts left
+    answer: A
+    hint: A catalyst speeds up both directions equally.
+    explanation: Catalysts do not change K or the equilibrium composition; they only help reach equilibrium faster.
+  60:
+    topic: u7-9
+    question: An unreactive gas such as argon is added to an equilibrium mixture in a rigid container. What happens?
+    A: Shifts toward fewer moles of gas
+    B: Shifts left
+    C: Shifts toward more moles of gas
+    D: No shift, because the partial pressures of the reacting gases do not change
+    answer: D
+    hint: Total pressure increases but partial pressures stay the same.
+    explanation: Adding an inert gas at constant volume does not change the concentrations of reactants or products.
+  61:
+    topic: u7-9
+    question: For 2NO₂(g) ⇌ N₂O₄(g) (colorless), which stress would increase the amount of brown NO₂ at equilibrium?
+    A: Adding more N₂O₄ and removing NO₂
+    B: Decreasing the pressure by increasing the volume
+    C: Adding a catalyst
+    D: Increasing the pressure
+    answer: B
+    hint: The side with more moles of gas is favored at lower pressure.
+    explanation: Decreasing pressure shifts the equilibrium to the side with more gas moles (NO₂).
+  62:
+    topic: u7-9
+    question: Which stress changes the value of K?
+    A: A change in concentration
+    B: Adding a catalyst
+    C: A change in temperature
+    D: A change in pressure
+    answer: C
+    hint: Only one stress changes K.
+    explanation: K depends only on temperature (for a given reaction).
+  63:
+    topic: u7-9
+    question: CaCO₃(s) ⇌ Ca²⁺(aq) + CO₃²⁻(aq). How does adding water (dilution) affect the system?
+    A: It shifts toward the side with more dissolved ions (right), until Q = K
+    B: It has no effect
+    C: It changes K
+    D: It shifts left
+    answer: A
+    hint: Dilution lowers all dissolved concentrations.
+    explanation: Dilution lowers Q below K when the product has more dissolved particles, causing more solid to dissolve.
+  64:
+    topic: u7-9
+    question: For the reaction H₂(g) + I₂(g) ⇌ 2HI(g), what is the effect of decreasing the volume of the container?
+    A: Shifts left
+    B: K increases
+    C: Shifts right
+    D: No shift, since the moles of gas are equal on both sides
+    answer: D
+    hint: Compare 2 mol of reactant gas with 2 mol of product gas.
+    explanation: With equal gas moles on both sides, changing pressure does not favor either direction.
+  65:
+    topic: u7-9
+    question: An endothermic reaction at equilibrium is cooled. What happens?
+    A: It shifts toward the products and K decreases
+    B: It shifts toward the reactants and K decreases
+    C: No change
+    D: It shifts toward the products and K increases
+    answer: B
+    hint: Treat heat as a reactant for endothermic reactions.
+    explanation: Removing heat favors the exothermic (reverse) direction, so K decreases.
+  66:
+    topic: u7-10
+    question: If Q < K, in which direction does the reaction proceed to reach equilibrium?
+    A: It does not shift
+    B: It stops
+    C: Toward reactants (left)
+    D: Toward products (right)
+    answer: D
+    hint: There are too many reactants relative to equilibrium.
+    explanation: Q < K means the product-to-reactant ratio is too small, so the forward rate is greater until Q = K.
+  67:
+    topic: u7-10
+    question: If Q > K, in which direction does the reaction proceed?
+    A: Toward reactants (left)
+    B: It does not shift
+    C: Toward products (right)
+    D: Both directions at the same rate
+    answer: A
+    hint: There are too many products.
+    explanation: The reverse reaction is faster until Q = K.
+  68:
+    topic: u7-10
+    question: If Q = K, what is true?
+    A: The reaction proceeds left
+    B: K changes
+    C: The system is at equilibrium
+    D: The reaction proceeds right
+    answer: C
+    hint: No net change.
+    explanation: Forward and reverse rates are equal.
+  69:
+    topic: u7-10
+    question: For N₂O₄(g) ⇌ 2NO₂(g), K_p = 0.316. At a given moment P_NO2 = 0.50 atm and P_N2O4 = 0.40 atm. Which direction does the reaction shift?
+    A: It is at equilibrium
+    B: Left (toward N₂O₄)
+    C: Right (toward NO₂)
+    D: It cannot be determined
+    answer: B
+    hint: Calculate Q_p = (P_NO2)² / P_N2O4 and compare it with K_p.
+    explanation: Q = (0.50)² ÷ 0.40 = 0.625, which is greater than 0.316, so the reaction shifts left.
+  70:
+    topic: u7-10
+    question: What happens to Q when reactant is added to a system at equilibrium?
+    A: Q decreases (becomes smaller than K)
+    B: K increases
+    C: Q increases
+    D: Q stays the same
+    answer: A
+    hint: Q = [products] / [reactants].
+    explanation: A larger denominator makes Q smaller than K, so the reaction shifts right.
+  71:
+    topic: u7-10
+    question: A system at equilibrium is heated and K increases. What can you conclude?
+    A: The reaction is at equilibrium
+    B: The reaction has no enthalpy change
+    C: The reaction is exothermic in the forward direction
+    D: The reaction is endothermic in the forward direction
+    answer: D
+    hint: Heating shifts toward the endothermic direction.
+    explanation: K increases with temperature only for endothermic reactions.
+  72:
+    topic: u7-10
+    question: After a stress shifts an equilibrium (not a temperature change), what is true of the new equilibrium?
+    A: K has changed
+    B: Q is greater than K
+    C: Q has returned to the original value of K
+    D: Q is zero
+    answer: C
+    hint: K depends only on temperature.
+    explanation: The system adjusts until Q = K again.
+  73:
+    topic: u7-10
+    question: After the temperature of an equilibrium system is changed, what is true?
+    A: K stays the same
+    B: Q stays the same
+    C: The reaction stops
+    D: K itself has a new value
+    answer: D
+    hint: Temperature is the one stress that changes K.
+    explanation: A change in temperature changes the equilibrium constant, and the system then shifts until Q equals the new K.
+  74:
+    topic: u7-11
+    question: What is K_sp?
+    A: The solubility of a gas
+    B: The equilibrium constant for the dissolution of a salt
+    C: The equilibrium constant for precipitation of any salt
+    D: The rate constant for dissolution
+    answer: B
+    hint: '"sp" stands for solubility product.'
+    explanation: K_sp = product of the ion concentrations raised to their coefficients, for the dissolution equilibrium.
+  75:
+    topic: u7-11
+    question: What is the K_sp expression for Ca₃(PO₄)₂?
+    A: K_sp = [Ca²⁺]³ [PO₄³⁻]²
+    B: K_sp = [Ca₃(PO₄)₂]
+    C: K_sp = [Ca²⁺][PO₄³⁻]
+    D: K_sp = [Ca²⁺]² [PO₄³⁻]³
+    answer: A
+    hint: Ca₃(PO₄)₂ ⇌ 3Ca²⁺ + 2PO₄³⁻.
+    explanation: Exponents are the coefficients, and the solid is excluded.
+  76:
+    topic: u7-11
+    question: What is the K_sp expression for MgF₂?
+    A: K_sp = [Mg²⁺]²[F⁻]
+    B: K_sp = [MgF₂]
+    C: K_sp = [Mg²⁺][F⁻]²
+    D: K_sp = [Mg²⁺][F⁻]
+    answer: C
+    hint: MgF₂ ⇌ Mg²⁺ + 2F⁻.
+    explanation: Fluoride has a coefficient of 2.
+  77:
+    topic: u7-11
+    question: AgCl has K_sp = 1.8 × 10⁻¹⁰. What is its molar solubility?
+    A: About 1.8 × 10⁻¹⁰ M
+    B: About 3.2 × 10⁻²⁰ M
+    C: About 1.3 × 10⁻⁵ M
+    D: About 9.0 × 10⁻¹¹ M
+    answer: C
+    hint: K_sp = s × s = s².
+    explanation: s = √(1.8 × 10⁻¹⁰) = 1.3 × 10⁻⁵ M.
+  78:
+    topic: u7-11
+    question: Ca₃(PO₄)₂ has K_sp = 2.07 × 10⁻³¹. If S is its molar solubility, which is correct?
+    A: '[Ca²⁺] = 3S and [PO₄³⁻] = 2S, so K_sp = 12S⁵'
+    B: '[Ca²⁺] = 3S and [PO₄³⁻] = 2S, so K_sp = 108S⁵'
+    C: '[Ca²⁺] = S and [PO₄³⁻] = S, so K_sp = S²'
+    D: '[Ca²⁺] = 2S and [PO₄³⁻] = 3S, so K_sp = 108S⁵'
+    answer: B
+    hint: Each mole of salt gives 3 Ca²⁺ and 2 PO₄³⁻.
+    explanation: K_sp = (3S)³(2S)² = 27S³ × 4S² = 108S⁵, so S = 2.86 × 10⁻⁷ M.
+  79:
+    topic: u7-11
+    question: The molar solubility of MgF₂ is 1.31 × 10⁻³ M. What is its K_sp?
+    A: About 1.7 × 10⁻⁶
+    B: About 2.2 × 10⁻⁹
+    C: About 4.5 × 10⁻⁹
+    D: About 9.0 × 10⁻⁹
+    answer: D
+    hint: '[Mg²⁺] = S and [F⁻] = 2S.'
+    explanation: K_sp = (1.31 × 10⁻³)(2.62 × 10⁻³)² = 8.99 × 10⁻⁹.
+  80:
+    topic: u7-11
+    question: What volume of water is needed to dissolve 1.00 g of MgF₂ (62.30 g/mol) if its solubility is 1.31 × 10⁻³ M?
+    A: About 12.3 L
+    B: About 123 L
+    C: About 0.0123 L
+    D: About 1.23 L
+    answer: A
+    hint: Moles of MgF₂ divided by the molar solubility.
+    explanation: 1.00 ÷ 62.30 = 0.01605 mol; ÷ 1.31 × 10⁻³ mol/L = 12.3 L.
+  81:
+    topic: u7-11
+    question: Which is true about salts with K_sp much less than 1?
+    A: They dissolve completely
+    B: They are classified as insoluble
+    C: They have no ions
+    D: They are very soluble
+    answer: B
+    hint: A small K_sp means little dissolution.
+    explanation: A small K_sp means only a tiny amount dissolves (ionizes < 1%).
+  82:
+    topic: u7-11
+    question: If Q > K_sp when two solutions are mixed, what happens?
+    A: More solid dissolves
+    B: The solution is unsaturated
+    C: A precipitate forms
+    D: Nothing happens
+    answer: C
+    hint: Q > K shifts toward reactants (solid).
+    explanation: The ion concentrations are too high, so the solid precipitates until Q = K_sp.
+  83:
+    topic: u7-11
+    question: 0.0010 M Ag⁺ and 0.0010 M Cl⁻ are mixed (K_sp of AgCl = 1.8 × 10⁻¹⁰). What happens?
+    A: A precipitate of AgCl forms
+    B: The solution is at equilibrium
+    C: AgCl dissolves
+    D: No precipitate forms
+    answer: A
+    hint: Calculate Q = [Ag⁺][Cl⁻].
+    explanation: Q = (0.0010)(0.0010) = 1.0 × 10⁻⁶, which is greater than 1.8 × 10⁻¹⁰.
+  84:
+    topic: u7-11
+    question: 'Which compound has the greatest molar solubility, assuming all have the same formula type (1:1 salts)? K_sp values: AgCl 1.8 × 10⁻¹⁰, AgBr 5.4 × 10⁻¹³, AgI 8.5 × 10⁻¹⁷.'
+    A: All the same
+    B: AgI
+    C: AgBr
+    D: AgCl
+    answer: D
+    hint: For 1:1 salts, S = √K_sp.
+    explanation: The largest K_sp corresponds to the largest solubility.
+  85:
+    topic: u7-12
+    question: What is the common-ion effect?
+    A: The solubility of a salt decreases when a soluble compound with a common ion is added
+    B: The ions do not interact
+    C: K_sp changes when a common ion is added
+    D: The solubility of a salt increases when a common ion is added
+    answer: A
+    hint: Le Châtelier's principle.
+    explanation: Adding an ion that is already part of the dissolution equilibrium shifts the equilibrium toward the solid.
+  86:
+    topic: u7-12
+    question: 'Adding NaCl to a saturated solution of AgCl will:'
+    A: Have no effect on AgCl
+    B: Change the value of K_sp
+    C: Decrease the solubility of AgCl
+    D: Increase the solubility of AgCl
+    answer: C
+    hint: Cl⁻ is the common ion.
+    explanation: Increased [Cl⁻] shifts AgCl(s) ⇌ Ag⁺ + Cl⁻ left, precipitating more AgCl.
+  87:
+    topic: u7-12
+    question: AgCl has K_sp = 1.8 × 10⁻¹⁰. In a solution containing 0.050 M Cl⁻, what is the equilibrium [Ag⁺]?
+    A: 9.0 × 10⁻¹² M
+    B: 0.050 M
+    C: 1.3 × 10⁻⁵ M
+    D: 3.6 × 10⁻⁹ M
+    answer: D
+    hint: '[Ag⁺] = K_sp / [Cl⁻].'
+    explanation: 1.8 × 10⁻¹⁰ ÷ 0.050 = 3.6 × 10⁻⁹ M.
+  88:
+    topic: u7-12
+    question: What is the molar solubility of AgCl in 0.050 M NaCl?
+    A: 0.050 M
+    B: 3.6 × 10⁻⁹ M
+    C: 1.8 × 10⁻¹⁰ M
+    D: 1.3 × 10⁻⁵ M
+    answer: B
+    hint: The solubility equals the amount of Ag⁺ in solution.
+    explanation: Each mole of AgCl dissolving produces one mole of Ag⁺, so S = [Ag⁺] = 3.6 × 10⁻⁹ M.
+  89:
+    topic: u7-12
+    question: How does the common-ion effect change the value of K_sp?
+    A: It increases K_sp
+    B: It does not; K_sp depends only on temperature
+    C: It makes K_sp zero
+    D: It decreases K_sp
+    answer: B
+    hint: K changes only with temperature.
+    explanation: Only the solubility changes; K_sp stays the same.
+  90:
+    topic: u7-12
+    question: Which would have the lowest solubility of CaF₂?
+    A: In pure water
+    B: In 0.10 M KNO₃
+    C: In 0.10 M NaCl
+    D: In 0.10 M NaF
+    answer: D
+    hint: Look for the solution containing F⁻ or Ca²⁺.
+    explanation: NaF supplies the common ion F⁻, strongly decreasing the solubility of CaF₂.
