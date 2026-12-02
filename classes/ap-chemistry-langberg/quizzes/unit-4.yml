@@ -1,0 +1,927 @@
+# Unit 4: Chemical Reactions
+# 
+# Practice questions for the AP Chemistry class resources (Mr. Langberg).
+# Chemistry notation uses Unicode subscripts and superscripts. Format: see the README ("Quiz file format").
+
+title: 'Unit 4: Chemical Reactions'
+description: Evidence of reactions, balancing and net ionic equations, physical versus chemical change, stoichiometry, titration, reaction types, acids and bases, and redox.
+topics:
+  u4-1:
+    title: 4.1 Introduction for Reactions
+  u4-2:
+    title: 4.2 Net Ionic Equations
+  u4-3:
+    title: 4.3 Representations of Reactions
+  u4-4:
+    title: 4.4 Physical and Chemical Changes
+  u4-5:
+    title: 4.5 Stoichiometry
+  u4-6:
+    title: 4.6 Introduction to Titration
+  u4-7:
+    title: 4.7 Types of Chemical Reactions
+  u4-8:
+    title: 4.8 Introduction to Acid-Base Reactions
+  u4-9:
+    title: 4.9 Oxidation-Reduction (Redox) Reactions
+questions:
+  1:
+    topic: u4-1
+    question: Which of the following is a physical change?
+    A: Milk souring
+    B: Iron rusting
+    C: Wood burning
+    D: Ice melting
+    answer: D
+    hint: A physical change alters appearance or state but not the identity of the substance.
+    explanation: Melting changes the phase of water but H₂O remains H₂O. Burning, rusting and souring produce new substances.
+  2:
+    topic: u4-1
+    question: Which observation is the best evidence that a chemical reaction occurred when 50.0 mL of 1.00 M Na₂CO₃ and 50.0 mL of 1.00 M FeCl₃ are mixed?
+    A: The resulting solution is clear
+    B: The total volume equals the sum of the volumes
+    C: A precipitate forms in the solution
+    D: The total mass of products equals the total mass of reactants
+    answer: C
+    hint: Mass is conserved in both physical and chemical changes.
+    explanation: Formation of a new solid (precipitate) indicates a new substance. Mass conservation does not distinguish chemical changes from physical changes.
+  3:
+    topic: u4-1
+    question: Which of the following is NOT, by itself, evidence of a chemical change?
+    A: A solid melts
+    B: A precipitate forms
+    C: A gas forms when two solutions are mixed
+    D: A permanent color change occurs on mixing
+    answer: A
+    hint: Think about whether a new substance is formed.
+    explanation: Melting is a phase change. Gas formation, precipitates and new colors typically indicate new substances.
+  4:
+    topic: u4-1
+    question: Which is a common indicator of a chemical change?
+    A: Crushing a solid into a powder
+    B: Production of heat or light
+    C: Dissolving sugar in water without a color change
+    D: A change in the shape of a solid
+    answer: B
+    hint: Look for energy changes from bond breaking and forming.
+    explanation: Heat or light release, gas formation, precipitate formation and color change suggest new substances were produced.
+  5:
+    topic: u4-1
+    question: Why is the observation that the total mass of reactants equals the total mass of products not useful for deciding whether a chemical change occurred?
+    A: Mass is only conserved in chemical changes
+    B: Mass is not conserved in chemical changes
+    C: The mass of gases cannot be measured
+    D: Mass is conserved in physical and chemical changes alike
+    answer: D
+    hint: Consider melting or dissolving.
+    explanation: The law of conservation of mass applies to all processes.
+  6:
+    topic: u4-2
+    question: Which is the correctly balanced equation for the combustion of methane?
+    A: CH₄ + 3O₂ → CO₂ + 2H₂O
+    B: CH₄ + 2O₂ → CO₂ + 2H₂O
+    C: CH₄ + O₂ → CO₂ + H₂O
+    D: 2CH₄ + O₂ → 2CO₂ + 2H₂O
+    answer: B
+    hint: Count C, H, then O.
+    explanation: 'C: 1 = 1; H: 4 = 2 × 2; O: 2 × 2 = 4 = 2 + 2.'
+  7:
+    topic: u4-2
+    question: What is the sum of the coefficients when C₄H₁₀ + O₂ → CO₂ + H₂O is balanced with the smallest whole numbers?
+    A: '33'
+    B: '25'
+    C: '31'
+    D: '17'
+    answer: A
+    hint: Balance C, then H, then O. A half-coefficient is multiplied out.
+    explanation: 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O; 2 + 13 + 8 + 10 = 33.
+  8:
+    topic: u4-2
+    question: What is the balanced equation for AgNO₃ + H₂S → Ag₂S + HNO₃?
+    A: AgNO₃ + 2H₂S → Ag₂S + 2HNO₃
+    B: AgNO₃ + H₂S → Ag₂S + HNO₃
+    C: 2AgNO₃ + H₂S → Ag₂S + 2HNO₃
+    D: 2AgNO₃ + 2H₂S → Ag₂S + 2HNO₃
+    answer: C
+    hint: Treat NO₃ as a single polyatomic unit. Two Ag are needed.
+    explanation: 'Ag: 2 = 2; NO₃: 2 = 2; H: 2 = 2; S: 1 = 1.'
+  9:
+    topic: u4-2
+    question: What is the balanced equation for Zn(OH)₂ + H₃PO₄ → Zn₃(PO₄)₂ + H₂O?
+    A: Zn(OH)₂ + H₃PO₄ → Zn₃(PO₄)₂ + H₂O
+    B: 3Zn(OH)₂ + 2H₃PO₄ → Zn₃(PO₄)₂ + 6H₂O
+    C: 3Zn(OH)₂ + 2H₃PO₄ → Zn₃(PO₄)₂ + 3H₂O
+    D: 3Zn(OH)₂ + H₃PO₄ → Zn₃(PO₄)₂ + 6H₂O
+    answer: B
+    hint: Balance Zn, then PO₄, then H and O.
+    explanation: 'Zn: 3 = 3; PO₄: 2 = 2; H: 6 + 6 = 12 = 6 × 2; O: 6 + 8 = 14 = 8 + 6.'
+  10:
+    topic: u4-2
+    question: What is the balanced equation for aluminum burning in oxygen to form aluminum oxide?
+    A: Al + O₂ → AlO₂
+    B: 4Al + 2O₂ → 2Al₂O₃
+    C: 2Al + 3O₂ → Al₂O₃
+    D: 4Al + 3O₂ → 2Al₂O₃
+    answer: D
+    hint: Aluminum oxide is Al₂O₃. Balance the oxygen first with the least common multiple.
+    explanation: '4Al: 4 = 2 × 2; O: 3 × 2 = 6 = 2 × 3.'
+  11:
+    topic: u4-2
+    question: 'When balancing an equation, you may change:'
+    A: The coefficients
+    B: The identity of the compounds
+    C: The subscripts
+    D: The charges
+    answer: A
+    hint: Changing subscripts changes the substance.
+    explanation: Coefficients adjust the number of units; subscripts define the compound's identity.
+  12:
+    topic: u4-2
+    question: In a molecular equation, how are ionic compounds written?
+    A: As atoms
+    B: As electrons
+    C: As neutral formulas
+    D: As separate ions
+    answer: C
+    hint: The complete ionic equation shows the ions.
+    explanation: Molecular equations write all compounds as neutral formulas, even soluble ionic compounds.
+  13:
+    topic: u4-2
+    question: What is a spectator ion?
+    A: An ion that forms a precipitate
+    B: An ion that is oxidized
+    C: An ion that becomes a gas
+    D: An ion that appears unchanged on both sides of the equation
+    answer: D
+    hint: These are removed in the net ionic equation.
+    explanation: Spectator ions remain dissolved and do not participate in the reaction.
+  14:
+    topic: u4-2
+    question: What is the net ionic equation for the reaction of K₂CO₃(aq) with FeCl₃(aq) to form Fe₂(CO₃)₃(s)?
+    A: 6K⁺(aq) + 6Cl⁻(aq) → 6KCl(aq)
+    B: 3CO₃²⁻(aq) + 2Fe³⁺(aq) → Fe₂(CO₃)₃(s)
+    C: CO₃²⁻(aq) + Fe³⁺(aq) → FeCO₃(s)
+    D: K₂CO₃(aq) + FeCl₃(aq) → Fe₂(CO₃)₃(s) + KCl(aq)
+    answer: B
+    hint: Remove K⁺ and Cl⁻ (spectators) and balance the charges.
+    explanation: 'Fe₂(CO₃)₃ needs 2 Fe³⁺ and 3 CO₃²⁻; charge: +6 − 6 = 0.'
+  15:
+    topic: u4-2
+    question: Which is the net ionic equation for hydrochloric acid reacting with aqueous sodium carbonate?
+    A: 2H⁺(aq) + Na₂CO₃(aq) → 2Na⁺(aq) + CO₂(g) + H₂O(l)
+    B: H⁺(aq) + Cl⁻(aq) → HCl(aq)
+    C: 2H⁺(aq) + CO₃²⁻(aq) → CO₂(g) + H₂O(l)
+    D: 2HCl(aq) + Na₂CO₃(aq) → 2NaCl(aq) + CO₂(g) + H₂O(l)
+    answer: C
+    hint: Strong acids and soluble salts are written as ions. Cancel Na⁺ and Cl⁻.
+    explanation: Spectators Na⁺ and Cl⁻ are removed, leaving the carbonate reacting with H⁺ to form CO₂ and H₂O.
+  16:
+    topic: u4-2
+    question: Tin(II) iodide and potassium hydroxide solutions react to form white Sn(OH)₂ precipitate. What is the net ionic equation?
+    A: Sn²⁺(aq) + 2OH⁻(aq) → Sn(OH)₂(s)
+    B: 2I⁻(aq) + 2K⁺(aq) → 2KI(aq)
+    C: Sn²⁺(aq) + 2I⁻(aq) → SnI₂(s)
+    D: SnI₂(aq) + 2KOH(aq) → Sn(OH)₂(s) + 2KI(aq)
+    answer: A
+    hint: Only the ions that form the solid appear.
+    explanation: K⁺ and I⁻ remain dissolved and are spectators.
+  17:
+    topic: u4-2
+    question: What is the net ionic equation for aqueous HNO₃ reacting with aqueous KOH?
+    A: HNO₃(aq) + KOH(aq) → KNO₃(aq) + H₂O(l)
+    B: K⁺(aq) + NO₃⁻(aq) → KNO₃(aq)
+    C: H⁺(aq) + K⁺(aq) → HK(aq)
+    D: H⁺(aq) + OH⁻(aq) → H₂O(l)
+    answer: D
+    hint: Both are strong electrolytes. What remains after canceling K⁺ and NO₃⁻?
+    explanation: Strong acid and strong base fully dissociate; K⁺ and NO₃⁻ are spectators.
+  18:
+    topic: u4-2
+    question: What is the net ionic equation for acetic acid, CH₃COOH (weak acid), reacting with aqueous NaOH?
+    A: CH₃COOH(aq) + NaOH(aq) → NaCH₃COO(aq) + H₂O(l)
+    B: CH₃COO⁻(aq) + Na⁺(aq) → NaCH₃COO(aq)
+    C: CH₃COOH(aq) + OH⁻(aq) → CH₃COO⁻(aq) + H₂O(l)
+    D: H⁺(aq) + OH⁻(aq) → H₂O(l)
+    answer: C
+    hint: Weak acids stay in molecular form in net ionic equations.
+    explanation: Acetic acid ionizes only slightly, so it is written as CH₃COOH; Na⁺ is the spectator.
+  19:
+    topic: u4-3
+    question: In a particulate diagram of a balanced reaction, what must be true?
+    A: The number of products is greater than the number of reactants
+    B: The number of atoms of each element is the same before and after
+    C: The number of molecules is the same before and after
+    D: Only the number of oxygen atoms is the same
+    answer: B
+    hint: Atoms are conserved, but molecules need not be.
+    explanation: Rearranging atoms conserves each element's atom count, but the number of molecules can change.
+  20:
+    topic: u4-3
+    question: Which particulate diagram represents 2H₂ + O₂ → 2H₂O?
+    A: Four H atoms and two O atoms before and after, grouped as 2 H₂ + 1 O₂ and then 2 H₂O
+    B: One H₂ and one O₂ forming one H₂O
+    C: Three H₂O molecules formed
+    D: Two H atoms and two O atoms in total
+    answer: A
+    hint: Count atoms of each element.
+    explanation: The balanced equation shows that 4 H atoms and 2 O atoms are rearranged into two water molecules.
+  21:
+    topic: u4-3
+    question: In a reaction mixture, 3 molecules of A₂ and 3 molecules of B₂ react to form AB until one reactant is gone; A₂ + B₂ → 2AB. How many AB molecules form and what remains?
+    A: 6 AB molecules; nothing remains
+    B: 3 AB molecules; nothing remains
+    C: 3 AB molecules; 3 B₂ remain
+    D: 6 AB molecules; 3 A₂ remain
+    answer: A
+    hint: Each A₂ reacts with one B₂.
+    explanation: 'Equal numbers react completely in a 1:1 ratio, forming 2 AB per reaction: 3 × 2 = 6.'
+  22:
+    topic: u4-4
+    question: A pure metal is heated in a crucible. The empty crucible has a mass of 27.2 g; crucible + sample before heating is 34.0 g; crucible + sample after heating is 39.1 g. What mass of material is in the crucible after heating?
+    A: 6.8 g
+    B: 11.9 g
+    C: 39.1 g
+    D: 5.1 g
+    answer: B
+    hint: Subtract the mass of the empty crucible from the final mass.
+    explanation: 39.1 − 27.2 = 11.9 g. (The mass increase suggests the metal reacted with oxygen.)
+  23:
+    topic: u4-4
+    question: 'Processes that only change intermolecular forces, such as phase changes, are classified as:'
+    A: Chemical changes
+    B: Nuclear changes
+    C: Physical changes
+    D: Redox reactions
+    answer: C
+    hint: No bonds break or form.
+    explanation: Boiling and melting overcome IMFs without breaking covalent bonds.
+  24:
+    topic: u4-4
+    question: Which process involves breaking and forming chemical bonds?
+    A: Water boiling
+    B: Iodine subliming
+    C: Sugar dissolving in water
+    D: Hydrogen burning in oxygen
+    answer: D
+    hint: Which process makes a new substance?
+    explanation: Combustion breaks H–H and O=O bonds and forms O–H bonds. The others only involve IMFs.
+  25:
+    topic: u4-4
+    question: Why can the dissolution of an ionic solid in water be argued to be either a physical or chemical change?
+    A: Ionic bonds are broken but no new covalent bonds form, only ion-dipole attractions
+    B: Because it breaks nuclei apart
+    C: Because it always releases heat
+    D: Because it creates a new element
+    answer: A
+    hint: Think about bonds broken and formed.
+    explanation: Ionic bonds break and ion-dipole interactions form, so you can argue either way.
+  26:
+    topic: u4-4
+    question: Which is a physical change?
+    A: Combustion of ethanol
+    B: Electrolysis of water
+    C: Fermentation of sugar to ethanol
+    D: Boiling of ethanol
+    answer: D
+    hint: Boiling only changes the phase.
+    explanation: The molecules remain ethanol throughout boiling; the other options form new substances.
+  27:
+    topic: u4-5
+    question: In 2H₂ + O₂ → 2H₂O, how many moles of H₂O form from 3.0 mol of H₂ with excess O₂?
+    A: 1.5 mol
+    B: 3.0 mol
+    C: 2.0 mol
+    D: 6.0 mol
+    answer: B
+    hint: 'Use the coefficient ratio 2 : 2.'
+    explanation: 3.0 mol H₂ × (2 mol H₂O / 2 mol H₂) = 3.0 mol.
+  28:
+    topic: u4-5
+    question: What mass of water forms from 4.00 g of H₂ (2.016 g/mol) reacting with excess O₂? (H₂O = 18.015 g/mol)
+    A: 8.00 g
+    B: 71.4 g
+    C: 35.7 g
+    D: 17.9 g
+    answer: C
+    hint: grams H₂ → moles H₂ → moles H₂O → grams H₂O.
+    explanation: 4.00 g ÷ 2.016 = 1.984 mol H₂ → 1.984 mol H₂O → 35.7 g.
+  29:
+    topic: u4-5
+    question: For the reaction 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O, how many grams of butane (58.12 g/mol) are needed to produce 155 g of CO₂ (44.01 g/mol)?
+    A: 3.52 g
+    B: 51.2 g
+    C: 205 g
+    D: 12.8 g
+    answer: B
+    hint: g CO₂ → mol CO₂ → mol C₄H₁₀ → g C₄H₁₀.
+    explanation: 155 ÷ 44.01 = 3.52 mol CO₂; × (2/8) = 0.880 mol C₄H₁₀; × 58.12 = 51.2 g.
+  30:
+    topic: u4-5
+    question: What information is required to convert from moles of one substance to moles of another?
+    A: The density of each substance
+    B: The molar mass of each substance
+    C: The balanced chemical equation
+    D: The temperature
+    answer: C
+    hint: Look at the coefficients.
+    explanation: The mole ratio comes from the coefficients of the balanced equation.
+  31:
+    topic: u4-5
+    question: What information is required to convert between grams and moles of a substance?
+    A: Its molar mass
+    B: The pressure
+    C: The coefficient ratio
+    D: The molarity
+    answer: A
+    hint: n = m/M.
+    explanation: Mass ↔ moles uses molar mass; mole ↔ mole uses the equation.
+  32:
+    topic: u4-5
+    question: What is the limiting reactant?
+    A: The reactant with the highest molar mass
+    B: The reactant present in the greatest amount
+    C: The reactant that is a gas
+    D: The reactant that is completely consumed first and determines the amount of product
+    answer: D
+    hint: It runs out first.
+    explanation: The limiting reactant limits the product that can form; the other reactants are in excess.
+  33:
+    topic: u4-5
+    question: 10.0 g of H₂ and 10.0 g of O₂ react to form water (2H₂ + O₂ → 2H₂O). Which is the limiting reactant?
+    A: O₂
+    B: 'Neither: they react completely'
+    C: H₂O
+    D: H₂
+    answer: A
+    hint: Convert to moles and compare to the 2:1 ratio.
+    explanation: 4.96 mol H₂ would need 2.48 mol O₂, but there is only 0.313 mol O₂. O₂ runs out first.
+  34:
+    topic: u4-5
+    question: How many grams of H₂O can be formed from 10.0 g of H₂ and 10.0 g of O₂?
+    A: 5.65 g
+    B: 20.0 g
+    C: 90.0 g
+    D: 11.3 g
+    answer: D
+    hint: 'Use the limiting reactant: 0.313 mol O₂.'
+    explanation: 0.313 mol O₂ × (2 mol H₂O / 1 mol O₂) × 18.015 g/mol = 11.3 g.
+  35:
+    topic: u4-5
+    question: In the reaction in which 10.0 g of H₂ reacts with 10.0 g of O₂, about how many grams of H₂ remain unreacted?
+    A: About 5.0 g
+    B: About 8.7 g
+    C: About 1.3 g
+    D: About 10.0 g
+    answer: B
+    hint: Find the mass of H₂ consumed by the limiting O₂, then subtract.
+    explanation: '0.313 mol O₂ uses 0.626 mol H₂ = 1.26 g. Remaining: 10.0 − 1.26 ≈ 8.7 g.'
+  36:
+    topic: u4-5
+    question: Hydrogen gas collected from 2K + 2H₂O → 2KOH + H₂ occupies 42.55 mL at 0.988 atm and 367 K. What mass of K (39.10 g/mol) reacted? (R = 0.08206 L·atm/(mol·K))
+    A: 0.218 g
+    B: 0.0546 g
+    C: 0.109 g
+    D: 1.09 g
+    answer: C
+    hint: 'Get moles of H₂ from PV = nRT, then use the 2 K : 1 H₂ ratio.'
+    explanation: n(H₂) = (0.988)(0.04255) ÷ ((0.08206)(367)) = 1.40 × 10⁻³ mol; K = 2 × that = 2.79 × 10⁻³ mol × 39.10 = 0.109 g.
+  37:
+    topic: u4-5
+    question: What volume of 0.250 M FeCl₃ is needed to react completely with 15.0 g of NaOH (40.0 g/mol)? FeCl₃ + 3NaOH → Fe(OH)₃ + 3NaCl
+    A: 167 mL
+    B: 500. mL
+    C: 1500 mL
+    D: 125 mL
+    answer: B
+    hint: g NaOH → mol NaOH → mol FeCl₃ → volume using M = n/V.
+    explanation: 15.0 ÷ 40.0 = 0.375 mol NaOH; ÷ 3 = 0.125 mol FeCl₃; V = 0.125 ÷ 0.250 = 0.500 L.
+  38:
+    topic: u4-5
+    question: The theoretical yield of a product is 10.0 g and 8.5 g is actually obtained. What is the percent yield?
+    A: 8.5%
+    B: 15%
+    C: 118%
+    D: 85%
+    answer: D
+    hint: Percent yield = (actual ÷ theoretical) × 100.
+    explanation: 8.5 ÷ 10.0 × 100 = 85%.
+  39:
+    topic: u4-5
+    question: What is the correct formula for percent error?
+    A: '|experimental − theoretical| ÷ theoretical × 100'
+    B: experimental ÷ theoretical × 100
+    C: (experimental + theoretical) ÷ 2 × 100
+    D: theoretical ÷ experimental × 100
+    answer: A
+    hint: Compare it with percent yield. Percent error uses the difference.
+    explanation: Percent error measures how far the measured value is from the accepted or theoretical value.
+  40:
+    topic: u4-5
+    question: Which reactant is in excess if 2.0 mol of Al and 2.0 mol of O₂ are available for 4Al + 3O₂ → 2Al₂O₃?
+    A: Al₂O₃
+    B: Neither
+    C: O₂ (Al is limiting)
+    D: Al
+    answer: C
+    hint: 4 mol Al needs 3 mol O₂. How much O₂ does 2.0 mol Al need?
+    explanation: 2.0 mol Al needs 1.5 mol O₂, but 2.0 mol is available, so O₂ is in excess and Al is limiting.
+  41:
+    topic: u4-6
+    question: What is the analyte in a titration?
+    A: The solution of unknown concentration
+    B: The product
+    C: The indicator
+    D: The solution of known concentration added from the buret
+    answer: A
+    hint: The titrant is the known solution.
+    explanation: The analyte is the substance being analyzed; the titrant is added to it.
+  42:
+    topic: u4-6
+    question: What is the equivalence point?
+    A: The point where excess titrant is added
+    B: The point where the indicator changes color
+    C: The point where the analyte has been completely consumed by the titrant
+    D: The point where the pH is 7 in every titration
+    answer: C
+    hint: Compare with the endpoint.
+    explanation: At equivalence, stoichiometric amounts of titrant and analyte have reacted. The endpoint (indicator change) should be at or near the equivalence point.
+  43:
+    topic: u4-6
+    question: A 25.00 mL sample of HCl is neutralized by 20.00 mL of 0.100 M NaOH. What is the concentration of the HCl?
+    A: 0.0500 M
+    B: 0.0800 M
+    C: 0.100 M
+    D: 0.125 M
+    answer: B
+    hint: HCl + NaOH → NaCl + H₂O is 1:1. Find moles of NaOH, then divide by the HCl volume.
+    explanation: 0.02000 L × 0.100 M = 2.00 × 10⁻³ mol NaOH = mol HCl; ÷ 0.02500 L = 0.0800 M.
+  44:
+    topic: u4-6
+    question: A 10.0 mL sample of H₂SO₄ requires 20.0 mL of 0.100 M NaOH to reach the equivalence point (both protons react). What is the concentration of H₂SO₄?
+    A: 0.0500 M
+    B: 0.200 M
+    C: 0.400 M
+    D: 0.100 M
+    answer: D
+    hint: H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O.
+    explanation: 2.00 × 10⁻³ mol NaOH reacts with 1.00 × 10⁻³ mol H₂SO₄; 1.00 × 10⁻³ mol ÷ 0.0100 L = 0.100 M.
+  45:
+    topic: u4-6
+    question: Phenolphthalein is colorless below about pH 8.5 and pink above. In a titration of a strong acid with a strong base, what does the first lasting pink color indicate?
+    A: No more titrant should have been added earlier
+    B: The solution is strongly acidic
+    C: The acid is still in large excess
+    D: The endpoint has been reached, just after the equivalence point
+    answer: D
+    hint: Excess base raises the pH past 8.5.
+    explanation: When a slight excess of base is added, the pH rises sharply above 8.5 and the indicator turns pink.
+  46:
+    topic: u4-6
+    question: Why does the pH change rapidly near the equivalence point?
+    A: The volume changes drastically
+    B: The titrant concentration doubles
+    C: pH is logarithmic and a very small amount of titrant changes [H⁺] by orders of magnitude at that point
+    D: The acid becomes a base
+    answer: C
+    hint: pH = −log[H⁺].
+    explanation: Near neutrality a small addition of strong acid or base changes [H⁺] and pH dramatically.
+  47:
+    topic: u4-7
+    question: What type of reaction is 2Mg(s) + O₂(g) → 2MgO(s)?
+    A: Synthesis (and redox)
+    B: Decomposition
+    C: Acid-base
+    D: Double replacement
+    answer: A
+    hint: Two reactants combine into one product, and electrons are transferred.
+    explanation: A + B → C is synthesis; Mg is oxidized and O is reduced.
+  48:
+    topic: u4-7
+    question: What type of reaction is CaCO₃(s) → CaO(s) + CO₂(g)?
+    A: Combustion
+    B: Decomposition
+    C: Synthesis
+    D: Single replacement
+    answer: B
+    hint: One reactant forms multiple products.
+    explanation: A → B + C is decomposition.
+  49:
+    topic: u4-7
+    question: What type of reaction is Pb(NO₃)₂(aq) + 2KI(aq) → PbI₂(s) + 2KNO₃(aq)?
+    A: Double replacement (precipitation)
+    B: Single replacement
+    C: Redox
+    D: Combustion
+    answer: A
+    hint: Two ionic compounds exchange partners. A solid forms.
+    explanation: AB + CD → AD + CB, with PbI₂ (yellow) precipitating.
+  50:
+    topic: u4-7
+    question: What type of reaction is 3CuCl₂(aq) + 2Al(s) → 2AlCl₃(aq) + 3Cu(s)?
+    A: Double replacement
+    B: Acid-base
+    C: Single replacement (redox)
+    D: Decomposition
+    answer: C
+    hint: An element replaces another element in a compound.
+    explanation: Al replaces Cu; Al is oxidized and Cu²⁺ is reduced.
+  51:
+    topic: u4-7
+    question: Which reaction is always a redox reaction?
+    A: Double replacement
+    B: Combustion
+    C: Precipitation
+    D: Acid-base neutralization
+    answer: B
+    hint: Combustion involves reaction with O₂.
+    explanation: Combustion reactions have elemental O₂ as a reactant and compounds as products, so oxidation numbers change.
+  52:
+    topic: u4-7
+    question: What are the products of complete combustion of a hydrocarbon?
+    A: C and H₂O
+    B: CO and H₂
+    C: CO₂ and H₂
+    D: CO₂ and H₂O
+    answer: D
+    hint: Complete combustion gives the highest-oxidation-state products.
+    explanation: C_xH_y + O₂ → CO₂ + H₂O.
+  53:
+    topic: u4-7
+    question: How can you quickly tell that a reaction is redox?
+    A: It involves an acid
+    B: It produces water
+    C: An element appears alone on one side and in a compound on the other
+    D: It produces a precipitate
+    answer: C
+    hint: Elements have oxidation number 0.
+    explanation: When an element is converted to or from a compound its oxidation number changes.
+  54:
+    topic: u4-7
+    question: Which is a general principle for predicting single replacement reactions?
+    A: Any metal will displace any other metal
+    B: Nonmetals always replace metals
+    C: Reactions occur only in the gas phase
+    D: A more active metal displaces a less active metal from its compound
+    answer: D
+    hint: Use the activity series.
+    explanation: A metal replaces another in solution only if it is higher in the activity series.
+  55:
+    topic: u4-7
+    question: 'Which reaction occurs? (Activity: Mg > Fe > Ni > Pb > Ag > Au)'
+    A: MgCl₂(aq) + Fe(s) → FeCl₂(aq) + Mg(s)
+    B: FeCl₃(aq) + Mg(s) → MgCl₂(aq) + Fe(s)
+    C: Ni(CH₃COO)₂(aq) + Pb(s) → Pb(CH₃COO)₂(aq) + Ni(s)
+    D: AgNO₃(aq) + Au(s) → Au(NO₃)₃(aq) + Ag(s)
+    answer: B
+    hint: The element being added must be more active than the metal ion in solution.
+    explanation: Mg is more active than Fe, so it displaces it. In the others, the added metal is less active than the ion.
+  56:
+    topic: u4-7
+    question: Which pair of solutions produces a precipitate when mixed?
+    A: AgNO₃(aq) + NaCl(aq)
+    B: Na₂S(aq) + CaCl₂(aq)
+    C: KCH₃COO(aq) + NaNO₃(aq)
+    D: FeCl₃(aq) + ZnI₂(aq)
+    answer: A
+    hint: Chlorides are soluble except with Ag⁺, Hg²⁺ and Pb²⁺.
+    explanation: AgCl is insoluble. Na₂S and CaCl₂ give soluble CaS and NaCl; the others contain only soluble combinations.
+  57:
+    topic: u4-7
+    question: Which compounds are always soluble in water?
+    A: Those containing CO₃²⁻
+    B: Those containing OH⁻
+    C: Those containing Cl⁻
+    D: Those containing Na⁺, K⁺, NH₄⁺ or NO₃⁻
+    answer: D
+    hint: The AP exam expects you to know these ions.
+    explanation: All sodium, potassium, ammonium and nitrate salts are soluble.
+  58:
+    topic: u4-7
+    question: Which of the following is insoluble?
+    A: AgCl
+    B: NaCl
+    C: (NH₄)₂CO₃
+    D: KNO₃
+    answer: A
+    hint: Check the exceptions for chloride.
+    explanation: Chlorides are soluble except with Ag⁺, Hg₂²⁺ and Pb²⁺; AgCl is a white precipitate.
+  59:
+    topic: u4-7
+    question: Which of the following is NOT a strong acid?
+    A: HCl
+    B: HNO₃
+    C: HF
+    D: HClO₄
+    answer: C
+    hint: HF is not on the list.
+    explanation: 'Strong acids: HCl, HBr, HI, H₂SO₄, HNO₃, HClO₃, HClO₄. HF is a weak acid.'
+  60:
+    topic: u4-7
+    question: Which of the following is a strong base?
+    A: NH₃
+    B: Ba(OH)₂
+    C: CH₃NH₂
+    D: Al(OH)₃
+    answer: B
+    hint: Strong bases are Group 1 hydroxides and the heavier Group 2 hydroxides.
+    explanation: LiOH, NaOH, KOH, RbOH, Ca(OH)₂, Sr(OH)₂ and Ba(OH)₂ ionize essentially completely.
+  61:
+    topic: u4-7
+    question: How is HNO₃(aq) typically written in a net ionic equation?
+    A: As HNO₃(s)
+    B: As HNO₃(aq)
+    C: As H(g) + NO₃(g)
+    D: As H⁺(aq) and NO₃⁻(aq)
+    answer: D
+    hint: It is a strong acid.
+    explanation: Strong acids ionize almost completely and are written as ions.
+  62:
+    topic: u4-7
+    question: How is HF(aq) typically written in a net ionic equation?
+    A: As H₂(g) and F₂(g)
+    B: As HF(s)
+    C: As HF(aq)
+    D: As H⁺(aq) and F⁻(aq)
+    answer: C
+    hint: HF is a weak acid.
+    explanation: Weak acids ionize <1% in water and are written in molecular form.
+  63:
+    topic: u4-8
+    question: What is a Brønsted-Lowry acid?
+    A: A proton acceptor
+    B: A proton (H⁺) donor
+    C: An electron donor
+    D: An electron pair donor
+    answer: B
+    hint: Brønsted-Lowry theory is about protons.
+    explanation: BL acids donate H⁺; BL bases accept H⁺.
+  64:
+    topic: u4-8
+    question: In CH₃COOH(aq) + H₂O(l) → H₃O⁺(aq) + CH₃COO⁻(aq), which species are the acid and its conjugate base?
+    A: CH₃COOH and CH₃COO⁻
+    B: CH₃COOH and H₃O⁺
+    C: H₂O and CH₃COO⁻
+    D: H₂O and H₃O⁺
+    answer: A
+    hint: A conjugate base forms when an acid donates a proton.
+    explanation: CH₃COOH loses H⁺ to form CH₃COO⁻; H₂O accepts it, forming H₃O⁺.
+  65:
+    topic: u4-8
+    question: In CH₃COOH + H₂O ⇌ H₃O⁺ + CH₃COO⁻, which are the base and its conjugate acid?
+    A: H₂O and CH₃COO⁻
+    B: H₂O and H₃O⁺
+    C: CH₃COOH and H₃O⁺
+    D: CH₃COOH and CH₃COO⁻
+    answer: B
+    hint: The base accepts a proton.
+    explanation: H₂O gains a proton to become H₃O⁺, its conjugate acid.
+  66:
+    topic: u4-8
+    question: What is the conjugate base of HSO₄⁻?
+    A: H₂SO₄
+    B: SO₃²⁻
+    C: OH⁻
+    D: SO₄²⁻
+    answer: D
+    hint: Remove one H⁺.
+    explanation: HSO₄⁻ − H⁺ = SO₄²⁻.
+  67:
+    topic: u4-8
+    question: What is the conjugate acid of NH₃?
+    A: NH₄⁺
+    B: NH₃⁺
+    C: NH₂⁻
+    D: N₂H₄
+    answer: A
+    hint: Add one H⁺.
+    explanation: NH₃ + H⁺ → NH₄⁺.
+  68:
+    topic: u4-8
+    question: What is the conjugate base of H₂O?
+    A: H₃O⁺
+    B: O²⁻
+    C: OH⁻
+    D: H₂
+    answer: C
+    hint: Remove one proton.
+    explanation: H₂O − H⁺ = OH⁻.
+  69:
+    topic: u4-8
+    question: Which species is amphoteric?
+    A: Cl⁻
+    B: NO₃⁻
+    C: Na⁺
+    D: HCO₃⁻
+    answer: D
+    hint: It must be able to both donate and accept a proton.
+    explanation: HCO₃⁻ can donate H⁺ (forming CO₃²⁻) or accept H⁺ (forming H₂CO₃).
+  70:
+    topic: u4-8
+    question: In CH₃NH₂ + H₂O → CH₃NH₃⁺ + OH⁻, what is the role of CH₃NH₂?
+    A: Conjugate acid
+    B: Acid
+    C: Base (proton acceptor)
+    D: Spectator
+    answer: C
+    hint: Does CH₃NH₂ gain or lose a proton?
+    explanation: CH₃NH₂ gains H⁺ to become CH₃NH₃⁺, so it is a base.
+  71:
+    topic: u4-8
+    question: NaHCO₃(aq) mixed with KHSO₄(aq) produces bubbles. What can be concluded?
+    A: HSO₄⁻ is a stronger acid than HCO₃⁻
+    B: HCO₃⁻ is a stronger acid than HSO₄⁻
+    C: No proton transfer occurred
+    D: H₂SO₄ is a product
+    answer: A
+    hint: Bubbles are CO₂ from H₂CO₃ decomposing.
+    explanation: HSO₄⁻ donates a proton to HCO₃⁻, forming H₂CO₃ (→ CO₂ + H₂O), so HSO₄⁻ is the stronger acid.
+  72:
+    topic: u4-8
+    question: Will an aqueous solution of NaNO₂ be acidic, basic or neutral?
+    A: Acidic
+    B: Basic
+    C: Neutral
+    D: It cannot be determined
+    answer: B
+    hint: Na⁺ is neutral. NO₂⁻ is the conjugate base of a weak acid, HNO₂.
+    explanation: NO₂⁻ reacts with water to form HNO₂ and OH⁻, making the solution basic.
+  73:
+    topic: u4-8
+    question: Will an aqueous solution of NH₄Cl be acidic, basic or neutral?
+    A: Basic
+    B: It cannot be determined
+    C: Neutral
+    D: Acidic
+    answer: D
+    hint: Cl⁻ is neutral. NH₄⁺ is the conjugate acid of a weak base.
+    explanation: NH₄⁺ donates a proton to water, forming NH₃ and H₃O⁺.
+  74:
+    topic: u4-8
+    question: Will an aqueous solution of KCl be acidic, basic or neutral?
+    A: Basic
+    B: Neutral
+    C: It depends on concentration
+    D: Acidic
+    answer: B
+    hint: Both ions are from a strong acid and a strong base.
+    explanation: K⁺ (from KOH) and Cl⁻ (from HCl) do not change the pH.
+  75:
+    topic: u4-8
+    question: Which of the following will form a basic solution in water?
+    A: Sodium acetate, NaCH₃COO
+    B: Potassium nitrate, KNO₃
+    C: Calcium chloride, CaCl₂
+    D: Ammonium chloride, NH₄Cl
+    answer: A
+    hint: The anion must be a conjugate base of a weak acid.
+    explanation: CH₃COO⁻ is the conjugate base of acetic acid (weak), so it reacts with water to make OH⁻.
+  76:
+    topic: u4-9
+    question: What is oxidation?
+    A: Loss of neutrons
+    B: Gain of electrons
+    C: Loss of electrons (increase in oxidation number)
+    D: Gain of protons
+    answer: C
+    hint: '"OIL RIG": oxidation is loss.'
+    explanation: Oxidation is electron loss, and the oxidation number increases.
+  77:
+    topic: u4-9
+    question: What is reduction?
+    A: Increase in oxidation number
+    B: Loss of protons
+    C: Gain of electrons (decrease in oxidation number)
+    D: Loss of electrons
+    answer: C
+    hint: '"OIL RIG": reduction is gain.'
+    explanation: Reduction is electron gain, so the oxidation number decreases.
+  78:
+    topic: u4-9
+    question: What is the oxidation number of sulfur in H₂SO₄?
+    A: '+6'
+    B: '+2'
+    C: '+4'
+    D: −2
+    answer: A
+    hint: H is +1 and O is −2; the molecule is neutral.
+    explanation: 2(+1) + S + 4(−2) = 0 → S = +6.
+  79:
+    topic: u4-9
+    question: What is the oxidation number of nitrogen in NO₃⁻?
+    A: '+3'
+    B: −3
+    C: '+6'
+    D: '+5'
+    answer: D
+    hint: The sum of oxidation numbers equals the charge.
+    explanation: N + 3(−2) = −1 → N = +5.
+  80:
+    topic: u4-9
+    question: What is the oxidation number of chromium in Cr₂O₇²⁻?
+    A: '+12'
+    B: '+6'
+    C: '+3'
+    D: '+7'
+    answer: B
+    hint: 2 Cr + 7(−2) = −2.
+    explanation: 2Cr = +12, so each Cr is +6.
+  81:
+    topic: u4-9
+    question: What is the oxidation number of carbon in CO₃²⁻?
+    A: '+6'
+    B: −4
+    C: '+4'
+    D: '+2'
+    answer: C
+    hint: C + 3(−2) = −2.
+    explanation: C = +4.
+  82:
+    topic: u4-9
+    question: What is the oxidation number of phosphorus in Mg₃(PO₄)₂?
+    A: '+5'
+    B: −3
+    C: '+3'
+    D: '+2'
+    answer: A
+    hint: 'Look at the phosphate ion: PO₄³⁻.'
+    explanation: P + 4(−2) = −3 → P = +5.
+  83:
+    topic: u4-9
+    question: What is the oxidation number of manganese in MnO₄⁻?
+    A: '+2'
+    B: '+7'
+    C: '+5'
+    D: '+4'
+    answer: B
+    hint: Mn + 4(−2) = −1.
+    explanation: Mn = +7.
+  84:
+    topic: u4-9
+    question: In 2Ca(s) + O₂(g) → 2CaO(s), which is oxidized and which is reduced?
+    A: Neither changes oxidation number
+    B: Ca is reduced and O₂ is oxidized
+    C: Both are oxidized
+    D: Ca is oxidized and O₂ is reduced
+    answer: D
+    hint: Ca goes from 0 to +2.
+    explanation: Ca loses 2 e⁻ (0 → +2); O gains 2 e⁻ (0 → −2).
+  85:
+    topic: u4-9
+    question: What is the oxidation half-reaction for 2Ca + O₂ → 2CaO?
+    A: 2O²⁻ → O₂ + 4e⁻
+    B: Ca²⁺ + 2e⁻ → Ca
+    C: Ca → Ca²⁺ + 2e⁻
+    D: O₂ + 4e⁻ → 2O²⁻
+    answer: C
+    hint: Oxidation shows electrons on the product side.
+    explanation: Ca loses two electrons.
+  86:
+    topic: u4-9
+    question: In C₆H₅OH + 3Br₂ → C₆H₂Br₃OH + 3HBr, which element is reduced?
+    A: Carbon
+    B: Bromine
+    C: Oxygen
+    D: Hydrogen
+    answer: B
+    hint: Br₂ is an element (0). What is Br in HBr?
+    explanation: Br goes from 0 to −1, a gain of electrons.
+  87:
+    topic: u4-9
+    question: Zn reacts with Cu²⁺ (Zn + Cu²⁺ → Zn²⁺ + Cu), but Cu does not react with Zn²⁺. Mg reacts with Zn²⁺. Which lists the metals from most to least easily oxidized?
+    A: Mg, Zn, Cu
+    B: Zn, Mg, Cu
+    C: Mg, Cu, Zn
+    D: Cu, Zn, Mg
+    answer: A
+    hint: The more reactive metal displaces the less reactive ion.
+    explanation: Mg displaces Zn²⁺ (so Mg > Zn) and Zn displaces Cu²⁺ (so Zn > Cu).
+  88:
+    topic: u4-9
+    question: What is the oxidation number of oxygen in H₂O₂ (peroxide)?
+    A: −2
+    B: '0'
+    C: '+1'
+    D: −1
+    answer: D
+    hint: H is +1 and the molecule is neutral.
+    explanation: 2(+1) + 2(O) = 0 → O = −1. This is an exception to the usual −2.
+  89:
+    topic: u4-9
+    question: Which of the following is a redox reaction?
+    A: HCl + NaOH → NaCl + H₂O
+    B: AgNO₃ + NaCl → AgCl + NaNO₃
+    C: CaCO₃ → CaO + CO₂
+    D: 2Na + Cl₂ → 2NaCl
+    answer: D
+    hint: Look for a change in oxidation numbers.
+    explanation: Na goes from 0 to +1 and Cl from 0 to −1. The other reactions involve no change in oxidation number.
+  90:
+    topic: u4-9
+    question: 'In a redox reaction, electrons are transferred from the species that is:'
+    A: Oxidized to the species that is reduced
+    B: Protonated to the deprotonated species
+    C: Neutral to the solvent
+    D: Reduced to the species that is oxidized
+    answer: A
+    hint: Oxidation is the loss of electrons.
+    explanation: The oxidized species gives up electrons, which the reduced species accepts.

@@ -171,6 +171,12 @@ window.CATALOG = {
           description: "Intermolecular forces, properties of solids, liquids and gases, the ideal gas law and kinetic molecular theory, solutions, separations, solubility, spectroscopy, photons, and the Beer-Lambert law.",
           meta: "115 questions · hints",
           quiz: "unit-3"
+        },
+        {
+          title: "Unit 4: Chemical Reactions",
+          description: "Evidence of reactions, balancing and net ionic equations, physical and chemical changes, stoichiometry, titration, types of reactions, acid-base reactions, and redox.",
+          meta: "90 questions · hints",
+          quiz: "unit-4"
         }
       ],
       flashcards: [
@@ -191,6 +197,12 @@ window.CATALOG = {
           description: "Key terms, equations and rules from Unit 3 (Topics 3.1–3.13)",
           meta: "76 cards",
           href: "flashcards/unit-3/"
+        },
+        {
+          title: "Unit 4 flashcards: Chemical Reactions",
+          description: "Key terms, rules and reaction types from Unit 4 (Topics 4.1–4.9)",
+          meta: "62 cards",
+          href: "flashcards/unit-4/"
         }
       ]
     }
